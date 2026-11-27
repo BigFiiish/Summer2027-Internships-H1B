@@ -1,0 +1,159 @@
+{
+  "name": "h1b-lca-filings-by-employer-fy2026",
+  "title": "H-1B LCA Filings by Employer, FY2026 Q3 (U.S. DOL)",
+  "description": "Every employer in the U.S. Department of Labor FY2026 Q3 H-1B LCA disclosure file with filing counts by case status, plus worksite state and occupation wage groups. Compiled by GofferX.",
+  "homepage": "https://gofferx.com/reports/h1b-sponsors-fy2026",
+  "version": "FY2026-Q3",
+  "created": "2026-11-05",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. DOL OFLC, LCA disclosure data, FY2026 Q3",
+      "path": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q3.xlsx"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "GofferX",
+      "path": "https://gofferx.com",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "H-1B",
+    "LCA",
+    "labor condition application",
+    "U.S. Department of Labor",
+    "employers",
+    "wages"
+  ],
+  "resources": [
+    {
+      "name": "employers",
+      "path": "employers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7164921,
+      "hash": "sha256:f07cb79a517425bb5703dd6380167d4781bb4d7e4c3afd8ccda4d336ce5bbfa4",
+      "schema": {
+        "fields": [
+          {
+            "name": "employer_name",
+            "type": "string",
+            "description": "Employer name as written on the filings (names differing only in punctuation or letter case are combined; different legal entities are separate rows)."
+          },
+          {
+            "name": "filings",
+            "type": "integer",
+            "description": "H-1B labor condition applications (LCAs) in the file, all case statuses."
+          },
+          {
+            "name": "certified",
+            "type": "integer",
+            "description": "Applications with case status Certified."
+          },
+          {
+            "name": "withdrawn",
+            "type": "integer",
+            "description": "Applications withdrawn (including Certified - Withdrawn)."
+          },
+          {
+            "name": "denied",
+            "type": "integer",
+            "description": "Applications denied."
+          },
+          {
+            "name": "certified_share",
+            "type": "number",
+            "description": "certified / filings, 4 decimals."
+          },
+          {
+            "name": "wage_data_filings",
+            "type": "integer",
+            "description": "Filings covered by this employer's wage groups (certified, full-time, annual wage $1,000–$10,000,000, eight largest occupation × state groups). 0 if none."
+          },
+          {
+            "name": "top_worksite_state",
+            "type": "string",
+            "description": "Worksite state (two-letter code) with the most filings among the wage groups. Empty if no wage groups."
+          },
+          {
+            "name": "top_occupation_group",
+            "type": "string",
+            "description": "GofferX occupation group with the most filings among the wage groups (keyword grouping of SOC titles, not official SOC major groups)."
+          },
+          {
+            "name": "top_soc_title",
+            "type": "string",
+            "description": "SOC occupation title with the most filings among the wage groups."
+          },
+          {
+            "name": "gofferx_url",
+            "type": "string",
+            "description": "GofferX page for this employer's filings, when the name maps back to exactly this legal employer. Empty otherwise."
+          }
+        ]
+      }
+    },
+    {
+      "name": "employer-groups",
+      "path": "employer-groups.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8744295,
+      "hash": "sha256:617b47c5df827b2aca5f634d6f9621c8f6bbcd0c028a2fbe1d911f6e0d577e74",
+      "schema": {
+        "fields": [
+          {
+            "name": "employer_name",
+            "type": "string",
+            "description": "Same as employers.csv."
+          },
+          {
+            "name": "worksite_state",
+            "type": "string",
+            "description": "Worksite state, two-letter code."
+          },
+          {
+            "name": "soc_title",
+            "type": "string",
+            "description": "SOC occupation title as DOL reports it."
+          },
+          {
+            "name": "occupation_group",
+            "type": "string",
+            "description": "GofferX occupation group (keyword grouping of SOC titles)."
+          },
+          {
+            "name": "filings",
+            "type": "integer",
+            "description": "Certified full-time filings with an annual wage in this group."
+          },
+          {
+            "name": "wage_p10",
+            "type": "integer",
+            "description": "10th percentile of the offered annual wage (lower end of the range on the filing). Empty when filings < 5."
+          },
+          {
+            "name": "wage_median",
+            "type": "integer",
+            "description": "Median offered annual wage. Empty when filings < 5."
+          },
+          {
+            "name": "wage_p90",
+            "type": "integer",
+            "description": "90th percentile offered annual wage. Empty when filings < 5."
+          }
+        ]
+      }
+    }
+  ]
+}
