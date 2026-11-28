@@ -2,7 +2,7 @@
 
 Open US new grad and entry-level roles read from companies’ own career sites by GofferX (gofferx.com), an AI job search agent. Each row shows what the posting says about visa sponsorship or, when it says nothing, how many H-1B applications the employer filed with the U.S. Department of Labor.
 
-**Updated November 27, 2026 (UTC)** · 1,194 roles at 665 companies · this file is regenerated once a day
+**Updated November 28, 2026 (UTC)** · 1,204 roles at 684 companies · this file is regenerated once a day
 
 > Past H-1B filings are history, not a promise of sponsorship. Confirm with the recruiter before you apply.
 
@@ -12,25 +12,25 @@ Filter by field, state and city on GofferX: [all new grad lists](https://gofferx
 
 | Field | Open roles | With H-1B evidence |
 |---|---|---|
-| [Software Engineer](#software-engineer) | 104 | 42 |
-| [Data Science](#data-science) | 49 | 15 |
+| [Software Engineer](#software-engineer) | 91 | 33 |
+| [Data Science](#data-science) | 48 | 14 |
 | [Cybersecurity](#cybersecurity) | 13 | 4 |
-| [Finance](#finance) | 9 | 2 |
-| [Accounting](#accounting) | 20 | 3 |
-| [Consulting](#consulting) | 9 | 2 |
+| [Finance](#finance) | 9 | 1 |
+| [Accounting](#accounting) | 16 | 3 |
+| [Consulting](#consulting) | 10 | 3 |
 | [Business Analyst](#business-analyst) | 10 | 0 |
-| [Marketing](#marketing) | 24 | 5 |
-| [Sales](#sales) | 71 | 18 |
-| [Operations](#operations) | 81 | 20 |
-| [Human Resources](#human-resources) | 45 | 10 |
+| [Marketing](#marketing) | 23 | 5 |
+| [Sales](#sales) | 71 | 19 |
+| [Operations](#operations) | 82 | 20 |
+| [Human Resources](#human-resources) | 44 | 9 |
 | [UX Design](#ux-design) | 5 | 2 |
-| [Hardware Engineering](#hardware-engineering) | 53 | 18 |
-| [Healthcare](#healthcare) | 397 | 98 |
-| [Research](#research) | 30 | 15 |
-| [Legal](#legal) | 16 | 2 |
-| [Education](#education) | 23 | 9 |
-| [Aviation](#aviation) | 22 | 1 |
-| [Skilled Trades](#skilled-trades) | 213 | 23 |
+| [Hardware Engineering](#hardware-engineering) | 47 | 16 |
+| [Healthcare](#healthcare) | 428 | 105 |
+| [Research](#research) | 32 | 16 |
+| [Legal](#legal) | 14 | 1 |
+| [Education](#education) | 23 | 8 |
+| [Aviation](#aviation) | 21 | 1 |
+| [Skilled Trades](#skilled-trades) | 217 | 21 |
 
 Internships: [README.md](README.md) · Employer-level H-1B data (CSV): [data/](data/)
 
@@ -44,17 +44,16 @@ Internships: [README.md](README.md) · Employer-level H-1B data (CSV): [data/](d
 
 ## Software Engineer
 
-104 open · 42 with H-1B evidence
+91 open · 33 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
-| [Clera](https://gofferx.com/companies/clera?ref=github) | [Founding Engineer](https://jobs.ashbyhq.com/Clera/8c2b0e2e-8dd2-4495-afaa-df2b97918f07) | San Francisco | Posting mentions visas: “Visa sponsorship policy was not provided.” | Nov 26 |
+| [Revature](https://gofferx.com/companies/revature?ref=github) | [Entry Level Software Developer](https://www.adzuna.com/land/ad/5980801047?se=jDtE1Wjq8RGjz-Es1Aa25A&v=6AE4C9DEA836508E29DE03BE789661A4EFB02BB4) | Northlake, DeKalb County | 2 filings, DOL FY2026 Q3 | Nov 27 |
 | [DEPT](https://gofferx.com/companies/dept?ref=github) | [DTNL / DTUK - AI Engineer Traineeship - UK & NL](https://job-boards.greenhouse.io/dept/jobs/8414501) | DTNL, DTUK | — | Nov 26 |
 | [Scout AI](https://gofferx.com/companies/scout-ai?ref=github) | [Software Engineer, Core Systems (New Grad, 2027)](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897) | Sunnyvale, CA | — | Nov 26 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [Software Engineer, Starlink Network](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) | Redmond, WA · Palo Alto, California, United States · Redmond, WA, United States | 34 filings, DOL FY2026 Q3 | Nov 26 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [Software Engineer, C++ (Starlink)](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) | Redmond, WA · Palo Alto, California, United States · Redmond, WA, United States | 34 filings, DOL FY2026 Q3 | Nov 26 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [Software Engineer, Low Latency Computing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002) | Palo Alto, CA · Palo Alto, California, United States · Redmond, WA, United State | 34 filings, DOL FY2026 Q3 | Nov 26 |
-| [CodeRabbit](https://gofferx.com/companies/coderabbit?ref=github) | [Software Engineer - New Grad](https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51) | San Francisco | 9 filings, DOL FY2026 Q3 | Nov 25 |
 | [Parallel Web Systems](https://gofferx.com/companies/parallel-web-systems?ref=github) | [Early Career Software Engineer, Developer Experience](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) | San Francisco | Posting mentions visas: “- Visa sponsorships” | Nov 25 |
 | [XPENG Motors](https://gofferx.com/companies/xpeng-motors?ref=github) | [Software Engineer - Computing Platform (New Graduate)](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) | Santa Clara, CA · Mountain View, California, United States | — | Nov 25 |
 | [Vestwell](https://gofferx.com/companies/vestwell?ref=github) | [Associate, Software Engineer](https://job-boards.greenhouse.io/vestwell/jobs/8209363003) | New York, NY \| Austin, TX \| King of Prussia, PA \| Scottsdale, AZ · Austin, Texas | — | Nov 25 |
@@ -92,17 +91,13 @@ Internships: [README.md](README.md) · Employer-level H-1B data (CSV): [data/](d
 | [Vertex Service Partners](https://gofferx.com/companies/vertex-service-partners?ref=github) | [Junior AI Engineer](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) | Charlotte, NC 28211 · Charlotte, North Carolina, United States | — | Nov 20 |
 | [Handshake](https://gofferx.com/companies/handshake?ref=github) | [Forward Deployed Engineer](https://jobs.ashbyhq.com/handshake/52be2db3-794d-466e-b3be-cae5d1ab5232) | San Francisco, CA | 29 filings, DOL FY2026 Q3 | Nov 20 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [Full Stack Software Engineer (Build Reliability)](https://boards.greenhouse.io/spacex/jobs/8955898002?gh_jid=8955898002) | Hawthorne, CA · Hawthorne, CA, United States | 34 filings, DOL FY2026 Q3 | Nov 20 |
-| [The Athletic](https://gofferx.com/companies/athletic?ref=github) | [iOS Engineer (Remote)](https://jobs.lever.co/theathletic/59407339-d281-40fc-99f4-a2ef81266dc9) | United States | — | Nov 20 |
 | [NBCUniversal](https://gofferx.com/companies/nbcuniversal?ref=github) | [Software Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000162791299-software-engineer) | New York, NEW YORK, United States | — | Nov 20 |
-| [Clera](https://gofferx.com/companies/clera?ref=github) | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/f6fb829e-bdcd-4a37-922d-7f8834db3db0) | San Francisco | Posting: “Visa sponsorship is available.” | Nov 20 |
 | [Further](https://gofferx.com/companies/further?ref=github) | [Graduate Program: Entry Level Analytics Developer 2027](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002) | Cleveland, Ohio · Cleveland, Ohio | Posting says no: “- Please note, we do not offer sponsorship for this role.” | Nov 20 |
-| [Apple](https://gofferx.com/companies/apple?ref=github) | [AR/VR Software Engineer - Spatial System UI, Vision Products Software](https://jobs.apple.com/en-us/details/200696147-0365/ar-vr-software-engineer-spatial-system-ui-vision-products-software) | Boulder, United States of America | 5,633 filings, DOL FY2026 Q3 | Nov 20 |
 | [Google](https://gofferx.com/companies/google?ref=github) | [Embedded Software Engineer, Quantum Control, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/123094508203057862-embedded-software-engineer-quantum-control-quantum-ai) | Goleta, CA, USA | 7,383 filings, DOL FY2026 Q3 | Nov 20 |
 | [Qualcomm](https://gofferx.com/companies/qualcomm?ref=github) | [DSP Applications Software Engineer](https://careers.qualcomm.com/careers/job/446722250161) | Austin, TX,US, US | 43 filings, DOL FY2026 Q3 | Nov 20 |
 | [Planet](https://gofferx.com/companies/planet?ref=github) | [Space Systems Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8302165) | San Francisco, CA | — | Nov 19 |
 | [OKX](https://gofferx.com/companies/okx?ref=github) | [Software Engineer, Card](https://job-boards.greenhouse.io/okx/jobs/8209722003) | San Jose, California, United States · San Jose, California, United States | — | Nov 19 |
 | [Cloudflare](https://gofferx.com/companies/cloudflare?ref=github) | [Software Engineer, Data Primitives](https://boards.greenhouse.io/cloudflare/jobs/8398779?gh_jid=8398779) | Hybrid · Austin, TX, United States · Lisboa, Lisboa, Portugal · London, United K | Posting says no: “Please note that any offer of employment may be conditioned on your authorization to receive software or technology controlled under these …” | Nov 19 |
-| [Apple](https://gofferx.com/companies/apple?ref=github) | [Software Engineer, Enterprise Technology Services (IdMS)](https://jobs.apple.com/en-us/details/200695814-0157/software-engineer-enterprise-technology-services-idms) | Austin, United States of America | 5,633 filings, DOL FY2026 Q3 | Nov 19 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [Backend Software Engineer, GNC (Starlink)](https://boards.greenhouse.io/spacex/jobs/8753321002?gh_jid=8753321002) | Redmond, WA · Redmond, WA, United States | 34 filings, DOL FY2026 Q3 | Nov 19 |
 | [Amazon](https://gofferx.com/companies/amazon?ref=github) | [Network Infrastructure Engineer I, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10609574/network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | US, OH, New Albany | — | Nov 19 |
 | [Amazon](https://gofferx.com/companies/amazon?ref=github) | [Software Engineer I, Commerce](https://www.amazon.jobs/en/jobs/10607758/software-engineer-i-commerce) | US, WA, Seattle | — | Nov 19 |
@@ -111,11 +106,9 @@ Internships: [README.md](README.md) · Employer-level H-1B data (CSV): [data/](d
 | [Kira Learning](https://gofferx.com/companies/kira-learning?ref=github) | [Software Engineer (Entry Level)](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7) | New York or San Francisco | 1 filings, DOL FY2026 Q3 | Nov 18 |
 | [ServiceNow](https://gofferx.com/companies/servicenow?ref=github) | [Software Engineer](https://jobs.smartrecruiters.com/ServiceNow/744000162380039-software-engineer) | Santa Clara, CALIFORNIA, United States | 544 filings, DOL FY2026 Q3 | Nov 18 |
 | [Berkshire Hathaway Energy](https://gofferx.com/companies/berkshire-hathaway-energy?ref=github) | [Software Engineer 1/2/3 - BHEPG](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006023) | Omaha, NE, United States | — | Nov 18 |
-| [Cambridgeconsultantslimited](https://gofferx.com/companies/cambridgeconsultantslimited?ref=github) | [Graduate Software Engineer - Defence & Security (2027 start)](https://www.arbeitnow.co.uk/jobs/companies/cambridgeconsultantslimited/graduate-software-engineer-defence-security-2027-start-370469) | — | — | Nov 18 |
 | [Twitch](https://gofferx.com/companies/twitch?ref=github) | [Software Engineer I, Commerce](https://job-boards.greenhouse.io/twitch/jobs/8949388002) | Seattle, WA · San Francisco, CA | 40 filings, DOL FY2026 Q3 | Nov 18 |
 | [Amazon](https://gofferx.com/companies/amazon?ref=github) | [Software Engineer I](https://www.amazon.jobs/en/jobs/10608848/software-engineer-i) | US, CA, San Francisco | — | Nov 18 |
 | [Relativity Space](https://gofferx.com/companies/relativity-space?ref=github) | [Software Engineer I (Factory Platform)](https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002) | Long Beach, California, United States · Long Beach, California, United States | — | Nov 17 |
-| [LinkedIn](https://gofferx.com/companies/linkedin?ref=github) | [Software Engineer, Systems and Infrastructure](https://jobs.smartrecruiters.com/LinkedIn3/744000162178160-software-engineer-systems-and-infrastructure-) | Bellevue, WA, United States | 1,046 filings, DOL FY2026 Q3 | Nov 17 |
 | [Benchling](https://gofferx.com/companies/benchling?ref=github) | [Software Engineer, Big Data Infrastructure](https://jobs.ashbyhq.com/benchling/6183438d-1ff6-4389-aff9-a0128ff3a407) | San Francisco, CA | 14 filings, DOL FY2026 Q3 | Nov 17 |
 | [Benchling](https://gofferx.com/companies/benchling?ref=github) | [Software Engineer, CDC](https://jobs.ashbyhq.com/benchling/baa78673-4c25-4d61-8888-2eac4c63d8c5) | San Francisco, CA | 14 filings, DOL FY2026 Q3 | Nov 17 |
 | [Roblox](https://gofferx.com/companies/roblox?ref=github) | [Software Engineer, Communication Safety](https://careers.roblox.com/jobs/8386848?gh_jid=8386848) | San Mateo, CA, United States · San Mateo, CA, United States | Posting mentions visas: “For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorizati…” | Nov 17 |
@@ -124,16 +117,13 @@ Internships: [README.md](README.md) · Employer-level H-1B data (CSV): [data/](d
 | [Arrive Logistics](https://gofferx.com/companies/arrive-logistics?ref=github) | [Site Reliability Engineer](https://jobs.lever.co/arrivelogistics/0ad60ec2-781c-400f-89b2-b567db30ade9) | Austin, TX | — | Nov 17 |
 | [xAI](https://gofferx.com/companies/xai?ref=github) | [Software Engineer, Ads Serving](https://job-boards.greenhouse.io/xai/jobs/5297311007) | Palo Alto, CA · Palo Alto, CA | — | Nov 17 |
 | [Google](https://gofferx.com/companies/google?ref=github) | [Software Engineer, Systems Research, PhD, Early Career](https://www.google.com/about/careers/applications/jobs/results/76908711519363782-software-engineer-systems-research-phd-early-career) | Sunnyvale, CA, USA · Seattle, WA, USA | 7,383 filings, DOL FY2026 Q3 | Nov 17 |
-| [Apple](https://gofferx.com/companies/apple?ref=github) | [Software Engineer, Application Developer Experience](https://jobs.apple.com/en-us/details/200695237-3337/software-engineer-application-developer-experience) | Seattle, United States of America | 5,633 filings, DOL FY2026 Q3 | Nov 17 |
 | [Amazon](https://gofferx.com/companies/amazon?ref=github) | [Systems Development Engineer, DC Robotics, Data Center Robotics](https://www.amazon.jobs/en/jobs/10606820/systems-development-engineer-dc-robotics-data-center-robotics) | US, WA, Seattle | — | Nov 17 |
 | [National Park Service](https://gofferx.com/companies/national-park-service?ref=github) | [Engineering Equipment Operator (Seasonal)](https://www.usajobs.gov/job/893117500) | Bar Harbor, Maine | — | Nov 17 |
 | [SBT Global, Inc.](https://gofferx.com/companies/sbt-global?ref=github) | [Junior Full Stack Developer - Bilingual in Korean](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016892096-junior-full-stack-developer-bilingual-in-korean) | Plano, TX, United States | — | Nov 16 |
 | [Mercor](https://gofferx.com/companies/mercor?ref=github) | [Software Engineer, Discovery](https://jobs.ashbyhq.com/mercor/5ece408b-0741-4917-a3f7-27d5acb25d57) | San Francisco | 46 filings, DOL FY2026 Q3 | Nov 16 |
 | [Absolics](https://gofferx.com/companies/absolics?ref=github) | [Production Automation Engineer](https://job-boards.greenhouse.io/absolicsinc/jobs/4509348009) | Covington, Georgia · Covington, Georgia, United States | — | Nov 16 |
-| [SAIC](https://gofferx.com/companies/saic?ref=github) | [Java Developer Junior](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619161) | Ashburn, VA, United States | — | Nov 16 |
 | [Verkada](https://gofferx.com/companies/verkada?ref=github) | [Backend Engineer - Connectivity](https://job-boards.greenhouse.io/verkada/jobs/5296748007) | San Mateo, CA United States · San Mateo, California, United States | Posting: “- We do sponsor and take over sponsorship of employment visas for this role.” | Nov 16 |
 | [Robinhood](https://gofferx.com/companies/robinhood?ref=github) | [Software Engineer, Backend - Government Products](https://boards.greenhouse.io/robinhood/jobs/8385931?gh_jid=8385931&t=gh_src%3D) | Menlo Park, CA; New York, NY | — | Nov 16 |
-| [Apple](https://gofferx.com/companies/apple?ref=github) | [Software Engineer, Freeform Application](https://jobs.apple.com/en-us/details/200693159-2926/software-engineer-freeform-application) | Pittsburgh, United States of America | 5,633 filings, DOL FY2026 Q3 | Nov 16 |
 | [Kairos Power](https://gofferx.com/companies/kairos-power?ref=github) | [SCADA Engineer](https://job-boards.greenhouse.io/kairospower/jobs/6236941004) | Alameda, CA or Albuquerque, NM · Alameda, California, United States · Albuquerqu | 1 filings, DOL FY2026 Q3 | Nov 16 |
 | [Starbridge](https://gofferx.com/companies/starbridge?ref=github) | [Software Engineer, Federal](https://jobs.ashbyhq.com/starbridge/7a86e5d3-0871-4a1f-a65d-bfadb7be3b4d) | New York City | — | Nov 16 |
 | [Canonical](https://gofferx.com/companies/canonical?ref=github) | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://job-boards.greenhouse.io/canonical/jobs/8379825) | Home based - Worldwide | — | Nov 16 |
@@ -149,18 +139,19 @@ Internships: [README.md](README.md) · Employer-level H-1B data (CSV): [data/](d
 | [LinkedIn](https://gofferx.com/companies/linkedin?ref=github) | [Software Engineer - Systems and Infrastructure](https://jobs.smartrecruiters.com/LinkedIn3/744000161375119-software-engineer-systems-and-infrastructure) | Mountain View, CA, United States | 1,046 filings, DOL FY2026 Q3 | Nov 12 |
 | [Commure](https://gofferx.com/companies/commure?ref=github) | [Software Engineer, Claims & AI Billing](https://jobs.ashbyhq.com/Commure/3380135f-ab20-44a4-b73f-8378ed40e1be) | Mountain View, CA | 42 filings, DOL FY2026 Q3 | Nov 12 |
 | [DMC Engineering](https://gofferx.com/companies/dmc-engineering?ref=github) | [Entry Level Software Engineer](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008) | Chicago (Headquarters); Seattle | Posting mentions visas: “Must be authorized to work in the U.S. without employer sponsorship now or in the future.” | Nov 12 |
-| [Rubrik](https://gofferx.com/companies/rubrik?ref=github) | [Software Engineer - Virtual Platform](https://www.rubrik.com/company/careers/departments/job.8351288?gh_jid=8351288) | Palo Alto, CA · Palo Alto, CA, United States | 111 filings, DOL FY2026 Q3 | Nov 11 |
-| [edmentum](https://gofferx.com/companies/edmentum?ref=github) | [Software Engineer I](https://job-boards.greenhouse.io/edmentum/jobs/6255572004) | Bloomington, Minnesota, United States · Bloomington, Minnesota, United States | 2 filings, DOL FY2026 Q3 | Nov 11 |
-| [Microsoft](https://gofferx.com/companies/microsoft?ref=github) | [Software Engineer 2 - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557055985) | Redmond, WA,US, US · Mountain View, CA,US, US · Mountain View, CA,US, US | 5,107 filings, DOL FY2026 Q3 | Nov 11 |
 
 More Software Engineer new grad roles, with filters: [Software Engineer on GofferX](https://gofferx.com/jobs/new-grad/software-engineer?ref=github)
 
 ## Data Science
 
-49 open · 15 with H-1B evidence
+48 open · 14 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Mthreerecruitingportal](https://gofferx.com/companies/mthreerecruitingportal?ref=github) | [Junior Data Engineer – London or Glasgow](https://www.arbeitnow.co.uk/jobs/companies/mthreerecruitingportal/junior-data-engineer-london-or-glasgow-414557) | — | — | Nov 27 |
+| [Mthreerecruitingportal](https://gofferx.com/companies/mthreerecruitingportal?ref=github) | [Junior Data Engineer – London, Glasgow](https://www.arbeitnow.co.uk/jobs/companies/mthreerecruitingportal/junior-data-engineer-london-glasgow-423381) | — | — | Nov 27 |
+| [National Institute of Standards and Technology](https://gofferx.com/companies/national-institute-of-standards-and?ref=github) | [Material Flow & Data Analyst](https://www.usajobs.gov/job/894342200) | Gaithersburg, Maryland | — | Nov 27 |
+| [Genesis10](https://gofferx.com/companies/genesis10?ref=github) | [Entry Level Data Engineer](https://www.adzuna.com/details/5980232183) | Newark, Essex County | 127 filings, DOL FY2026 Q3 | Nov 26 |
 | [Discord](https://gofferx.com/companies/discord?ref=github) | [Data Engineer](https://job-boards.greenhouse.io/discord/jobs/8942144002) | San Francisco Bay Area · San Francisco, California, United States | 32 filings, DOL FY2026 Q3 | Nov 26 |
 | [Scout AI](https://gofferx.com/companies/scout-ai?ref=github) | [AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027)](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) | Sunnyvale, CA | — | Nov 26 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [Systems Analyst, Supply Chain (Starlink)](https://boards.greenhouse.io/spacex/jobs/8940439002?gh_jid=8940439002) | Bastrop, TX · Bastrop, TX, United States | 34 filings, DOL FY2026 Q3 | Nov 25 |
@@ -194,22 +185,17 @@ More Software Engineer new grad roles, with filters: [Software Engineer on Goffe
 | [RVO Health](https://gofferx.com/companies/rvo-health?ref=github) | [People Data Analyst](https://job-boards.greenhouse.io/rvohealth/jobs/4755621005) | Remote- US · Charlotte, North Carolina, United States | Posting says no: “We do not provide visa sponsorship for this role at this time.” | Nov 18 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [Business Operations Analyst, Aviation (Starlink)](https://boards.greenhouse.io/spacex/jobs/8948347002?gh_jid=8948347002) | Woodinville, WA · Woodinville, Washington, United States | 34 filings, DOL FY2026 Q3 | Nov 18 |
 | [Armadin](https://gofferx.com/companies/armadin?ref=github) | [Attack Operations Center Analyst (Nights/Weekends)](https://jobs.ashbyhq.com/armadin/2a74d689-ffdd-4f0f-8b87-749a51906055) | Remote | Posting says no: “- Must be eligible to work in the US without sponsorship.” | Nov 17 |
+| [Faropoint](https://gofferx.com/companies/faropoint?ref=github) | [Analyst, Corporate Asset Management](https://job-boards.greenhouse.io/faropoint/jobs/5298170007) | Hoboken, New Jersey · Hoboken, New Jersey, United States | — | Nov 17 |
 | [Google](https://gofferx.com/companies/google?ref=github) | [Machine Learning Engineer, AI/ML Expert for Agents and TrustGraph, Google Ads](https://www.google.com/about/careers/applications/jobs/results/132867596763439814-machine-learning-engineer-aiml-expert-for-agents-and-trustgraph-google-ads) | Mountain View, CA, USA | 7,383 filings, DOL FY2026 Q3 | Nov 17 |
 | [Roblox](https://gofferx.com/companies/roblox?ref=github) | [\[2027\] Data Scientist - PhD Early Career - Safety](https://careers.roblox.com/jobs/8384186?gh_jid=8384186) | San Mateo, CA, United States · San Mateo, CA, United States | Posting mentions visas: “For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorizati…” | Nov 16 |
 | [DLR Group](https://gofferx.com/companies/dlr?ref=github) | [Smart Building Analyst](https://job-boards.greenhouse.io/dlrgroup/jobs/5464779008) | Chicago, Illinois, United States; Minneapolis, Minnesota, United States · Chicag | 12 filings, DOL FY2026 Q3 | Nov 16 |
-| [Blue Cross Blue Shield of Michigan](https://gofferx.com/companies/blue-cross-blue-shield-of-michigan?ref=github) | [Analyst Trainee - Data Analysis and Customer Service](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15154) | Detroit, MI, United States | 33 filings, DOL FY2026 Q3 | Nov 16 |
 | [SoFi](https://gofferx.com/companies/sofi?ref=github) | [Software Technical Analyst](https://job-boards.greenhouse.io/sofitechsolutions/jobs/8205568003) | UT - Sandy; UT - Cottonwood heights; FL - Jacksonville; TX - Frisco | — | Nov 16 |
 | [HICO Group AG](https://gofferx.com/companies/hico-ag?ref=github) | [Junior Consultant Planung & AI (100%) (w/m/d), CH, hybrid](https://www.arbeitnow.ch/jobs/companies/hico-group-ag/junior-bi-consultant-planung-100-ch-hybrid-ermatingen-452462) | Ermatingen | — | Nov 16 |
-| [Rheem](https://gofferx.com/companies/rheem?ref=github) | [Product Data Analyst I](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4581) | Fort Smith, AR, United States | — | Nov 16 |
 | [Triumph Labs](https://gofferx.com/companies/triumph?ref=github) | [Data Engineer](https://jobs.ashbyhq.com/triumph-arcade/8863c7e0-60a5-4775-b15b-d0e46329a230) | San Francisco HQ | 3 filings, DOL FY2026 Q3 | Nov 13 |
 | [OneStream](https://gofferx.com/companies/onestream?ref=github) | [AI eLearning Developer](https://job-boards.greenhouse.io/onestream/jobs/4464346009) | United States | Posting says no: “All candidates must be legally authorized to work for any company in the country where this position is located without sponsorship.” | Nov 13 |
 | [Protagonist](https://gofferx.com/companies/protagonist?ref=github) | [Strategic Communications Analyst](https://job-boards.greenhouse.io/protagonist/jobs/6261208004) | Washington, DC · District of Columbia, United States | — | Nov 13 |
-| [Apple](https://gofferx.com/companies/apple?ref=github) | [AI Software Engineer - Calendar Intelligence](https://jobs.apple.com/en-us/details/200694779-0836/ai-software-engineer-calendar-intelligence) | Cupertino, United States of America | 5,633 filings, DOL FY2026 Q3 | Nov 12 |
 | [FanDuel](https://gofferx.com/companies/fanduel?ref=github) | [Analytics Engineer](https://www.fanduel.careers/open-positions?gh_jid=8357302) | New York City | — | Nov 12 |
 | [Beta Technologies](https://gofferx.com/companies/beta?ref=github) | [ERP Master Data Specialist](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4262266009) | South Burlington, Vermont, United States · South Burlington, Vermont, United Sta | 5 filings, DOL FY2026 Q3 | Nov 12 |
-| [PA Consulting](https://gofferx.com/companies/pa-consulting?ref=github) | [Early Career \| Growth Strategy Analyst (2027)](https://jobs.smartrecruiters.com/PAConsulting/744000161325099-early-career-growth-strategy-analyst-2027-) | Chicago, , United States | — | Nov 12 |
-| [Caesars Entertainment](https://gofferx.com/companies/caesars-entertainment?ref=github) | [Analyst I, Casino Marketing Analytics - Corporate (Las Vegas)](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/91063) | Las Vegas, NV, United States | — | Nov 12 |
-| [Caesars Entertainment](https://gofferx.com/companies/caesars-entertainment?ref=github) | [Analyst I - Corporate (Las Vegas)](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/90004) | Las Vegas, NV, United States | — | Nov 12 |
 
 More Data Science new grad roles, with filters: [Data Science on GofferX](https://gofferx.com/jobs/new-grad/data-science?ref=github)
 
@@ -228,8 +214,8 @@ More Data Science new grad roles, with filters: [Data Science on GofferX](https:
 | [Amazon](https://gofferx.com/companies/amazon?ref=github) | [Security Engineer I, Stores Security- Healthcare Security](https://www.amazon.jobs/en/jobs/10609577/security-engineer-i-stores-security-healthcare-security) | US, WA, Seattle | — | Nov 19 |
 | [Amazon](https://gofferx.com/companies/amazon?ref=github) | [Security Engineer I, Security Incident Response Team (SIRT)](https://www.amazon.jobs/en/jobs/10608214/security-engineer-i-security-incident-response-team-sirt) | US, VA, Arlington | — | Nov 18 |
 | [GM financial](https://gofferx.com/companies/gm-financial?ref=github) | [Associate Cybersecurity Analyst](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261312) | Arlington, TX, United States | Posting mentions visas: “NOTE: We are unable to consider candidates who require visa sponsorship for this position” | Nov 17 |
-| [Google](https://gofferx.com/companies/google?ref=github) | [Security Engineer, DeepMind Agentic Detection and Response](https://www.google.com/about/careers/applications/jobs/results/143922037276975814-security-engineer-deepmind-agentic-detection-and-response) | New York, NY, USA | 7,383 filings, DOL FY2026 Q3 | Nov 17 |
 | [Google](https://gofferx.com/companies/google?ref=github) | [AI Solution Security Engineer](https://www.google.com/about/careers/applications/jobs/results/89793616712475334-ai-solution-security-engineer) | Chicago, IL, USA | 7,383 filings, DOL FY2026 Q3 | Nov 17 |
+| [Google](https://gofferx.com/companies/google?ref=github) | [Security Engineer, AI Protection](https://www.google.com/about/careers/applications/jobs/results/106254587828019910-security-engineer-ai-protection) | Seattle, WA, USA | 7,383 filings, DOL FY2026 Q3 | Nov 17 |
 | [cyberunity AG](https://gofferx.com/companies/cyberunity-ag?ref=github) | [Junior Network & IT Security Engineer (a)](https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/junior-network-it-security-engineer-a-frauenfeld-460887) | Frauenfeld | — | Nov 14 |
 | [City and County of San Francisco](https://gofferx.com/companies/city-and-county-of-san-francisco?ref=github) | [Workplace Security Analyst Trainee (9910) - Department of Public Health - EXEMPT](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016859665-workplace-security-analyst-trainee-9910-department-of-public-health-exempt) | San Francisco, CA, United States | Posting mentions visas: “All employees at the Department of Public Health work to advance equity, inclusion, and diversity with a specific lens and focus on race, e…” | Nov 14 |
 
@@ -237,10 +223,11 @@ More Cybersecurity new grad roles, with filters: [Cybersecurity on GofferX](http
 
 ## Finance
 
-9 open · 2 with H-1B evidence
+9 open · 1 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Driven Brands](https://gofferx.com/companies/driven-brands?ref=github) | [Finance Rotational Program](https://www.adzuna.com/details/5980830934) | US | — | Nov 27 |
 | [GM financial](https://gofferx.com/companies/gm-financial?ref=github) | [Financial Analyst I - Cash Management](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261333) | Fort Worth, TX, United States | Posting mentions visas: “NOTE: We are unable to consider candidates who require visa sponsorship for this position” | Nov 24 |
 | [Ramp](https://gofferx.com/companies/ramp?ref=github) | [Associate, GTM Finance](https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317) | New York, NY (HQ) | — | Nov 23 |
 | [Amazon](https://gofferx.com/companies/amazon?ref=github) | [2027 MBA Finance Leadership Development Program (FLDP) - FTE](https://www.amazon.jobs/en/jobs/10610940/2027-mba-finance-leadership-development-program-fldp-fte) | US, WA, Seattle | — | Nov 21 |
@@ -249,16 +236,16 @@ More Cybersecurity new grad roles, with filters: [Cybersecurity on GofferX](http
 | [iazbqy](https://gofferx.com/companies/iazbqy?ref=github) | [Finance Development Program- Controller Associate](https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004958) | CA, United States | — | Nov 17 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [Financial Analyst](https://boards.greenhouse.io/spacex/jobs/8940627002?gh_jid=8940627002) | Starbase, TX · Austin, Texas, United States · Hawthorne, CA, United States · Bro | 34 filings, DOL FY2026 Q3 | Nov 13 |
 | [Accenture](https://gofferx.com/companies/accenture?ref=github) | [Finance Business Partner (San Antonio, TX)](https://boards.greenhouse.io/accenturefederalservices/jobs/4728536006?gh_jid=4728536006) | San Antonio, TX · San Antonio, Texas, United States | Posting says no: “Applicants for employment in the US must have work authorization that does not now or in the future require sponsorship of a visa for emplo…” | Nov 12 |
-| [Mercor](https://gofferx.com/companies/mercor?ref=github) | [Finance GTM Associate](https://jobs.ashbyhq.com/mercor/13f1572d-bd7c-449f-b42e-d7ae6f40ca2e) | San Francisco | 46 filings, DOL FY2026 Q3 | Nov 11 |
 
 More Finance new grad roles, with filters: [Finance on GofferX](https://gofferx.com/jobs/new-grad/finance?ref=github)
 
 ## Accounting
 
-20 open · 3 with H-1B evidence
+16 open · 3 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Accounting Technician](https://www.usajobs.gov/job/894427900) | Indianapolis, Indiana | 1 filings, DOL FY2026 Q3 | Nov 27 |
 | [Defense Finance and Accounting Service](https://gofferx.com/companies/defense-finance-and-accounting-service?ref=github) | [ACCOUNTANT](https://www.usajobs.gov/job/894143800) | Cleveland, Ohio | — | Nov 25 |
 | [Office of Personnel Management](https://gofferx.com/companies/office-of-personnel-management?ref=github) | [Auditor](https://www.usajobs.gov/job/894109100) | Multiple Locations | — | Nov 24 |
 | [Squarespace](https://gofferx.com/companies/squarespace?ref=github) | [Accountant](http://www.squarespace.com/about/careers?gh_jid=8402025) | New York City · New York City | 14 filings, DOL FY2026 Q3 | Nov 23 |
@@ -269,25 +256,21 @@ More Finance new grad roles, with filters: [Finance on GofferX](https://gofferx.
 | [Hillsborough County Sheriff's Office](https://gofferx.com/companies/hillsborough-county-sheriff-s-office?ref=github) | [Accountant 1 (Accounts Payable)- 09583](https://www.adzuna.com/details/5974017292) | US | — | Nov 21 |
 | [Significance](https://gofferx.com/companies/significance?ref=github) | [Internal Controls and Audit Support Analyst](https://jobs.lever.co/significanceinc/d8a6cb7d-bf46-48c4-bc11-cb03de073f59) | O'Fallon, IL | — | Nov 20 |
 | [Significance](https://gofferx.com/companies/significance?ref=github) | [IT Audit Analyst](https://jobs.lever.co/significanceinc/573ca5dc-ec0b-4757-97cf-2c11f49d2ae9) | O'Fallon, IL | — | Nov 20 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Accounting Technician](https://www.usajobs.gov/job/893897400) | Ann Arbor, Michigan | 1 filings, DOL FY2026 Q3 | Nov 20 |
 | [Affirm](https://gofferx.com/companies/affirm?ref=github) | [Internal Auditor I (2027 Early Career Program)](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | New York, New York, United States · New York, New York, United States | Posting says no: “Please note that visa sponsorship is not available for this position.” | Nov 19 |
 | [Air Force Services Agency](https://gofferx.com/companies/air-force-services-agency?ref=github) | [Accounting Technician (Accounts Payable)](https://www.usajobs.gov/job/893598100) | Kelly AFB, Texas | — | Nov 19 |
 | [Deloitte](https://gofferx.com/companies/deloitte?ref=github) | [US C - Audit & Assurance – Analyst – Technology Controls Advisory (Japanese Services Group) – Summer/Fall 2027, Winter 2028](https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Analyst-Technology-Controls-Advisory-Japanese-Services-Group-Summer-Fall-2027-Winter-2028/376085) | — | Posting mentions visas: “- Limited immigration sponsorship may be available” | Nov 19 |
 | [Chime](https://gofferx.com/companies/chime?ref=github) | [Associate, Assurance & Testing](https://boards.greenhouse.io/chime/jobs/8904561002?gh_jid=8904561002) | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA · Chicago, Illinois, | — | Nov 18 |
 | [Odys Aviation](https://gofferx.com/companies/odys-aviation?ref=github) | [Systems Verification & Development Assurance Engineer](https://jobs.ashbyhq.com/odys-aviation/bde4984d-daa9-40a3-a5ff-4a35fbec29ca) | Long Beach CA | 4 filings, DOL FY2026 Q3 | Nov 16 |
-| [United States Army Installation Management Command](https://gofferx.com/companies/united-states-army-installation-management-command?ref=github) | [ACCOUNTING TECHNICIAN, NF-03](https://www.usajobs.gov/job/892760600) | Fort Sam Houston, Texas | — | Nov 13 |
-| [Bonneville Power Administration](https://gofferx.com/companies/bonneville-power-administration?ref=github) | [Accountant](https://www.usajobs.gov/job/892859700) | Portland, Oregon | — | Nov 13 |
-| [Commander, Navy Installations Command](https://gofferx.com/companies/commander-navy-installations-command?ref=github) | [Accounting Technician](https://www.usajobs.gov/job/892586800) | Norfolk, Virginia | — | Nov 13 |
-| [galaxydigitalservices](https://gofferx.com/companies/galaxydigitalservices?ref=github) | [Compensation Analysis & Accounting](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6254358004) | New York, NY · Dallas, Texas, United States | — | Nov 12 |
 
 More Accounting new grad roles, with filters: [Accounting on GofferX](https://gofferx.com/jobs/new-grad/accounting?ref=github)
 
 ## Consulting
 
-9 open · 2 with H-1B evidence
+10 open · 3 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Bank of America](https://gofferx.com/companies/bank-of-america?ref=github) | [Customer Segment Consultant I - FC Operations Approval Team](https://www.adzuna.com/land/ad/5980505542?se=bjRp6znq8RGTV_HKVFOxpA&v=6984E5AE0F396B887F585615704F062810E7B59B) | Chandler, Maricopa County | 1 filings, DOL FY2026 Q3 | Nov 27 |
 | [Windsor Communities](https://gofferx.com/companies/windsor-communities?ref=github) | [Area Leasing Consultant I](https://www.adzuna.com/details/5979813274) | Atlanta, Fulton County | — | Nov 26 |
 | [Ramp](https://gofferx.com/companies/ramp?ref=github) | [Solutions Consultant, Commercial](https://jobs.ashbyhq.com/ramp/220e674a-fc70-439f-bacf-687553ca59c9) | Remote (US) | — | Nov 25 |
 | [Haeger Consulting GmbH](https://gofferx.com/companies/haeger-consulting?ref=github) | [Junior Consultant Softwareentwicklung – Java, Spring*](https://www.arbeitnow.com/jobs/companies/haeger-consulting-gmbh/junior-consultant-softwareentwicklung-java-spring-bonn-388821) | Bonn | — | Nov 25 |
@@ -321,10 +304,11 @@ More Business Analyst new grad roles, with filters: [Business Analyst on GofferX
 
 ## Marketing
 
-24 open · 5 with H-1B evidence
+23 open · 5 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Commander, Navy Installations Command](https://gofferx.com/companies/commander-navy-installations-command?ref=github) | [Marketing Assistant (Sign on Bonus Eligible)](https://www.usajobs.gov/job/880819500) | Pensacola, Florida | Posting mentions visas: “Oversee commercial sponsorship and advertising proposals, solicitation of potential sponsors, sponsorship agreements and reports incoherenc…” | Nov 27 |
 | [HeartFlow](https://gofferx.com/companies/heartflow?ref=github) | [Marketing Associate Contractor](https://job-boards.greenhouse.io/heartflowinc/jobs/6271440004) | Rohnert Park, California; San Francisco, California · Rohnert Park, California, | 11 filings, DOL FY2026 Q3 | Nov 25 |
 | [simplisafe](https://gofferx.com/companies/simplisafe?ref=github) | [Offline Assistant Media Mgr -Influencer/Creator Marketing](https://job-boards.greenhouse.io/simplisafe/jobs/8417239) | Boston, MA · Boston, MA, United States | 7 filings, DOL FY2026 Q3 | Nov 25 |
 | [The Wonderful Company](https://gofferx.com/companies/wonderful?ref=github) | [Specialist, Paid Social Media](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000163561479-specialist-paid-social-media) | Los Angeles, CA, United States | 10 filings, DOL FY2026 Q3 | Nov 25 |
@@ -347,21 +331,21 @@ More Business Analyst new grad roles, with filters: [Business Analyst on GofferX
 | [Harvey](https://gofferx.com/companies/harvey?ref=github) | [Marketing Coordinator, Brand Partnerships](https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8) | New York | — | Nov 14 |
 | [FanDuel](https://gofferx.com/companies/fanduel?ref=github) | [Customer Marketing Coordinator, Comms](https://www.fanduel.careers/open-positions?gh_jid=8351122) | New York City | — | Nov 14 |
 | [edmentum](https://gofferx.com/companies/edmentum?ref=github) | [Full Time Virtual Teacher, CTE Business/Marketing (MN)](https://job-boards.greenhouse.io/edmentum/jobs/6256309004) | United States | 2 filings, DOL FY2026 Q3 | Nov 12 |
-| [Caesars Entertainment](https://gofferx.com/companies/caesars-entertainment?ref=github) | [Marketing Campaign Associate I - Corporate (Atlantic City)](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/87418) | Atlantic City, NJ, United States | — | Nov 11 |
-| [Caesars Entertainment](https://gofferx.com/companies/caesars-entertainment?ref=github) | [Marketing Campaign Associate I - Corporate (Las Vegas)](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/81076) | Las Vegas, NV, United States | — | Nov 11 |
 
 More Marketing new grad roles, with filters: [Marketing on GofferX](https://gofferx.com/jobs/new-grad/marketing?ref=github)
 
 ## Sales
 
-71 open · 18 with H-1B evidence
+71 open · 19 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Jerry](https://gofferx.com/companies/jerry?ref=github) | [Remote Sales Agent (Insurtech Startup)](https://jobs.ashbyhq.com/Jerry.ai/694aad38-e5ef-4d24-aac3-9057abb0a013) | Las Vegas, Nevada | — | Nov 27 |
+| [SPECTRUM](https://gofferx.com/companies/spectrum?ref=github) | [Entry Level Sales](https://www.adzuna.com/land/ad/5981038465?se=WjgYnpfq8RGjX_EoRlpwQg&v=0C9CAFA3707FB1B4837C424BAB1E227A6C7A733A) | Pike Road, Montgomery County | Posting mentions visas: “This role requires the ability to work lawfully in the U.S. without employment-based immigration sponsorship, now or in the future.” | Nov 27 |
+| [Traba](https://gofferx.com/companies/traba?ref=github) | [Sales Development Representative - Summer 2027 Graduates](https://www.adzuna.com/details/5980830511) | New York City, New York | 14 filings, DOL FY2026 Q3 | Nov 27 |
 | [Jerry](https://gofferx.com/companies/jerry?ref=github) | [Insurance Sales Agent (Remote)](https://jobs.ashbyhq.com/Jerry.ai/f2ae3410-6d48-4170-ba5d-2fb1d44db175) | Houston, Texas | — | Nov 26 |
 | [Stratford Davis](https://gofferx.com/companies/stratford-davis?ref=github) | [Entry Level Account Executive (Work From Home)](https://www.adzuna.com/details/5980051140) | Olathe, Johnson County | — | Nov 26 |
 | [Jerry](https://gofferx.com/companies/jerry?ref=github) | [Inbound Insurance Sales Representative (Remote)](https://jobs.ashbyhq.com/Jerry.ai/b9db293b-34d5-45ba-8de4-1f59f05cc558) | Atlanta, Georgia | — | Nov 25 |
-| [Spectrum](https://gofferx.com/companies/spectrum?ref=github) | [Entry Level Sales](https://www.adzuna.com/land/ad/5979087879?se=3DulQlXp8RG-wPEOTv1Pjw&v=3618D77080129112DD580E411D0C2D1D28AF02D9) | US | Posting mentions visas: “This role requires the ability to work lawfully in the U.S. without employment-based immigration sponsorship, now or in the future.” | Nov 25 |
 | [ID.me](https://gofferx.com/companies/id-me?ref=github) | [Sales Development Representative - Healthcare](https://job-boards.greenhouse.io/idme/jobs/8209635003) | McLean, Virginia · McLean, Virginia | — | Nov 25 |
 | [Red Bull](https://gofferx.com/companies/red-bull?ref=github) | [Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000163759609-sales-trainee) | Louisville, KY, United States | — | Nov 25 |
 | [Red Bull](https://gofferx.com/companies/red-bull?ref=github) | [Sales_Sales Trainee](https://jobs.smartrecruiters.com/RedBull/744000163746887-sales-sales-trainee) | Santa Maria, CA, United States | — | Nov 25 |
@@ -387,7 +371,6 @@ More Marketing new grad roles, with filters: [Marketing on GofferX](https://goff
 | [LangChain](https://gofferx.com/companies/langchain?ref=github) | [Agent Engineer, Pre-sales](https://jobs.ashbyhq.com/langchain/32c6fe13-76e0-49a2-849d-991014416987) | San Francisco, CA | 13 filings, DOL FY2026 Q3 | Nov 20 |
 | [Expeditors](https://gofferx.com/companies/expeditors?ref=github) | [Sales Trainee](https://jobs.smartrecruiters.com/Expeditors/744000162763749-sales-trainee) | Salt Lake City, UT, United States | — | Nov 20 |
 | [Toast](https://gofferx.com/companies/toast?ref=github) | [Territory Account Executive , SMB - Media, PA](https://careers.toasttab.com/jobs?gh_jid=8406160) | Media, PA · Huntsville, Alabama, United States | — | Nov 20 |
-| [Crown Medical, Inc.](https://gofferx.com/companies/crown-medical?ref=github) | [Sales Representative – Medical Equipment (Entry Level)](https://www.adzuna.com/details/5973168553) | Las Vegas, Clark County | — | Nov 20 |
 | [Okta](https://gofferx.com/companies/okta?ref=github) | [SMB Customer Account Executive](https://www.okta.com/company/careers/opportunity/8404911?gh_jid=8404911) | San Francisco, CA, United States · San Francisco, CA, United States | 93 filings, DOL FY2026 Q3 | Nov 20 |
 | [Datadog](https://gofferx.com/companies/datadog?ref=github) | [Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking](https://careers.datadoghq.com/detail/8386590/?gh_jid=8386590) | Boston, Massachusetts, USA · Boston, MA, United States | 63 filings, DOL FY2026 Q3 | Nov 20 |
 | [Datadog](https://gofferx.com/companies/datadog?ref=github) | [Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking](https://careers.datadoghq.com/detail/8386199/?gh_jid=8386199) | Boston, Massachusetts, USA · Boston, MA, United States | 63 filings, DOL FY2026 Q3 | Nov 20 |
@@ -401,7 +384,6 @@ More Marketing new grad roles, with filters: [Marketing on GofferX](https://goff
 | [Toast](https://gofferx.com/companies/toast?ref=github) | [Territory Account Executive, SMB - Sandusky, OH](https://careers.toasttab.com/jobs?gh_jid=8400879) | Cleveland, OH · Huntsville, Alabama, United States | — | Nov 18 |
 | [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Sales Store Checker](https://www.usajobs.gov/job/893487100) | Tripler Army Medical Center, Hawaii | — | Nov 18 |
 | [sharpelectronics](https://gofferx.com/companies/sharpelectronics?ref=github) | [Sales Coordinator](https://job-boards.greenhouse.io/sharpelectronics/jobs/4510595009) | Downers Grove, Illinois, United States · Downers Grove, Illinois, United States | Posting says no: “All applicants must be authorized to work in the US without sponsorship.” | Nov 18 |
-| [Jerry](https://gofferx.com/companies/jerry?ref=github) | [Remote Sales Agent (Insurtech Startup)](https://jobs.ashbyhq.com/Jerry.ai/118257d6-5a95-4372-b8ec-b185329f1300) | Las Vegas, Nevada | — | Nov 17 |
 | [Elastic](https://gofferx.com/companies/elastic?ref=github) | [Inside Account Executive (Hunter AE) - West](https://jobs.elastic.co/jobs?gh_jid=8397002&gh_jid=8397002) | California, United States · 88 Kearny St Floor 19 San Francisco, CA 94108 | — | Nov 17 |
 | [Axon](https://gofferx.com/companies/axon?ref=github) | [Account Executive, Mid City](https://job-boards.greenhouse.io/axon/jobs/8207541003) | New York, New York, United States · Boston, Massachusetts, United States | — | Nov 17 |
 | [Hearst](https://gofferx.com/companies/hearst?ref=github) | [Sales Assistant](https://job-boards.greenhouse.io/hearst/jobs/4504374009) | New York, NY, United States | — | Nov 17 |
@@ -434,10 +416,19 @@ More Sales new grad roles, with filters: [Sales on GofferX](https://gofferx.com/
 
 ## Operations
 
-81 open · 20 with H-1B evidence
+82 open · 20 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Supervisory Facility Operations Specialist](https://www.usajobs.gov/job/894417600) | Houston, Texas | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Purchasing Agent](https://www.usajobs.gov/job/894410000) | Tyler, Texas | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Applied Materials](https://gofferx.com/companies/applied-materials?ref=github) | [Customer Business Operations Specialist I](https://www.adzuna.com/details/5980802427) | Santa Clara, Santa Clara County | 477 filings, DOL FY2026 Q3 | Nov 27 |
+| [Teampicnic](https://gofferx.com/companies/teampicnic?ref=github) | [Graduate Operations Supervisor (m/w/d)](https://www.arbeitnow.com/jobs/companies/teampicnic/graduate-operations-supervisor-lubeck-schleswig-holstein-324945) | Lübeck, Schleswig-Holstein | — | Nov 27 |
+| [Penske Truck Rental](https://gofferx.com/companies/penske-truck-rental?ref=github) | [Truck Driver - CDL Class A - Penske Logistics](https://www.adzuna.com/details/5980529259) | Forks, Northampton County | — | Nov 27 |
+| [Military Spouse Corporate Career Network](https://gofferx.com/companies/military-spouse-corporate-career-network?ref=github) | [Operations Trainee - Middletown, CA](https://www.adzuna.com/details/5980505047) | Anderson Springs, Lake County | — | Nov 27 |
+| [Penske Truck Rental](https://gofferx.com/companies/penske-truck-rental?ref=github) | [Truck Driver - CDL Class B - Penske Logistics](https://www.adzuna.com/details/5980232143) | Davenport, Scott County | — | Nov 26 |
+| [Penske Truck Leasing](https://gofferx.com/companies/penske-truck-leasing?ref=github) | [Truck Driver - Class A Floater - Penske Logistics](https://www.adzuna.com/land/ad/5980210131?se=9L4eIQzq8RGn5KEEN1sVmQ&v=1C3B88A89E9574907587E32B7F27F2F695A2BEB4) | Perrysburg, Wood County | — | Nov 26 |
+| [Penske Truck Leasing](https://gofferx.com/companies/penske-truck-leasing?ref=github) | [Truck Driver - CDL Class A - Penske Logistics](https://www.adzuna.com/land/ad/5980210126?se=9L4eIQzq8RGn5KEEN1sVmQ&v=3C6DBF1923027B61134AF617C86A7ED7CD47D236) | Coppell, Dallas | — | Nov 26 |
 | [BSI Software](https://gofferx.com/companies/bsi-software?ref=github) | [Junior Cloud Operations Engineer (all genders) CH](https://www.arbeitnow.ch/jobs/companies/bsi-software/remote-junior-cloud-operations-engineer-all-genders-ch-baar-288099) | Homeoffice | — | Nov 26 |
 | [Penske Truck Leasing](https://gofferx.com/companies/penske-truck-leasing?ref=github) | [Truck Driver - Class B Hazmat - Penske Logistics](https://www.adzuna.com/land/ad/5979087736?se=3DulQlXp8RG-wPEOTv1Pjw&v=749351FBE37D716C7513A67BD8CF44A65511136E) | Mount Vernon, Jersey County | — | Nov 25 |
 | [Saronic](https://gofferx.com/companies/saronic?ref=github) | [Mission Operations Engineer (Program)](https://jobs.ashbyhq.com/saronic/3e2a78e3-31a9-4a25-8aaa-00ca9b531927) | San Diego, CA | — | Nov 25 |
@@ -453,7 +444,6 @@ More Sales new grad roles, with filters: [Sales on GofferX](https://gofferx.com/
 | [United States Space Force](https://gofferx.com/companies/united-states-space-force?ref=github) | [BOWLING OPERATIONS SUPERVISOR](https://www.usajobs.gov/job/894374500) | Patrick AFB, Florida | — | Nov 25 |
 | [Lendable](https://gofferx.com/companies/lendable?ref=github) | [FinTech Operations Graduate (Customer Support)](https://www.arbeitnow.co.uk/jobs/companies/lendable/fintech-operations-graduate-customer-support-chatham-460043) | Chatham | — | Nov 25 |
 | [Lendable](https://gofferx.com/companies/lendable?ref=github) | [Graduate Customer Operations Agent (UK)](https://www.arbeitnow.co.uk/jobs/companies/lendable/graduate-customer-operations-agent-uk-chatham-169399) | Chatham | — | Nov 25 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Purchasing Agent](https://www.usajobs.gov/job/894327800) | Muskogee, Oklahoma | 1 filings, DOL FY2026 Q3 | Nov 25 |
 | [Air Force District of Washington](https://gofferx.com/companies/air-force-district-of-washington?ref=github) | [CLUB OPERATIONS ASSISTANT](https://www.usajobs.gov/job/894327400) | Joint Base Anacostia-Bolling, District of Columbia | — | Nov 25 |
 | [U.S. Marine Corps](https://gofferx.com/companies/u-s-marine-corps?ref=github) | [TRAINING SPECIALIST (BUSINESS OPERATIONS) NF3](https://www.usajobs.gov/job/894327000) | Twentynine Palms, California | — | Nov 25 |
 | [Space Training and Readiness Command](https://gofferx.com/companies/space-training-and-readiness-command?ref=github) | [Logistics Management Specialist](https://www.usajobs.gov/job/894308100) | Peterson AFB, Colorado | — | Nov 25 |
@@ -478,7 +468,6 @@ More Sales new grad roles, with filters: [Sales on GofferX](https://gofferx.com/
 | [WCG Clinical](https://gofferx.com/companies/wcg-clinical?ref=github) | [IRB Operations Specialist 1](https://www.adzuna.com/land/ad/5975105153?se=5DrJJ3rm8RGxz9-eUdfqSQ&v=86D5F71C007326951C9795E6300B97060ABEE751) | Nashville, Davidson County | 7 filings, DOL FY2026 Q3 | Nov 22 |
 | [Penske](https://gofferx.com/companies/penske?ref=github) | [Truck Driver - CDL Class A Flex - Penske Logistics](https://www.adzuna.com/details/5974918401) | Perrysburg, Wood County | — | Nov 22 |
 | [shield](https://gofferx.com/companies/shield?ref=github) | [Associate Sourcing Specialist (6602)](https://jobs.ashbyhq.com/shield/26bad664-d6c5-4d15-91c5-903af0209dd4) | Dallas, TX, US | — | Nov 21 |
-| [Teampicnic](https://gofferx.com/companies/teampicnic?ref=github) | [Graduate Operations Supervisor (m/w/d)](https://www.arbeitnow.com/jobs/companies/teampicnic/graduate-operations-supervisor-herne-north-rhine-westphalia-142795) | Herne, North Rhine-Westphalia | — | Nov 21 |
 | [Kelly Services](https://gofferx.com/companies/kelly-services?ref=github) | [Junior Site Logistics Technician (Lab Runner)](https://www.adzuna.com/details/5974342554) | Deer Park, Harris County | 40 filings, DOL FY2026 Q3 | Nov 21 |
 | [Tyson Breeders](https://gofferx.com/companies/tyson-breeders?ref=github) | [Operations Management Trainee- 1st Shift- Forest Growout, Mississippi](https://www.adzuna.com/details/5974015582) | Forest, Scott County | — | Nov 21 |
 | [FIS Capital Markets](https://gofferx.com/companies/fis-capital-markets?ref=github) | [Production Operations Associate I](https://www.adzuna.com/details/5973657911) | US | — | Nov 21 |
@@ -493,7 +482,6 @@ More Sales new grad roles, with filters: [Sales on GofferX](https://gofferx.com/
 | [Kasa Living](https://gofferx.com/companies/kasa-living?ref=github) | [Hospitality Operations Associate](https://job-boards.greenhouse.io/kasa/jobs/8207416003) | St. Petersburg, Florida · San Francisco, California, United States | — | Nov 19 |
 | [Defense Logistics Agency](https://gofferx.com/companies/defense-logistics-agency?ref=github) | [Purchasing Agent](https://www.usajobs.gov/job/893640100) | Naval Shipyard, Portsmouth, Virginia | — | Nov 19 |
 | [United States Army Installation Management Command](https://gofferx.com/companies/united-states-army-installation-management-command?ref=github) | [Operations Assistant NF-02](https://www.usajobs.gov/job/893630800) | Multiple Locations | — | Nov 19 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Purchasing Agent - Prosthetics](https://www.usajobs.gov/job/893595400) | Philadelphia, Pennsylvania | 1 filings, DOL FY2026 Q3 | Nov 19 |
 | [U.S. Coast Guard](https://gofferx.com/companies/u-s-coast-guard?ref=github) | [Purchasing Agent](https://www.usajobs.gov/job/893564000) | Portsmouth, Virginia | — | Nov 19 |
 | [Fortell](https://gofferx.com/companies/fortell?ref=github) | [Clinic Operations Specialist - Boston, MA](https://jobs.ashbyhq.com/fortell/3c5cf1dd-400b-4235-85a6-2336909555cb) | Boston area | — | Nov 19 |
 | [Air Force Materiel Command](https://gofferx.com/companies/air-force-materiel-command?ref=github) | [FIREFIGHTER (HAZARDOUS MATERIALS OPERATIONS) - DIRECT HIRE AUTHORITY](https://www.usajobs.gov/job/893429300) | Eglin AFB, Florida | — | Nov 19 |
@@ -514,20 +502,17 @@ More Sales new grad roles, with filters: [Sales on GofferX](https://gofferx.com/
 | [SoFi](https://gofferx.com/companies/sofi?ref=github) | [Network Operations Engineer — IT Infrastructure](https://job-boards.greenhouse.io/sofitechsolutions/jobs/8201653003) | San Francisco, California | — | Nov 12 |
 | [Castelion](https://gofferx.com/companies/castelion?ref=github) | [Purchasing Coordinator](https://job-boards.greenhouse.io/castelioncorporation/jobs/4504627009) | Torrance, CA · 19951 Mariner Ave, Torance, CA 90503 | — | Nov 12 |
 | [Alarm.com](https://gofferx.com/companies/alarm-com?ref=github) | [Support Operations Associate I](https://job-boards.greenhouse.io/alarmcom/jobs/8933496002) | Bloomington, Minnesota · Bloomington, Minnesota | Posting mentions visas: “Please note that sponsorship of new applicants for employment authorization, or any other immigration-related support, is not available for…” | Nov 12 |
-| [Sinclair](https://gofferx.com/companies/sinclair?ref=github) | [Strategic Sourcing Associate](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17622) | Hunt Valley, MD, United States | Posting says no: “Please note that this position is not eligible for visa sponsorship, including employer sponsorship for an H-1B visa, OPT-STEM employment, …” | Nov 12 |
-| [Ramp](https://gofferx.com/companies/ramp?ref=github) | [Risk Operations Specialist, Onboarding](https://jobs.ashbyhq.com/ramp/55bd9ab4-8edc-4493-b577-4277ad2f9ae6) | New York, NY (HQ) | — | Nov 12 |
-| [Rocket Lab Corporation](https://gofferx.com/companies/rocket-lab?ref=github) | [Test and Launch Operations Engineer I - Avionics](https://job-boards.greenhouse.io/rocketlab/jobs/8010571003) | Wallops Island, VA · Wallops Island, Virginia, United States | — | Nov 12 |
-| [Fanatics](https://gofferx.com/companies/fanatics?ref=github) | [Business Operations Associate](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4502307009) | New York, NY, United States · New York, New York, United States | 29 filings, DOL FY2026 Q3 | Nov 11 |
-| [SambaNova](https://gofferx.com/companies/sambanova?ref=github) | [Data Center Operations Technician](https://sambanova.ai/sambanova-available-positions/?gh_jid=6255456004) | Santa Clara, California, United States · Santa Clara, California, United States | — | Nov 11 |
 
 More Operations new grad roles, with filters: [Operations on GofferX](https://gofferx.com/jobs/new-grad/operations?ref=github)
 
 ## Human Resources
 
-45 open · 10 with H-1B evidence
+44 open · 9 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Federal Emergency Management Agency](https://gofferx.com/companies/federal-emergency-management-agency?ref=github) | [Human Resources Specialist](https://www.usajobs.gov/job/893989100) | Multiple Locations | — | Nov 27 |
+| [U.S. Military Entrance Processing Command](https://gofferx.com/companies/u-s-military-entrance-processing-command?ref=github) | [Human Resources Assistant (Military/Office Automation)](https://www.usajobs.gov/job/893915700) | Fort Meade, Maryland | — | Nov 27 |
 | [Clay](https://gofferx.com/companies/clay?ref=github) | [Early Career Recruiter](https://jobs.ashbyhq.com/claylabs/49be9f38-09e2-4b89-8d06-eeac07c30f55) | New York | — | Nov 25 |
 | [Air Education and Training Command](https://gofferx.com/companies/air-education-and-training-command?ref=github) | [HUMAN RESOURCES ASSISTANT](https://www.usajobs.gov/job/894351500) | Vance AFB, Oklahoma | — | Nov 25 |
 | [US Army Civilian Human Resources Agency](https://gofferx.com/companies/us-army-civilian-human-resources-agency?ref=github) | [Human Resources Specialist (NAF/Developmental) - NF-03/04](https://www.usajobs.gov/job/894352300) | Wheeler Army Airfield, Hawaii | — | Nov 25 |
@@ -549,10 +534,8 @@ More Operations new grad roles, with filters: [Operations on GofferX](https://go
 | [Food Safety and Inspection Service](https://gofferx.com/companies/food-safety-and-inspection-service?ref=github) | [Human Resources Assistant (Recent Graduate)](https://www.usajobs.gov/job/893747300) | Multiple Locations | — | Nov 23 |
 | [Immigration and Customs Enforcement](https://gofferx.com/companies/immigration-and-customs-enforcement?ref=github) | [Human Resources Assistant (OA) Retirement & Benefits](https://www.usajobs.gov/job/893715800) | Multiple Locations | Posting mentions visas: “Immigration and Customs Enforcement, Office of Human Capital, Retirement and Benefits Unit, in Irving, Texas” | Nov 23 |
 | [National Institutes of Health](https://gofferx.com/companies/national-institutes-of-health?ref=github) | [Human Resources Specialist](https://www.usajobs.gov/job/893771300) | Multiple Locations | — | Nov 23 |
-| [U.S. Military Entrance Processing Command](https://gofferx.com/companies/u-s-military-entrance-processing-command?ref=github) | [Human Resources Assistant (Military/Office Automation)](https://www.usajobs.gov/job/893791000) | Kansas City, Missouri | — | Nov 23 |
 | [Trace3](https://gofferx.com/companies/trace3?ref=github) | [Talent Acquisition Coordinator](https://job-boards.greenhouse.io/trace3/jobs/8407592) | Irvine, CA, United States · Irvine, CA, United States | 2 filings, DOL FY2026 Q3 | Nov 20 |
 | [United States Army Installation Management Command](https://gofferx.com/companies/united-states-army-installation-management-command?ref=github) | [Human Resources Specialist (Military)](https://www.usajobs.gov/job/893825700) | Carlisle Barracks, Pennsylvania | — | Nov 20 |
-| [Consigli Construction](https://gofferx.com/companies/consigli-construction?ref=github) | [Early Career Recruiter](https://www.adzuna.com/details/5973169352) | Hartford, Hartford County | — | Nov 20 |
 | [U.S. Army Medical Command](https://gofferx.com/companies/u-s-army-medical-command?ref=github) | [Human Resources Assistant (Military/OA)](https://www.usajobs.gov/job/893786500) | Fort Richardson, Alaska | — | Nov 20 |
 | [U.S. Pacific Fleet](https://gofferx.com/companies/u-s-pacific-fleet?ref=github) | [HUMAN RESOURCES ASSISTANT](https://www.usajobs.gov/job/893651000) | Pearl Harbor, Hawaii | — | Nov 20 |
 | [United States Army Installation Management Command](https://gofferx.com/companies/united-states-army-installation-management-command?ref=github) | [Human Resources Assistant (Military/Office Automation)](https://www.usajobs.gov/job/893682800) | White Sands Missile Range, New Mexico | — | Nov 20 |
@@ -572,7 +555,6 @@ More Operations new grad roles, with filters: [Operations on GofferX](https://go
 | [Apex](https://gofferx.com/companies/apex?ref=github) | [Recruiting Coordinator](https://jobs.ashbyhq.com/apex-technology-inc/f52ab306-80e3-409b-aa90-09149f664731) | Los Angeles | — | Nov 16 |
 | [Executive Office for Immigration Review](https://gofferx.com/companies/executive-office-for-immigration-review?ref=github) | [Human Resources Assistant](https://www.usajobs.gov/job/892918100) | Falls Church, Virginia | Posting mentions visas: “This position is located in the Office of Administration, Executive Office for Immigration Review, U.” | Nov 14 |
 | [Dyna Robotics](https://gofferx.com/companies/dyna-robotics?ref=github) | [Recruiting Coordinator](https://jobs.ashbyhq.com/dyna-robotics/3170310e-76ef-4d76-8159-b441964f5805) | Redwood City, CA | 9 filings, DOL FY2026 Q3 | Nov 13 |
-| [EliseAI](https://gofferx.com/companies/eliseai?ref=github) | [Talent Acquisition Associate](https://jobs.ashbyhq.com/EliseAI/db00f2a7-fc4f-48b6-b47c-9a1ab045b271) | New York City | 55 filings, DOL FY2026 Q3 | Nov 11 |
 
 More Human Resources new grad roles, with filters: [Human Resources on GofferX](https://gofferx.com/jobs/new-grad/human-resources?ref=github)
 
@@ -592,10 +574,12 @@ More UX Design new grad roles, with filters: [UX Design on GofferX](https://goff
 
 ## Hardware Engineering
 
-53 open · 18 with H-1B evidence
+47 open · 16 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Aevex](https://gofferx.com/companies/aevex?ref=github) | [Mechanical Engineer I](https://www.adzuna.com/details/5980801498) | Baltimore, Baltimore County | — | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Biomedical Engineer](https://www.usajobs.gov/job/894390500) | Long Beach, California | 1 filings, DOL FY2026 Q3 | Nov 27 |
 | [Axon](https://gofferx.com/companies/axon?ref=github) | [Mechanical Design Engineer I (Hybrid)](https://job-boards.greenhouse.io/axon/jobs/8196965003) | Sterling, Virginia, United States · Sterling, Virginia, United States | — | Nov 25 |
 | [Aerotek](https://gofferx.com/companies/aerotek?ref=github) | [Mechanical Assembler Entry Level](https://www.adzuna.com/details/5978871618) | New Brighton, Ramsey County | — | Nov 25 |
 | [Aevex Aerospace](https://gofferx.com/companies/aevex-aerospace?ref=github) | [Mechanical Engineer I](https://job-boards.greenhouse.io/aevexaerospace/jobs/5477740008) | Baltimore, Maryland, United States · Baltimore, Maryland, United States | 2 filings, DOL FY2026 Q3 | Nov 25 |
@@ -609,14 +593,12 @@ More UX Design new grad roles, with filters: [UX Design on GofferX](https://goff
 | [Cambridgeconsultantslimited](https://gofferx.com/companies/cambridgeconsultantslimited?ref=github) | [Graduate Mechanical/Biomedical Engineer (2027 start)](https://www.arbeitnow.co.uk/jobs/companies/cambridgeconsultantslimited/graduate-mechanical-biomedical-engineer-2027-start-319378) | — | — | Nov 23 |
 | [1X](https://gofferx.com/companies/1x?ref=github) | [Mechanical Design Engineer - Hands Structures & Integration](https://jobs.ashbyhq.com/1x/0eb854f8-97f7-43a0-8818-f138178586f8) | San Carlos, CA | — | Nov 23 |
 | [shield](https://gofferx.com/companies/shield?ref=github) | [Mechanical Engineer I, Hardware Test - 6301](https://jobs.ashbyhq.com/shield/8e4c450e-a3f3-413c-94af-f91478519530) | Seattle, WA, US | — | Nov 23 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Biomedical Engineer](https://www.usajobs.gov/job/894009900) | Des Moines, Iowa | 1 filings, DOL FY2026 Q3 | Nov 23 |
 | [U.S. Army Corps of Engineers](https://gofferx.com/companies/u-s-army-corps-of-engineers?ref=github) | [Interdisciplinary (Civil Engineer (Hydraulics)/Hydrologist/Physical Scientist)](https://www.usajobs.gov/job/893941700) | New Orleans, Louisiana | — | Nov 23 |
 | [SpaceX](https://gofferx.com/companies/spacex?ref=github) | [New Graduate Engineer, Electrical (Starfall)](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) | Hawthorne, CA · Hawthorne, CA, United States | 34 filings, DOL FY2026 Q3 | Nov 21 |
 | [Federal Aviation Administration](https://gofferx.com/companies/federal-aviation-administration?ref=github) | [Civil Engineer](https://www.usajobs.gov/job/893865000) | Helena, Montana | — | Nov 21 |
 | [Base Power](https://gofferx.com/companies/base-power?ref=github) | [Manufacturing Engineer](https://jobs.ashbyhq.com/base-power/2fdd769b-f0d2-4527-b552-919fa14db127) | Austin, TX | 10 filings, DOL FY2026 Q3 | Nov 20 |
 | [Astera Labs](https://gofferx.com/companies/astera?ref=github) | [Post-Si Electrical Validation Engineer NCG](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4753762005) | San Jose, CA · California | 65 filings, DOL FY2026 Q3 | Nov 20 |
 | [GHD](https://gofferx.com/companies/ghd?ref=github) | [Graduate Electrical Engineer](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29510) | MIAMI, FL, United States | 4 filings, DOL FY2026 Q3 | Nov 20 |
-| [Plains](https://gofferx.com/companies/plains?ref=github) | [Electrical & Instrumentation Technician I](https://www.adzuna.com/land/ad/5973168777?se=DMcX_gvl8RGK1Jozpv_WtA&v=5AABD9CC5C25C2AF3367030581E24D2A042DBD1E) | Dilley, Frio County | — | Nov 20 |
 | [Agricultural Research Service](https://gofferx.com/companies/agricultural-research-service?ref=github) | [Industrial Engineer Technician](https://www.usajobs.gov/job/893676300) | Manhattan, Kansas | — | Nov 20 |
 | [Cambridgeconsultantslimited](https://gofferx.com/companies/cambridgeconsultantslimited?ref=github) | [Graduate Mechanical Engineer (2027 start)](https://www.arbeitnow.co.uk/jobs/companies/cambridgeconsultantslimited/graduate-mechanical-engineer-2027-start-176453) | — | — | Nov 20 |
 | [U.S. Army Corps of Engineers](https://gofferx.com/companies/u-s-army-corps-of-engineers?ref=github) | [Civil Engineer](https://www.usajobs.gov/job/893410300) | New Orleans, Louisiana | — | Nov 20 |
@@ -639,31 +621,74 @@ More UX Design new grad roles, with filters: [UX Design on GofferX](https://goff
 | [National Park Service](https://gofferx.com/companies/national-park-service?ref=github) | [Electrical Worker (Seasonal)](https://www.usajobs.gov/job/892931700) | Isle Royale National Park, Michigan | — | Nov 16 |
 | [U.S. Army Corps of Engineers](https://gofferx.com/companies/u-s-army-corps-of-engineers?ref=github) | [Civil Engineer](https://www.usajobs.gov/job/892753500) | New Orleans, Louisiana | — | Nov 16 |
 | [GHD](https://gofferx.com/companies/ghd?ref=github) | [Graduate Civil Engineer](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29448) | ROSEVILLE, CA, United States | 4 filings, DOL FY2026 Q3 | Nov 13 |
-| [US Army Civilian Human Resources Agency](https://gofferx.com/companies/us-army-civilian-human-resources-agency?ref=github) | [Mechanical Engineer](https://www.usajobs.gov/job/892443500) | Portland, Oregon | — | Nov 13 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Electrical Equipment Repairer Helper](https://www.usajobs.gov/job/892886300) | San Diego, California | 1 filings, DOL FY2026 Q3 | Nov 13 |
 | [DMC Engineering](https://gofferx.com/companies/dmc-engineering?ref=github) | [Entry Level Electrical Design Engineer (Mizzou Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480523008) | Boston; Chicago (Headquarters); Cincinnati; Denver; Houston; New York City; San | Posting says no: “Government commercial space technology export regulations, including the International Traffic in Arms Regulations (ITAR), 8 U.S.C. § 1324b…” | Nov 12 |
 | [DMC Engineering](https://gofferx.com/companies/dmc-engineering?ref=github) | [Entry Level Electrical Design Engineer (University of Cincinnati Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480522008) | Boston; Chicago (Headquarters); Cincinnati; Denver; Houston; New York City; San | Posting says no: “Government commercial space technology export regulations, including the International Traffic in Arms Regulations (ITAR), 8 U.S.C. § 1324b…” | Nov 12 |
 | [DMC Engineering](https://gofferx.com/companies/dmc-engineering?ref=github) | [Entry Level Electrical Design Engineer (Missouri S&T Spring 2027)](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480521008) | Boston; Chicago (Headquarters); Cincinnati; Denver; Houston; New York City; San | Posting says no: “Government commercial space technology export regulations, including the International Traffic in Arms Regulations (ITAR), 8 U.S.C. § 1324b…” | Nov 12 |
 | [Observable Space](https://gofferx.com/companies/observable-space?ref=github) | [Mechanical Engineer - New Graduate 2027](https://jobs.ashbyhq.com/observable-space/ee4060b8-7eeb-442a-9025-376d2ba10adb) | Los Angeles, CA | — | Nov 12 |
-| [Bertelsmann-Jobs](https://gofferx.com/companies/bertelsmann-jobs?ref=github) | [Industrial Engineer - Open to Prospective Graduates](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000161138383-industrial-engineer-open-to-prospective-graduates) | Crawfordsville, Indiana (IN), United States | — | Nov 11 |
-| [Eight Sleep](https://gofferx.com/companies/eight-sleep?ref=github) | [Mechanical Engineer (New Grad 2027)](https://jobs.ashbyhq.com/eightsleep/1e79beda-c664-40aa-82ce-63632e03d5f2) | San Francisco | 1 filings, DOL FY2026 Q3 | Nov 11 |
-| [ALTEN Technology](https://gofferx.com/companies/alten?ref=github) | [Manufacturing Engineer I](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5292425007) | Greenville South Carolina · Greensboro, North Carolina, United States | — | Nov 11 |
-| [radiant-industries](https://gofferx.com/companies/radiant-industries?ref=github) | [Test Engineer, Mechanical/Fluids](https://jobs.ashbyhq.com/radiant-industries/973dc667-7bd2-468a-a162-35732363a3b7) | El Segundo, CA | — | Nov 11 |
 
 More Hardware Engineering new grad roles, with filters: [Hardware Engineering on GofferX](https://gofferx.com/jobs/new-grad/hardware-engineering?ref=github)
 
 ## Healthcare
 
-397 open · 98 with H-1B evidence
+428 open · 105 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [HCA Florida JFK Hospital](https://gofferx.com/companies/hca-florida-jfk-hospital?ref=github) | [Registered Nurse RN Open Heart OR](https://www.adzuna.com/land/ad/5981084013?se=qlPCd57q8RGT9swAGGys7w&v=35E2B84DD1D88216C87AB0D97AFB9C52920CC644) | Hypoluxo, Palm Beach County | — | Nov 27 |
+| [Supplemental Health Care](https://gofferx.com/companies/supplemental-health-care?ref=github) | [Travel Intensive Care Unit And Cardiac/coronary Care Unit Registered Nurse](https://www.adzuna.com/land/ad/5981083587?se=qlPCd57q8RGT9swAGGys7w&v=75803FF0969098EB69FC6104B75262617C7C6AE3) | Mount Rainier, Prince George's County | — | Nov 27 |
+| [Methodist Health System](https://gofferx.com/companies/methodist-health-system?ref=github) | [Registered Respiratory Therapist - Full time - Days - $10K Sign on bonus](https://www.adzuna.com/land/ad/5981038562?se=WjgYnpfq8RGjX_EoRlpwQg&v=922705D1D8E4BA97E0BCB255A32009D3F01EFA06) | Rowlett, Dallas | 3 filings, DOL FY2026 Q3 | Nov 27 |
+| [SSM Health](https://gofferx.com/companies/ssm-health?ref=github) | [Registered Nurse - Stepdown / Critical Care Opportunities at DePaul Hospital](https://www.adzuna.com/land/ad/5981038368?se=WjgYnpfq8RGjX_EoRlpwQg&v=F4C8C095E998BCB8DD9CC1C9E26B5F54D39D8A01) | Bridgeton, Saint Louis County | — | Nov 27 |
+| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Occupational Therapist Home Health-Per Diem](https://www.adzuna.com/land/ad/5981037974?se=Kja4npfq8RGT9swAGGys7w&v=F50313FFD7726F35EEBB8E02224B0A3753D3F623) | Fort Neal, Wood County | — | Nov 27 |
+| [Kaiser Permanente](https://gofferx.com/companies/kaiser-permanente?ref=github) | [Graduate Registered Nurse Anesthetist (GRNA), West Los Angeles (Full Time)](https://www.adzuna.com/land/ad/5981037986?se=Kja4npfq8RGT9swAGGys7w&v=05DAC4F244FB0EC2804994EBA013630DBBC0CD69) | Palms, Los Angeles County | — | Nov 27 |
+| [SSM Health](https://gofferx.com/companies/ssm-health?ref=github) | [Registered Nurse - Behavioral Health](https://www.adzuna.com/land/ad/5981037891?se=Kja4npfq8RGT9swAGGys7w&v=1E6915DAA91731967A0EE0BA94910C3095883713) | Bridgeton, Saint Louis County | — | Nov 27 |
+| [SSM Health](https://gofferx.com/companies/ssm-health?ref=github) | [Registered Nurse](https://www.adzuna.com/land/ad/5981037888?se=Kja4npfq8RGT9swAGGys7w&v=C5F05DAE65899DF99C7A25B12458AD3C9453C41E) | Bridgeton, Saint Louis County | — | Nov 27 |
+| [Life Care Center of Casper](https://gofferx.com/companies/life-care-center-of-casper?ref=github) | [RN Registered Nurse](https://www.adzuna.com/land/ad/5981036707?se=LhQmn5fq8RGdZ4VJeE2E6Q&v=ABA7D4C7AC5B73676347A38530044B3CAA5D3567) | Mills, Natrona County | — | Nov 27 |
+| [Methodist Health System](https://gofferx.com/companies/methodist-health-system?ref=github) | [Registered Nurse - Neuro Critical Care](https://www.adzuna.com/land/ad/5981035755?se=LhQmn5fq8RGdZ4VJeE2E6Q&v=28EB42DECE7AD0EB70DA2166CB9C1B2A9C4C7ADE) | Desoto, Dallas | 3 filings, DOL FY2026 Q3 | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Registered Nurse-Specialty Clinics (Cardiology)](https://www.usajobs.gov/job/894437100) | Fort Wayne, Indiana | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Registered Nurse - Community Care Nurse Coordinator](https://www.usajobs.gov/job/894435300) | Fargo, North Dakota | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Medical Supply Tech (Sterile Processing)](https://www.usajobs.gov/job/894433400) | Dallas, Texas | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Medical Supply Technician (Sterile Processing)](https://www.usajobs.gov/job/894419200) | Naval Station Complex, San Diego, California | — | Nov 27 |
+| [GoHealth Urgent Care - UCSF Health](https://gofferx.com/companies/gohealth-urgent-care-ucsf-health?ref=github) | [Medical Assistant Wheeling WV](https://www.adzuna.com/details/5980831132) | Wheeling, Ohio County | — | Nov 27 |
+| [Cincinnati Children’s Hospital](https://gofferx.com/companies/cincinnati-children-s-hospital?ref=github) | [Medical Assistant - Hopple Street Primary Care - 16 Hours/Week](https://www.adzuna.com/details/5980830955) | US | — | Nov 27 |
+| [Bon Secours Mercy Health](https://gofferx.com/companies/bon-secours-mercy-health?ref=github) | [Medical Assistant (MA) - Urgent Care - Pantops](https://www.adzuna.com/details/5980830912) | Charlottesville, Virginia | 3 filings, DOL FY2026 Q3 | Nov 27 |
+| [University of Colorado](https://gofferx.com/companies/university-of-colorado?ref=github) | [Open Rank Medical Assistant - Interventional Pulmonology, Highlands Ranch (Part-time, 0.5 FTE)](https://www.adzuna.com/details/5980830878) | Aurora, Arapahoe County | 141 filings, DOL FY2026 Q3 | Nov 27 |
+| [Hospital Sisters Health System](https://gofferx.com/companies/hospital-sisters-health-system?ref=github) | [Medical Assistant - Ortho](https://www.adzuna.com/details/5980830821) | Greenville, Bond County | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [TriHealth](https://gofferx.com/companies/trihealth?ref=github) | [Medical Assistant - Urology](https://www.adzuna.com/details/5980830768) | Wilmington, Clinton County | 4 filings, DOL FY2026 Q3 | Nov 27 |
+| [Square Care Medical Group](https://gofferx.com/companies/square-care-medical?ref=github) | [Medical Assistant / Medical Scribe (OBGYN)](https://www.adzuna.com/details/5980830719) | Syosset, Nassau County | — | Nov 27 |
+| [Inova](https://gofferx.com/companies/inova?ref=github) | [Medical Assistant Inova Schar Cancer Institute 4S](https://www.adzuna.com/details/5980802399) | Fairfax, Fairfax County | — | Nov 27 |
+| [Kroger](https://gofferx.com/companies/kroger?ref=github) | [Pharmacy Technician](https://www.adzuna.com/details/5980801941) | Elizabethtown, Hardin County | — | Nov 27 |
+| [Walmart](https://gofferx.com/companies/walmart?ref=github) | [Certified Pharmacy Technician](https://www.adzuna.com/land/ad/5980801365?se=jDtE1Wjq8RGjz-Es1Aa25A&v=AE6E617C2B03345209F336AB28CCD441116B8BD2) | Lenoir Rhyne, Catawba County | — | Nov 27 |
+| [Grady Health System](https://gofferx.com/companies/grady-health-system?ref=github) | [Certified Medical Assistant - Lee White - FT Days](https://www.adzuna.com/details/5980800895) | US | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Cedars-Sinai Medical Center](https://gofferx.com/companies/cedars-sinai-medical-center?ref=github) | [Pharmacy Technician - Specialty Pharmacy](https://www.adzuna.com/details/5980800063) | Los Angeles, Los Angeles County | 102 filings, DOL FY2026 Q3 | Nov 27 |
+| [UNC Health Care](https://gofferx.com/companies/unc-health-care?ref=github) | [RN New Graduate Nurse - Pediatric Cardiac ICU July 2027 Start Date](https://www.adzuna.com/land/ad/5980800045?se=wpWa1Wjq8RGeZK1Lfb8GnA&v=9333056314F3E1ECB3A11875DC3F45318521BD57) | Chapel Hill, Orange County | — | Nov 27 |
+| [UTMB Health](https://gofferx.com/companies/utmb-health?ref=github) | [Medical Assistant I - Clear Lake Pediatric ENT](https://www.adzuna.com/details/5980800048) | Pasadena, Harris County | 62 filings, DOL FY2026 Q3 | Nov 27 |
+| [C4 Technical Services](https://gofferx.com/companies/c4-technical-services?ref=github) | [Entry Level Pharmacy Technician](https://www.adzuna.com/details/5980529150) | US | — | Nov 27 |
+| [H. Lee Moffitt Cancer Center and Research Institute Hospital](https://gofferx.com/companies/h-lee-moffitt-cancer-center-and-research-institute-hospital?ref=github) | [Certified Medical Assistant Prn](https://www.adzuna.com/details/5980512826) | US | — | Nov 27 |
+| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Home Health Physical Therapist](https://www.adzuna.com/land/ad/5980509290?se=bjRp6znq8RGTV_HKVFOxpA&v=5A5FDB16D7086B27B5A2DA1C259B829C21CBD131) | Washington, Beaufort County | — | Nov 27 |
+| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Home Health Registered Nurse](https://www.adzuna.com/land/ad/5980509223?se=bjRp6znq8RGTV_HKVFOxpA&v=B8F8DC6BE90D62BAC30BB095B95B14F17046C8E7) | Simpsonville, Howard County | — | Nov 27 |
+| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Occupational Therapist Home Health-PRN](https://www.adzuna.com/land/ad/5980509266?se=bjRp6znq8RGTV_HKVFOxpA&v=55C69649FF47E15F22D4B97BB65C1AFC76DCBD4F) | West Plains, Howell County | — | Nov 27 |
+| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Registered Nurse Full Time](https://www.adzuna.com/land/ad/5980509167?se=bjRp6znq8RGTV_HKVFOxpA&v=A8955F1824B64D6CF6B763CD3617F91C9F04EB44) | Rock Island, Rock Island County | — | Nov 27 |
+| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Registered Nurse Home Health](https://www.adzuna.com/land/ad/5980509160?se=bjRp6znq8RGTV_HKVFOxpA&v=814E13D92044023E7BA0A03FED1D15E3827CF9B7) | Noblesville, Hamilton County | — | Nov 27 |
+| [Memorial Care](https://gofferx.com/companies/memorial-care?ref=github) | [Licensed Practical Nurse (LPN), Koke Mill (418H)](https://www.adzuna.com/details/5980507986) | US | — | Nov 27 |
+| [North Texas Therapy & Home Care](https://gofferx.com/companies/north-texas-therapy-and-home-care?ref=github) | [Physical Therapist (PT)](https://www.adzuna.com/details/5980505576) | Addison, Dallas | — | Nov 27 |
+| [Pharmacy Careers](https://gofferx.com/companies/pharmacy-careers?ref=github) | [Specialty Pharmacist (Remote Options)](https://www.adzuna.com/details/5980505547) | Lewiston, Androscoggin County | — | Nov 27 |
+| [Prisma Health](https://gofferx.com/companies/prisma-health?ref=github) | [Registered Nurse (RN)-Outpatient Oncology, Triage, FT, Days](https://www.adzuna.com/details/5980505502) | Greenville, Greenville County | — | Nov 27 |
+| [PACS Group](https://gofferx.com/companies/pacs?ref=github) | [Certified Nursing Assistant](https://www.adzuna.com/details/5980505156) | Arlington Heights, Cook County | — | Nov 27 |
+| [Atlantic Vision Partners](https://gofferx.com/companies/atlantic-vision-partners?ref=github) | [Patient Experience Specialist I](https://www.adzuna.com/details/5980505145) | Lightfoot, York County | — | Nov 27 |
+| [Trusted Health](https://gofferx.com/companies/trusted-health?ref=github) | [Medical Surgical / Telemetry Unit - Travel Registered Nurse - $2060 per week.](https://www.adzuna.com/land/ad/5980505136?se=5GLE6znq8RGn5KEEN1sVmQ&v=149F380B2795EA945A7ABD81D4762AEB9F5172C3) | Tulsa, Tulsa County | — | Nov 27 |
+| [ClearSky Health](https://gofferx.com/companies/clearsky-health?ref=github) | [Registered Nurse, RN Full-Time Day Shift (Charge)](https://www.adzuna.com/details/5980505102) | Avondale, Maricopa County | — | Nov 27 |
+| [Care Resource](https://gofferx.com/companies/care-resource?ref=github) | [Patient Care Assistant/ certified Medical Assistant](https://www.adzuna.com/details/5980505089) | Carl Fisher, Miami-Dade County | — | Nov 27 |
+| [Trusted Health](https://gofferx.com/companies/trusted-health?ref=github) | [Medical Surgical / Telemetry Unit - Travel Registered Nurse - $2440 per week.](https://www.adzuna.com/land/ad/5980505008?se=5GLE6znq8RGn5KEEN1sVmQ&v=32430429700486B461FBF4B36E980062923E38BD) | Antioch, Contra Costa County | — | Nov 27 |
+| [Trusted Health](https://gofferx.com/companies/trusted-health?ref=github) | [Telemetry Unit - Travel Registered Nurse - $2430 per week.](https://www.adzuna.com/land/ad/5980504992?se=5GLE6znq8RGn5KEEN1sVmQ&v=061DBBDD7CB4D0570A1DF0D692919A4130EDDED6) | Louisville, Jefferson County | — | Nov 27 |
+| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Medical Technician](https://www.usajobs.gov/job/894376100) | Luke AFB, Arizona | — | Nov 27 |
+| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Pharmacy Technician](https://www.usajobs.gov/job/894374100) | Fort Sam Houston, Texas | — | Nov 27 |
+| [ARMStaffing](https://gofferx.com/companies/armstaffing?ref=github) | [Travel PCU Registered Nurse - $2,457 per week](https://www.adzuna.com/land/ad/5980211193?se=9L4eIQzq8RGn5KEEN1sVmQ&v=E6075D6CD46D3F2CC3337E583E048E631A8AE167) | Flatbush, Brooklyn | — | Nov 26 |
+| [Cross Country Nurses](https://gofferx.com/companies/cross-country-nurses?ref=github) | [Travel Telemetry Registered Nurse - $2,020 per week](https://www.adzuna.com/land/ad/5980211192?se=9L4eIQzq8RGn5KEEN1sVmQ&v=9AA04BEF68275E9F22710CFCA403D4FA7351B9B9) | Sun Lakes, Maricopa County | — | Nov 26 |
+| [Cross Country Nurses](https://gofferx.com/companies/cross-country-nurses?ref=github) | [Travel Medical-Surgical RN - $1,995 per week](https://www.adzuna.com/land/ad/5980210305?se=9L4eIQzq8RGn5KEEN1sVmQ&v=A931894183F242CA69565B1EE6D95346BACCB881) | Federal Way, King County | — | Nov 26 |
+| [Northeast Healthcare Recruitment](https://gofferx.com/companies/northeast-healthcare-recruitment?ref=github) | [Certified Registered Nurse Anesthetist](https://www.adzuna.com/details/5980208042) | Sun Lakes, Maricopa County | — | Nov 26 |
 | [Methodist Health System](https://gofferx.com/companies/methodist-health-system?ref=github) | [Registered Respiratory Therapist - Nights- $15K Sign on bonus](https://www.adzuna.com/land/ad/5980054180?se=RAfOTN_p8RGorO-9VYBKlA&v=B36E8BF0920F3DB9E2B95B587C6AD79C68EE1846) | Lake Dallas, Denton County | 3 filings, DOL FY2026 Q3 | Nov 26 |
 | [Methodist Health System](https://gofferx.com/companies/methodist-health-system?ref=github) | [Registered Respiratory Therapist - DAYS - $10K Sign on Bonus](https://www.adzuna.com/land/ad/5980053832?se=RAfOTN_p8RGorO-9VYBKlA&v=143D39B4AD15E42A56BCE733CD714CE7343716B0) | Addison, Dallas | 3 filings, DOL FY2026 Q3 | Nov 26 |
-| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Occupational Therapist Home Health-Per Diem](https://www.adzuna.com/land/ad/5980053770?se=RAfOTN_p8RGorO-9VYBKlA&v=9ADFF3012B9CBEC632B3BC86627345BC96736DF5) | Portage, Kalamazoo County | — | Nov 26 |
-| [Methodist Health System](https://gofferx.com/companies/methodist-health-system?ref=github) | [Registered Respiratory Therapist - Nights](https://www.adzuna.com/land/ad/5980053692?se=RAfOTN_p8RGorO-9VYBKlA&v=03A223B97546E4A1B492E396BEFEAC8891827DF3) | Addison, Dallas | 3 filings, DOL FY2026 Q3 | Nov 26 |
 | [FOX Rehabilitation](https://gofferx.com/companies/fox-rehabilitation?ref=github) | [Physical Therapist - Washington Court House, OH](https://www.adzuna.com/land/ad/5980051355?se=uBksCOXp8RGtzbP-N4Dg4A&v=C0162BCE62545816F01A0BF0630FA10F2B72A595) | East Windsor Hill, Hartford County | — | Nov 26 |
-| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Home Health Registered Nurse](https://www.adzuna.com/land/ad/5980051346?se=uBksCOXp8RGtzbP-N4Dg4A&v=7B10E24BF529B1DF5BC1CB89575DB732A070C580) | Amarillo, Potter County | — | Nov 26 |
 | [City of New York](https://gofferx.com/companies/city-of-new-york?ref=github) | [Junior Public Health Nurse, Bureau of School Health](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103616-junior-public-health-nurse-bureau-of-school-health) | Long Island City, NY, United States | — | Nov 26 |
 | [ATI Holdings, LLC](https://gofferx.com/companies/ati?ref=github) | [Physical Therapist - Fellowship Program Coordinator](https://www.adzuna.com/details/5979846442) | Wade Hampton, Greenville County | 36 filings, DOL FY2026 Q3 | Nov 26 |
 | [ATI Holdings, LLC](https://gofferx.com/companies/ati?ref=github) | [Physical Therapist](https://www.adzuna.com/details/5979846438) | Oak Hill, Travis County | 36 filings, DOL FY2026 Q3 | Nov 26 |
@@ -675,7 +700,6 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [Emerus](https://gofferx.com/companies/emerus?ref=github) | [ER Registered Nurse - Full-time Swing shift](https://www.adzuna.com/details/5979846162) | Lackland Air Force Base, Bexar County | — | Nov 26 |
 | [DaVita](https://gofferx.com/companies/davita?ref=github) | [Registered Nurse](https://www.adzuna.com/details/5979813837) | Pine Plains, Dutchess County | 48 filings, DOL FY2026 Q3 | Nov 26 |
 | [AdventHealth](https://gofferx.com/companies/adventhealth?ref=github) | [Registered Respiratory Therapist](https://www.adzuna.com/details/5979813770) | US | 43 filings, DOL FY2026 Q3 | Nov 26 |
-| [Kroger](https://gofferx.com/companies/kroger?ref=github) | [Pharmacy Technician](https://www.adzuna.com/details/5979813732) | Lexington, Fayette County | — | Nov 26 |
 | [Good Samaritan Regional Health Center](https://gofferx.com/companies/good-samaritan-regional-health-center?ref=github) | [Pharmacy Technician](https://www.adzuna.com/details/5979813728) | Mount Vernon, Jersey County | 5 filings, DOL FY2026 Q3 | Nov 26 |
 | [Lifepoint Health](https://gofferx.com/companies/lifepoint-health?ref=github) | [Registered Nurse (RN) PRN - Rehabilitation](https://www.adzuna.com/details/5979813715) | Dallas, Texas | — | Nov 26 |
 | [Ciel Senior Living](https://gofferx.com/companies/ciel-senior-living?ref=github) | [Certified Nursing Assistant - PRN](https://www.adzuna.com/details/5979813703) | Fort Logan, Denver | — | Nov 26 |
@@ -702,13 +726,9 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [Surgical Associates of Neenah, SC](https://gofferx.com/companies/surgical-associates-of-neenah-sc?ref=github) | [Registered Nurse - Triage - Surgical Clinic](https://www.adzuna.com/land/ad/5979412384?se=aAMSqoLp8RGFKfz_Hk56dg&v=D8A3F9F36010BBB14EB234479653B2291F5348AC) | Neenah, Winnebago County | — | Nov 26 |
 | [OU Health](https://gofferx.com/companies/ou-health?ref=github) | [Experienced RN - Registered Nurse - Labor & Delivery - Nights](https://www.adzuna.com/details/5979412338) | Oklahoma City, Oklahoma County | — | Nov 26 |
 | [ARMStaffing](https://gofferx.com/companies/armstaffing?ref=github) | [Travel NICU Registered Respiratory Therapist](https://www.adzuna.com/land/ad/5979412309?se=aAMSqoLp8RGFKfz_Hk56dg&v=B3ADBDBAE91F526CC2715888BFD143A07B2D6952) | Merchantville, Camden County | — | Nov 26 |
-| [Northeast Healthcare Recruitment](https://gofferx.com/companies/northeast-healthcare-recruitment?ref=github) | [Certified Registered Nurse Anesthetist](https://www.adzuna.com/land/ad/5979412185?se=aAMSqoLp8RGFKfz_Hk56dg&v=BA6AB39F3B867748FA209EAF67F50327239BBDD4) | Cimarron Hills, El Paso County | — | Nov 26 |
 | [Career Portal](https://gofferx.com/companies/career-portal?ref=github) | [Medical Laboratory Technician](https://www.adzuna.com/details/5979412038) | Tarawa, Onslow County | — | Nov 26 |
 | [DaVita](https://gofferx.com/companies/davita?ref=github) | [Patient Care Technician](https://www.adzuna.com/details/5979411942) | US | 48 filings, DOL FY2026 Q3 | Nov 26 |
 | [Inova](https://gofferx.com/companies/inova?ref=github) | [Registered Nurse (RN) Fellow Medical Psychiatry](https://www.adzuna.com/details/5979108960) | Falls Church City, Virginia | — | Nov 26 |
-| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Medical Support Assistant (Office Automation)](https://www.usajobs.gov/job/894191500) | Fort Leonard Wood, Missouri | — | Nov 26 |
-| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Practical Nurse (OR)](https://www.usajobs.gov/job/893969000) | Tacoma, Washington | — | Nov 26 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Clinical Laboratory Scientist](https://www.usajobs.gov/job/894396000) | Oklahoma City, Oklahoma | 1 filings, DOL FY2026 Q3 | Nov 26 |
 | [evac](https://gofferx.com/companies/evac?ref=github) | [Medical Assistant OR Associate Medical Assistant - Float Pool](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/475433) | Santa Rosa, CA, United States | — | Nov 25 |
 | [evac](https://gofferx.com/companies/evac?ref=github) | [Associate Medical Assistant and Medical Assistant](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/475200) | Mission Viejo, CA, United States | — | Nov 25 |
 | [Atrium Health](https://gofferx.com/companies/atrium-health?ref=github) | [Respiratory Therapist (RRT)](https://www.adzuna.com/land/ad/5978872780?se=rO0ltCfp8RGW5vxyWmP2LQ&v=735ACB17D7B51052A1ED02448919AF2FCE06CDE6) | Hannersville, Davidson County | — | Nov 25 |
@@ -716,23 +736,15 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [Atrium Health](https://gofferx.com/companies/atrium-health?ref=github) | [Registered Respiratory Therapist SE, AH Cabarrus](https://www.adzuna.com/land/ad/5978872695?se=rO0ltCfp8RGW5vxyWmP2LQ&v=C7A4BF2AB188CB9167538631A56BEE8BCEF84FE7) | Flowes Store, Cabarrus County | — | Nov 25 |
 | [Methodist Health System](https://gofferx.com/companies/methodist-health-system?ref=github) | [Registered Nurse - Cath Lab - Days](https://www.adzuna.com/land/ad/5978872641?se=rO0ltCfp8RGW5vxyWmP2LQ&v=EBCEAEFAED3352CAB26CE984FA6A154461FEE444) | Highland Park, Dallas | 3 filings, DOL FY2026 Q3 | Nov 25 |
 | [Advocate Aurora Health](https://gofferx.com/companies/advocate-aurora-health?ref=github) | [Respiratory Therapist (RT) Weekend Program](https://www.adzuna.com/land/ad/5978872575?se=rO0ltCfp8RGW5vxyWmP2LQ&v=84397D1280AD1E9F2658E8FF096067FDFD2E391B) | Glendale, Milwaukee County | — | Nov 25 |
-| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Occupational Therapist Home Health](https://www.adzuna.com/land/ad/5978872569?se=rO0ltCfp8RGW5vxyWmP2LQ&v=B2C65F3E1F1C7ED67CBC1284CCFF9A4E33F97CA4) | Griffin, Spalding County | — | Nov 25 |
 | [Hugh Chatham Health](https://gofferx.com/companies/hugh-chatham-health?ref=github) | [Respiratory Therapist (RRT)](https://www.adzuna.com/land/ad/5978872564?se=rO0ltCfp8RGW5vxyWmP2LQ&v=0BF7BE3E9731D91C630872E5620BC7B80F8624E8) | Kapps Mill, Surry County | — | Nov 25 |
 | [Mercy](https://gofferx.com/companies/mercy?ref=github) | [RRT/CRT - Respiratory Therapist - PRN - Nights](https://www.adzuna.com/land/ad/5978872608?se=rO0ltCfp8RGW5vxyWmP2LQ&v=BB506FD744CD5AF6D98277FEDB9CA6D804A1416D) | Caledonia, Washington County | — | Nov 25 |
 | [Carle Health](https://gofferx.com/companies/carle-health?ref=github) | [Pharmacist-Clinical AMS](https://www.adzuna.com/land/ad/5978872474?se=rO0ltCfp8RGW5vxyWmP2LQ&v=331F22D0D00FF2181D20AB127B6A1097FCFEF264) | Bondville, Champaign County | — | Nov 25 |
-| [Methodist Health System](https://gofferx.com/companies/methodist-health-system?ref=github) | [Registered Nurse - Cath Lab - PRN](https://www.adzuna.com/land/ad/5978872405?se=3IemtCfp8RGwQtGPxt0HFQ&v=B2122BBAD1466091FE73FFFF367B89EC68933735) | Celina, Collin County | 3 filings, DOL FY2026 Q3 | Nov 25 |
 | [Carle Health](https://gofferx.com/companies/carle-health?ref=github) | [Physical Therapist (PT) - Therapy Outpatient](https://www.adzuna.com/land/ad/5978872396?se=3IemtCfp8RGwQtGPxt0HFQ&v=B848A7688D1194537487D1282316116447C0A986) | Urbana, Champaign County | — | Nov 25 |
 | [Lake Centre for Rehab](https://gofferx.com/companies/lake-centre-for-rehab?ref=github) | [Physical Therapist, Outpatient - Pelvic Health](https://www.adzuna.com/land/ad/5978872397?se=3IemtCfp8RGwQtGPxt0HFQ&v=2994167E78F92F2B4324CC934AA617D15E75C37B) | Lady Lake, Lake County | — | Nov 25 |
 | [Boston Children‘s Hospital](https://gofferx.com/companies/boston-children-s-hospital?ref=github) | [Respiratory Therapist I](https://www.adzuna.com/land/ad/5978872316?se=3IemtCfp8RGwQtGPxt0HFQ&v=CBC7AF38C2593B74DC3A1DB06207579FCE1605E4) | Boston, Suffolk County | — | Nov 25 |
-| [SSM Health](https://gofferx.com/companies/ssm-health?ref=github) | [Registered Nurse - Cardiac Telemetry Medical Surgical](https://www.adzuna.com/land/ad/5978872320?se=3IemtCfp8RGwQtGPxt0HFQ&v=154B41C1531EDFD45534F5727134EBDF4876AA1D) | Valley Brook, Oklahoma County | — | Nov 25 |
-| [SSM Health](https://gofferx.com/companies/ssm-health?ref=github) | [Registered Nurse - Critical Care](https://www.adzuna.com/land/ad/5978872271?se=3IemtCfp8RGwQtGPxt0HFQ&v=9B06A17A945DF81B44A9ED9C332366716E922707) | Augusta, Saint Charles County | — | Nov 25 |
-| [SSM Health](https://gofferx.com/companies/ssm-health?ref=github) | [Registered Nurse - First Assist](https://www.adzuna.com/land/ad/5978872004?se=3IemtCfp8RGwQtGPxt0HFQ&v=5FA0175E29B9802F1863E5C41EF645D29B957F86) | Augusta, Saint Charles County | — | Nov 25 |
 | [Carle Health](https://gofferx.com/companies/carle-health?ref=github) | [Physical Therapist (PT) - Outpatient Therapy](https://www.adzuna.com/land/ad/5978871904?se=3IemtCfp8RGwQtGPxt0HFQ&v=062DB04D455D40178D88F7C3DCE7CE421D20630F) | Urbana, Champaign County | — | Nov 25 |
-| [CenterWell Home Health](https://gofferx.com/companies/centerwell-home-health?ref=github) | [Home Health Physical Therapist](https://www.adzuna.com/land/ad/5978871763?se=3IemtCfp8RGwQtGPxt0HFQ&v=28DD2CD04226F5F35AE239177D7F1F5CCB632DD3) | Walterboro, Colleton County | — | Nov 25 |
 | [Actalent](https://gofferx.com/companies/actalent?ref=github) | [Outbound Pharmacy Technician](https://www.adzuna.com/details/5978871393) | Rolling Meadows, Cook County | 3 filings, DOL FY2026 Q3 | Nov 25 |
 | [Indian Health Service](https://gofferx.com/companies/indian-health-service?ref=github) | [Medical Support Assistant](https://www.usajobs.gov/job/894390000) | Shiprock, New Mexico | — | Nov 25 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Licensed Practical Nurse - Telehealth Clinical Technician](https://www.usajobs.gov/job/894361200) | Huntington, West Virginia | 1 filings, DOL FY2026 Q3 | Nov 25 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Registered Nurse (Long Term Care) - Recruitment Incentive/EDRP](https://www.usajobs.gov/job/894255400) | Bath, New York | 1 filings, DOL FY2026 Q3 | Nov 25 |
 | [Camel Physical Therapy Solutions](https://gofferx.com/companies/camel-physical-therapy-solutions?ref=github) | [Licensed Physical Therapist - Full-Time at Camel Physical Therapy Solutions](https://www.adzuna.com/details/5978743161) | Jersey City, Hudson County | — | Nov 25 |
 | [Pinnacle Rehab Associates](https://gofferx.com/companies/pinnacle-rehab-associates?ref=github) | [Full-Time Rehabilitation Physical Therapist](https://www.adzuna.com/details/5978743128) | Jersey City, Hudson County | — | Nov 25 |
 | [Changer Physical Therapy](https://gofferx.com/companies/changer-physical-therapy?ref=github) | [Expert Physical Therapist Opportunity at Changer Physical Therapy in Fords, NJ](https://www.adzuna.com/details/5978743087) | Jersey City, Hudson County | — | Nov 25 |
@@ -771,7 +783,6 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [Ambercare – an Addus family company](https://gofferx.com/companies/ambercare-an-addus-family?ref=github) | [Licensed Practical Nurse](https://www.adzuna.com/land/ad/5978062110?se=qCRFkKTo8RGtv9F-yvC5dQ&v=F7056B2C2F1ACD3CA74446A7F3031D828D06BE1D) | Alameda, Bernalillo County | — | Nov 25 |
 | [LocumJobsNetwork](https://gofferx.com/companies/locumjobsnetwork?ref=github) | [Locum Certified Registered Nurse Anesthetist (CRNA) - Anesthesiology - General/Other in Charlotte, NC](https://www.adzuna.com/details/5978061552) | Charlotte, Mecklenburg County | — | Nov 25 |
 | [Bon Secours Mercy Health](https://gofferx.com/companies/bon-secours-mercy-health?ref=github) | [Registered Nurse (RN) - Weekend Option - St. Rita's Medical Center](https://www.adzuna.com/details/5978061086) | Lima, Allen County | 3 filings, DOL FY2026 Q3 | Nov 25 |
-| [Trusted Health](https://gofferx.com/companies/trusted-health?ref=github) | [Cardiac Cath Lab - Travel Registered Nurse - $2540 per week.](https://www.adzuna.com/land/ad/5978060697?se=mrq3kKTo8RGJ3IkP01vxSg&v=5000A5C10FDBDF0ED3DD76B9C37CCFA23E3B017B) | Detroit, Wayne County | — | Nov 25 |
 | [ChristianaCare](https://gofferx.com/companies/christianacare?ref=github) | [Pharmacy Technician \| Out-Patient Pharmacy \| Day/Evening Shift](https://www.adzuna.com/land/ad/5978060490?se=mrq3kKTo8RGJ3IkP01vxSg&v=620959C8CB08EF00C056D978FEECAF12729E026B) | Newark, New Castle County | — | Nov 25 |
 | [VCU Health](https://gofferx.com/companies/vcu-health?ref=github) | [Licensed Practical Nurse - ENT](https://www.adzuna.com/details/5978060451) | US | — | Nov 25 |
 | [Canyon Vista Medical Center](https://gofferx.com/companies/canyon-vista-medical-center?ref=github) | [Registered Nurse - RN - Dialysis Coordinator](https://www.adzuna.com/land/ad/5977900936?se=-mYTvZfo8RGJ3IkP01vxSg&v=1448E29428AAC19A8A7C1170C2BFB68000572359) | Sierra Bonita, Cochise County | — | Nov 25 |
@@ -782,7 +793,6 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [Providence](https://gofferx.com/companies/providence?ref=github) | [Patient Care Technician - Emergency - FT Night](https://www.adzuna.com/details/5977900640) | Mission Viejo, Orange County | — | Nov 25 |
 | [CHRISTUS Health](https://gofferx.com/companies/christus-health?ref=github) | [Registered Nurse - Cardiology Cath](https://www.adzuna.com/land/ad/5977900519?se=Lh8Nvpfo8RGws85x9n5EuQ&v=AAD52215F6EC625822FFD86511AB9B3B0B6FC2BD) | Tenneryville, Gregg County | 32 filings, DOL FY2026 Q3 | Nov 25 |
 | [VCU Health](https://gofferx.com/companies/vcu-health?ref=github) | [Certified Medical Assistant (CMA) - Multispecialty Clinic - Days](https://www.adzuna.com/land/ad/5977900478?se=Lh8Nvpfo8RGws85x9n5EuQ&v=7CD9BF486C516502C81A935A7DA61972308B9AB1) | Capitol, Richmond | — | Nov 25 |
-| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [PRACTICAL NURSE (ICU)](https://www.usajobs.gov/job/894019800) | Fort Belvoir, Virginia | — | Nov 25 |
 | [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Patient Relations Assistant](https://www.usajobs.gov/job/894162200) | Orlando, Florida | 1 filings, DOL FY2026 Q3 | Nov 25 |
 | [Natera](https://gofferx.com/companies/natera?ref=github) | [Clinical lab Associate I](https://job-boards.greenhouse.io/natera/jobs/6268208004) | San Carlos, CA · San Carlos, California, United States | 48 filings, DOL FY2026 Q3 | Nov 24 |
 | [Natera](https://gofferx.com/companies/natera?ref=github) | [Clinical Lab Operator I](https://job-boards.greenhouse.io/natera/jobs/6203762004) | Austin, TX · Austin, TX | 48 filings, DOL FY2026 Q3 | Nov 24 |
@@ -831,7 +841,6 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [ChristusHealth.](https://gofferx.com/companies/christushealth?ref=github) | [Licensed Practical Nurse - LPN](https://www.adzuna.com/land/ad/5977519955?se=Ah34nkDo8RGMd4H7fZC1CA&v=C498E729DB6FB88D5DE5F7A049281F60A6E0A973) | Tenneryville, Gregg County | — | Nov 24 |
 | [ChristusHealth.](https://gofferx.com/companies/christushealth?ref=github) | [Nursing Care LVN](https://www.adzuna.com/land/ad/5977519954?se=KF6MnkDo8RGtv9F-yvC5dQ&v=34FEFDEC427EA3749E059F7EE72C4C45AA059C77) | Lindale, Smith County | — | Nov 24 |
 | [Life Care Center of Haltom](https://gofferx.com/companies/life-care-center-of-haltom?ref=github) | [RN Registered Nurse](https://www.adzuna.com/land/ad/5977519238?se=Ah34nkDo8RGMd4H7fZC1CA&v=1D221E5017F9E0EAF4501AF93D881A4FBCDEEE02) | Haltom, Tarrant County | — | Nov 24 |
-| [Indian Health Service](https://gofferx.com/companies/indian-health-service?ref=github) | [Practical Nurse](https://www.usajobs.gov/job/894118000) | Pawnee, Oklahoma | — | Nov 24 |
 | [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Medical Admin Specialist](https://www.usajobs.gov/job/894107200) | Lebanon, Pennsylvania | 1 filings, DOL FY2026 Q3 | Nov 24 |
 | [Montefiore St. Luke's Cornwall](https://gofferx.com/companies/montefiore-st-luke-s-cornwall?ref=github) | [Pharmacist](https://www.adzuna.com/details/5977271234) | US | 5 filings, DOL FY2026 Q3 | Nov 24 |
 | [Advocate Aurora Health](https://gofferx.com/companies/advocate-aurora-health?ref=github) | [Respiratory Therapist (RT)](https://www.adzuna.com/land/ad/5977271116?se=pFFQDxro8RGVXISSGsHvmw&v=8A474061C7843E4F806C6AC77535B948509ED159) | Milwaukee, Milwaukee County | — | Nov 24 |
@@ -889,7 +898,6 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [ARMStaffing](https://gofferx.com/companies/armstaffing?ref=github) | [Travel ICU Registered Nurse - $2,412 per week](https://www.adzuna.com/land/ad/5976676646?se=BCZ0K7rn8RGucdxPmihmBQ&v=684F22F4E5F341EBD6E130950F3E960BDF0BC444) | Cooperstown, Otsego County | — | Nov 23 |
 | [HCS 247](https://gofferx.com/companies/hcs-247?ref=github) | [Travel PCU Registered Nurse - $2,549 per week](https://www.adzuna.com/land/ad/5976676583?se=BCZ0K7rn8RGucdxPmihmBQ&v=2114650FD172F7339F575FD0A690F45DE404B73B) | Minerva Park, Franklin County | — | Nov 23 |
 | [ProKatchers](https://gofferx.com/companies/prokatchers?ref=github) | [Travel Nurse RN - Neurology - $2,600 per week](https://www.adzuna.com/land/ad/5976676560?se=BCZ0K7rn8RGucdxPmihmBQ&v=A851F3470838F99A20A7923F221C0C423930CC1B) | Nichols Hills, Oklahoma County | 1 filings, DOL FY2026 Q3 | Nov 23 |
-| [Cross Country Nurses](https://gofferx.com/companies/cross-country-nurses?ref=github) | [Travel Medical-Surgical RN - $2,345 per week](https://www.adzuna.com/land/ad/5976676435?se=BCZ0K7rn8RGucdxPmihmBQ&v=1EA28E1EE21E4388B4BD5CF2BFCB5C217DBD6726) | Preble, Brown County | — | Nov 23 |
 | [Integrated Healthcare Services](https://gofferx.com/companies/integrated-healthcare-services?ref=github) | [Travel Nurse RN - PCU - Progressive Care Unit - $3,552 per week](https://www.adzuna.com/land/ad/5976676270?se=jiv4K7rn8RG9zPDrX7JNfw&v=808BE259DBD24F937E13161FB7CD040FE23623D8) | Westover, Broome County | — | Nov 23 |
 | [Talent4Health](https://gofferx.com/companies/talent4health?ref=github) | [Travel Nurse RN - ED - Emergency Department - $3,318 per week](https://www.adzuna.com/land/ad/5976676274?se=jiv4K7rn8RG9zPDrX7JNfw&v=E233D5024B721C114C642921ADFE79AB57D7A899) | Chula Vista, San Diego County | — | Nov 23 |
 | [Talent4Health](https://gofferx.com/companies/talent4health?ref=github) | [Travel Nurse RN - PICU - Pediatric Intensive Care - $3,531 per week](https://www.adzuna.com/land/ad/5976676269?se=jiv4K7rn8RG9zPDrX7JNfw&v=546AD35C2A0F77D63AAB4C6276ECFC6E4B6CB2C4) | Nichols Hills, Oklahoma County | — | Nov 23 |
@@ -983,7 +991,6 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [Enhabit Home Health & Hospice](https://gofferx.com/companies/enhabit-home-health-and-hospice?ref=github) | [Registered Nurse RN Home Health](https://www.adzuna.com/details/5974477893) | Cincinnati, Hamilton County | 4 filings, DOL FY2026 Q3 | Nov 21 |
 | [Enhabit Home Health & Hospice](https://gofferx.com/companies/enhabit-home-health-and-hospice?ref=github) | [Registered Nurse (RN) - Home Health - PRN](https://www.adzuna.com/details/5974477822) | Orlando, Orange County | 4 filings, DOL FY2026 Q3 | Nov 21 |
 | [Enhabit Home Health & Hospice](https://gofferx.com/companies/enhabit-home-health-and-hospice?ref=github) | [Registered Nurse (RN) - Hospice - PRN](https://www.adzuna.com/details/5974477814) | Pell City, St. Clair County | 4 filings, DOL FY2026 Q3 | Nov 21 |
-| [Cross Country Nurses](https://gofferx.com/companies/cross-country-nurses?ref=github) | [Travel Operating Room Registered Nurse - $2,265 per week](https://www.adzuna.com/land/ad/5974477634?se=nN-f6f3l8RGdm5BXXxOwpQ&v=B5317753A05E979B326C36445CF399D54145F696) | Bessemer, Pueblo County | — | Nov 21 |
 | [Solomon Page](https://gofferx.com/companies/solomon-page?ref=github) | [Travel LTAC Registered Nurse - $2,180 per week](https://www.adzuna.com/land/ad/5974477508?se=nN-f6f3l8RGdm5BXXxOwpQ&v=5C1E164801E86C2FD78328F51FE6FFEC81DC18EC) | Bethel Heights, Washington County | — | Nov 21 |
 | [CHRISTUS Health](https://gofferx.com/companies/christus-health?ref=github) | [RN - Nurse Residency - February 8,2027 - Offering $10K Sign-on Bonus Relo](https://www.adzuna.com/land/ad/5974477262?se=yFn-6f3l8RGK1Jozpv_WtA&v=6DBFBA979BE3B312DE88F282BFFB9F125AEA4BBD) | Taft, San Patricio County | 32 filings, DOL FY2026 Q3 | Nov 21 |
 | [Epic Physiotherapy Clinic](https://gofferx.com/companies/epic-physiotherapy-clinic?ref=github) | [Outpatient Physical Therapist at Epic Physiotherapy Clinic - Full-Time](https://www.adzuna.com/land/ad/5974477226?se=yFn-6f3l8RGK1Jozpv_WtA&v=9D9237486FEBF582B83FA4D7B747B8A8D4DB0311) | West Trenton, Mercer County | — | Nov 21 |
@@ -1046,33 +1053,36 @@ More Hardware Engineering new grad roles, with filters: [Hardware Engineering on
 | [Ro](https://gofferx.com/companies/ro?ref=github) | [Fulfillment Pharmacist - Romeoville, IL](https://jobs.lever.co/ro/185af8b6-587d-45d5-99b2-0d0af1b3d252) | Romeoville, IL | — | Nov 20 |
 | [Ro](https://gofferx.com/companies/ro?ref=github) | [Fulfillment Pharmacist - Torrance, CA](https://jobs.lever.co/ro/37631f33-6f6a-4ccb-b35c-59af260e2625) | Los Angeles, CA | — | Nov 20 |
 | [Bureau of Prisons/Federal Prison System](https://gofferx.com/companies/bureau-of-prisons-federal-prison-system?ref=github) | [Medical Records Technician (Health Information Technician)](https://www.usajobs.gov/job/893772200) | Englewood, Colorado | — | Nov 20 |
-| [Indian Health Service](https://gofferx.com/companies/indian-health-service?ref=github) | [Nurse (ICU)](https://www.usajobs.gov/job/893697200) | Gallup, New Mexico | — | Nov 20 |
 | [eppr](https://gofferx.com/companies/eppr?ref=github) | [Patient Care Associate (PCA)](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203365) | Manhasset, Nassau, United States | — | Nov 19 |
 | [Bureau of Prisons/Federal Prison System](https://gofferx.com/companies/bureau-of-prisons-federal-prison-system?ref=github) | [Practical Nurse, Dialysis LPN](https://www.usajobs.gov/job/893604900) | Springfield, Missouri | — | Nov 19 |
 | [Immigration and Customs Enforcement](https://gofferx.com/companies/immigration-and-customs-enforcement?ref=github) | [Clinical (Advanced Practice) Pharmacist (O-5 Billet) Non-Supervisory](https://www.usajobs.gov/job/893444100) | Miami, Florida | — | Nov 19 |
 | [eppr](https://gofferx.com/companies/eppr?ref=github) | [Pharmacy Associate](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202216) | Port Jefferson, Suffolk, United States | — | Nov 17 |
 | [UTHealth Houston](https://gofferx.com/companies/uthealth-houston?ref=github) | [Patient Services Representative (Entry Level - PreDoc Dental Clinic)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8519) | San Antonio, TX, United States | — | Nov 17 |
+| [Indian Health Service](https://gofferx.com/companies/indian-health-service?ref=github) | [Medical Supply Technician](https://www.usajobs.gov/job/893172100) | Phoenix, Arizona | — | Nov 17 |
 | [Atlantic Health System](https://gofferx.com/companies/atlantic-health-system?ref=github) | [Medical Office Associate I Per Diem OMC](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/30785) | Summit, NJ, United States | — | Nov 16 |
+| [Indian Health Service](https://gofferx.com/companies/indian-health-service?ref=github) | [Pharmacy Technician](https://www.usajobs.gov/job/893067600) | Gallup, New Mexico | — | Nov 16 |
 | [Immigration and Customs Enforcement](https://gofferx.com/companies/immigration-and-customs-enforcement?ref=github) | [ISOU Flight Registered Nurse (O-4 Billet) Non-Supervisory](https://www.usajobs.gov/job/887869700) | Multiple Locations | — | Nov 16 |
-| [Neko Health](https://gofferx.com/companies/neko-health?ref=github) | [Nurse Practitioner](https://jobs.ashbyhq.com/neko-health/0a534d74-d482-4b71-b5a4-ede6a676e34d) | Miami | — | Nov 11 |
 
 More Healthcare new grad roles, with filters: [Healthcare on GofferX](https://gofferx.com/jobs/new-grad/healthcare?ref=github)
 
 ## Research
 
-30 open · 15 with H-1B evidence
+32 open · 16 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [SSM Health](https://gofferx.com/companies/ssm-health?ref=github) | [Registered Nurse - Catheterization Laboratory](https://www.adzuna.com/land/ad/5981037889?se=Kja4npfq8RGT9swAGGys7w&v=08B7C05C6BB733FF2E5691EB8768F526C5AB5A93) | Bridgeton, Saint Louis County | — | Nov 27 |
+| [Agricultural Research Service](https://gofferx.com/companies/agricultural-research-service?ref=github) | [Biological Science Laboratory Technician](https://www.usajobs.gov/job/894331200) | Saint Paul, Minnesota | — | Nov 27 |
+| [SGS](https://gofferx.com/companies/sgs?ref=github) | [Laboratory Technician, Jr](https://jobs.smartrecruiters.com/SGS/744000163921768-laboratory-technician-jr) | Point of Rocks, Wyoming, United States | — | Nov 26 |
 | [Quest Diagnostics](https://gofferx.com/companies/quest-diagnostics?ref=github) | [Forensic Toxicology Laboratory Processing Technician I](https://www.adzuna.com/details/5979435102) | Quivira, Johnson County | 31 filings, DOL FY2026 Q3 | Nov 26 |
 | [Eurofins](https://gofferx.com/companies/eurofins?ref=github) | [Laboratory Technician l](https://jobs.smartrecruiters.com/Eurofins/744000163780720-laboratory-technician-l) | Exeter, NH, United States | Posting mentions visas: “- Authorization to work in the United States indefinitely without restriction or sponsorship” | Nov 26 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Clinical Laboratory Scientist](https://www.usajobs.gov/job/894396000) | Oklahoma City, Oklahoma | 1 filings, DOL FY2026 Q3 | Nov 26 |
 | [Methodist Health System](https://gofferx.com/companies/methodist-health-system?ref=github) | [Registered Nurse Part Time - Cardiac Catheterization Laboratory - On Call Required](https://www.adzuna.com/land/ad/5978871909?se=3IemtCfp8RGwQtGPxt0HFQ&v=7A36B71F443AFBD6E71228E09C63652F92213C4D) | Celina, Collin County | 3 filings, DOL FY2026 Q3 | Nov 25 |
 | [Eurofins](https://gofferx.com/companies/eurofins?ref=github) | [Laboratory Technician l (3rd Shift)](https://jobs.smartrecruiters.com/Eurofins/744000163598529-laboratory-technician-l-3rd-shift-) | Omaha, NE, United States | Posting mentions visas: “- Authorization to work in the United States indefinitely without restriction or sponsorship” | Nov 25 |
 | [Eurofins](https://gofferx.com/companies/eurofins?ref=github) | [Laboratory Technician l](https://jobs.smartrecruiters.com/Eurofins/744000163598479-laboratory-technician-l) | Omaha, NE, United States | Posting mentions visas: “- Authorization to work in the United States indefinitely without restriction or sponsorship” | Nov 25 |
 | [Eurofins](https://gofferx.com/companies/eurofins?ref=github) | [Laboratory Technician l (Tuesday- Saturday/Full-Time)](https://jobs.smartrecruiters.com/Eurofins/744000163589305-laboratory-technician-l-tuesday-saturday-full-time-) | Columbia, MO, United States | Posting mentions visas: “- Authorization to work in the United States indefinitely without restriction or sponsorship” | Nov 25 |
 | [Mariana Minerals](https://gofferx.com/companies/mariana-minerals?ref=github) | [Analytical Lab Technician](https://jobs.ashbyhq.com/marianaminerals/bcea3eb0-1cdc-4463-9369-a16fe0692438) | San Francisco HQ | — | Nov 25 |
 | [Eurofins](https://gofferx.com/companies/eurofins?ref=github) | [Laboratory Technician l (Monday- Friday/On-Call)](https://jobs.smartrecruiters.com/Eurofins/744000163585931-laboratory-technician-l-monday-friday-on-call-) | Columbia, MO, United States | Posting mentions visas: “- Authorization to work in the United States indefinitely without restriction or sponsorship” | Nov 25 |
-| [Agricultural Research Service](https://gofferx.com/companies/agricultural-research-service?ref=github) | [Biological Science Laboratory Technician](https://www.usajobs.gov/job/894146500) | Wyndmoor, Pennsylvania | — | Nov 25 |
 | [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [WOC - Research Biological Lab Technician](https://www.usajobs.gov/job/894184000) | San Diego, California | 1 filings, DOL FY2026 Q3 | Nov 25 |
 | [Eurofins](https://gofferx.com/companies/eurofins?ref=github) | [Laboratory Technician I - Organic Prep (M-F, 1p-10p) Eurofins Environment Testing Southwest, Calscience, Tustin, CA](https://jobs.smartrecruiters.com/Eurofins/744000163556780-laboratory-technician-i-organic-prep-m-f-1p-10p-eurofins-environment-testing-southwest-calscience-tustin-ca) | Tustin, CA, United States | Posting mentions visas: “- Authorization to work in the United States indefinitely without restriction or sponsorship” | Nov 24 |
 | [Actalent](https://gofferx.com/companies/actalent?ref=github) | [Lab Technician](https://www.adzuna.com/details/5977646046) | Greenfield Manor, Berks County | 3 filings, DOL FY2026 Q3 | Nov 24 |
@@ -1093,13 +1103,12 @@ More Healthcare new grad roles, with filters: [Healthcare on GofferX](https://go
 | [eeik](https://gofferx.com/companies/eeik?ref=github) | [SER Research Professional I - Geoscience Laboratory Analyst](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263021) | Laramie, WY, United States | — | Nov 16 |
 | [SGS](https://gofferx.com/companies/sgs?ref=github) | [Laboratory Technician - Chemistry](https://jobs.smartrecruiters.com/SGS/744000161827869-laboratory-technician-chemistry) | Fairfield, NJ, United States | — | Nov 16 |
 | [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Biological Science Laboratory Technician](https://www.usajobs.gov/job/892965800) | Tucson, Arizona | 1 filings, DOL FY2026 Q3 | Nov 16 |
-| [Indian Health Service](https://gofferx.com/companies/indian-health-service?ref=github) | [Health Technician (Laboratory)](https://www.usajobs.gov/job/892918400) | Gallup, New Mexico | — | Nov 13 |
 
 More Research new grad roles, with filters: [Research on GofferX](https://gofferx.com/jobs/new-grad/research?ref=github)
 
 ## Legal
 
-16 open · 2 with H-1B evidence
+14 open · 1 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
@@ -1117,17 +1126,16 @@ More Research new grad roles, with filters: [Research on GofferX](https://goffer
 | [Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys](https://gofferx.com/companies/executive-office-for-u-s-attorneys-and-office-of-u-s-attorneys?ref=github) | [Legal Assistant (Office Automation)](https://www.usajobs.gov/job/893343100) | Houston, Texas | — | Nov 18 |
 | [Air Force Materiel Command](https://gofferx.com/companies/air-force-materiel-command?ref=github) | [Paralegal Specialist](https://www.usajobs.gov/job/893072100) | Multiple Locations | — | Nov 16 |
 | [Immigration and Customs Enforcement](https://gofferx.com/companies/immigration-and-customs-enforcement?ref=github) | [Paralegal Specialist (OPLA)](https://www.usajobs.gov/job/892779800) | Williston, Vermont | Posting mentions visas: “Immigration and Customs Enforcement (ICE), Office of the Principal Legal Advisor (OPLA) Commercial and Administrative Law Division (CALD) i…” | Nov 16 |
-| [American Express](https://gofferx.com/companies/american-express?ref=github) | [Analyst-Compliance](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016294) | Phoenix, AZ, United States | Posting says no: “Employment eligibility to work with American Express in the United States is required as the company will not pursue visa sponsorship for t…” | Nov 13 |
-| [Mercor](https://gofferx.com/companies/mercor?ref=github) | [Legal GTM Associate](https://jobs.ashbyhq.com/mercor/41a02c09-9cac-4c96-a1b9-3335f5e45463) | San Francisco | 46 filings, DOL FY2026 Q3 | Nov 11 |
 
 More Legal new grad roles, with filters: [Legal on GofferX](https://gofferx.com/jobs/new-grad/legal?ref=github)
 
 ## Education
 
-23 open · 9 with H-1B evidence
+23 open · 8 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Trinity Health](https://gofferx.com/companies/trinity-health?ref=github) | [Childcare Teacher Assistant](https://www.adzuna.com/details/5980506195) | Clinton, Clinton County | — | Nov 27 |
 | [Whitmore Lake Public Schools](https://gofferx.com/companies/whitmore-lake-public-schools?ref=github) | [Middle School Special Education Teacher](https://www.adzuna.com/details/5979813256) | Whitmore Lake, Washtenaw County | — | Nov 26 |
 | [AlphaBEST Education](https://gofferx.com/companies/alphabest-education?ref=github) | [Before and After School - Group Leader/ Teacher](https://www.adzuna.com/details/5979435033) | Chelsea, Suffolk County | — | Nov 26 |
 | [Westbrook School Department](https://gofferx.com/companies/westbrook-school-department?ref=github) | [Social Studies Teacher](https://www.adzuna.com/details/5978311096) | US | — | Nov 25 |
@@ -1150,13 +1158,12 @@ More Legal new grad roles, with filters: [Legal on GofferX](https://gofferx.com/
 | [edmentum](https://gofferx.com/companies/edmentum?ref=github) | [Full Time Virtual Teacher, Special Education (NM)](https://job-boards.greenhouse.io/edmentum/jobs/6260863004) | United States | 2 filings, DOL FY2026 Q3 | Nov 12 |
 | [edmentum](https://gofferx.com/companies/edmentum?ref=github) | [Part Time Virtual Teacher - Chinese (MN)](https://job-boards.greenhouse.io/edmentum/jobs/6260855004) | United States | 2 filings, DOL FY2026 Q3 | Nov 12 |
 | [edmentum](https://gofferx.com/companies/edmentum?ref=github) | [Part Time Virtual Teacher - Music (MN)](https://job-boards.greenhouse.io/edmentum/jobs/6260800004) | United States | 2 filings, DOL FY2026 Q3 | Nov 12 |
-| [Bandwidth](https://gofferx.com/companies/bandwidth?ref=github) | [Infant Teacher](https://job-boards.greenhouse.io/bandwidth/jobs/8357076) | Raleigh, NC · Raleigh, North Carolina, United States | 9 filings, DOL FY2026 Q3 | Nov 12 |
 
 More Education new grad roles, with filters: [Education on GofferX](https://gofferx.com/jobs/new-grad/education?ref=github)
 
 ## Aviation
 
-22 open · 1 with H-1B evidence
+21 open · 1 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
@@ -1181,16 +1188,41 @@ More Education new grad roles, with filters: [Education on GofferX](https://goff
 | [Headquarters, Air Force Reserve Command](https://gofferx.com/companies/headquarters-air-force-reserve-command?ref=github) | [AIRCRAFT MECHANIC](https://www.usajobs.gov/job/893069900) | Multiple Locations | — | Nov 16 |
 | [Army National Guard Units](https://gofferx.com/companies/army-national-guard-units?ref=github) | [AIRCRAFT WORKER (AH-64)](https://www.usajobs.gov/job/892988300) | Eastover, South Carolina | — | Nov 16 |
 | [Reliable Robotics](https://gofferx.com/companies/reliable-robotics?ref=github) | [Experimental Test Pilot](https://jobs.ashbyhq.com/reliable-robotics/4116a9ff-dc37-4b8d-b227-977422d460dd) | Mountain View, CA | — | Nov 13 |
-| [shield](https://gofferx.com/companies/shield?ref=github) | [Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125](https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f) | Arlington, VA, US | — | Nov 11 |
 
 More Aviation new grad roles, with filters: [Aviation on GofferX](https://gofferx.com/jobs/new-grad/aviation?ref=github)
 
 ## Skilled Trades
 
-213 open · 23 with H-1B evidence
+217 open · 21 with H-1B evidence
 
 | Company | Role | Location | H-1B evidence | Posted |
 |---|---|---|---|---|
+| [Webco Manufacturing](https://gofferx.com/companies/webco-manufacturing?ref=github) | [MIG Welder - Employee Owned Company \| Up to $35/hr (66053)](https://www.adzuna.com/land/ad/5981038560?se=WjgYnpfq8RGjX_EoRlpwQg&v=1373C9F6FC77064F2FDEB18282A5B1DBF85FAE4B) | Louisburg, Miami County | — | Nov 27 |
+| [Performance Foodservice](https://gofferx.com/companies/performance-foodservice?ref=github) | [CDL Delivery Truck Driver](https://www.adzuna.com/land/ad/5981037979?se=Kja4npfq8RGT9swAGGys7w&v=774A4E0663A5F7BCF157FDD8DD972E5D388190A6) | Hartland Four Corners, Windsor County | — | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Maintenance Worker](https://www.usajobs.gov/job/894430600) | Chillicothe, Ohio | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Medical Records Technician (Coder Inpatient)](https://www.usajobs.gov/job/894412000) | Anywhere in the U.S. (remote job) | — | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Health Technician (Audiology)](https://www.usajobs.gov/job/894406900) | Bedford, Massachusetts | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Safelite](https://gofferx.com/companies/safelite?ref=github) | [Auto Glass Installation Technician Trainee](https://www.adzuna.com/details/5980831144) | Clarence, Erie County | — | Nov 27 |
+| [A. Duie Pyle](https://gofferx.com/companies/a-duie-pyle?ref=github) | [CDL-A Night Shuttle Truck Driver](https://www.adzuna.com/details/5980830637) | Saco, York County | — | Nov 27 |
+| [Trinzic](https://gofferx.com/companies/trinzic?ref=github) | [AFCAP V Saudi Arabia- PSAB BOSS: Journeyman Electrician (Secret Clearance)](https://www.adzuna.com/land/ad/5980802051?se=GGbA1Gjq8RG9S4jfcVf4Cw&v=3836F62A354576257AF713351680765FF26C214D) | Grandview Heights, Franklin County | — | Nov 27 |
+| [Target](https://gofferx.com/companies/target?ref=github) | [Maintenance Technician 1 - Food Distribution Center - West Jefferson, OH](https://www.adzuna.com/land/ad/5980801957?se=GGbA1Gjq8RG9S4jfcVf4Cw&v=2132224B5E9A6655133D8CC07AFD5CCB17255BB8) | West Jefferson, Madison County | — | Nov 27 |
+| [Air Force Materiel Command](https://gofferx.com/companies/air-force-materiel-command?ref=github) | [Engineering Technician-Direct Hire Authority](https://www.usajobs.gov/job/894353200) | Multiple Locations | — | Nov 27 |
+| [Army Tank-Automotive and Armament Command (TACOM)](https://gofferx.com/companies/army-tank-automotive-and-armament-command-tacom?ref=github) | [Sheet Metal Mechanic](https://www.usajobs.gov/job/894319300) | Texarkana, Texas | — | Nov 27 |
+| [Federal Law Enforcement Training Centers](https://gofferx.com/companies/federal-law-enforcement-training-centers?ref=github) | [Maintenance Mechanic](https://www.usajobs.gov/job/894306700) | North Charleston, South Carolina | — | Nov 27 |
+| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Health Technician (Otolaryngology)](https://www.usajobs.gov/job/894181000) | Fort Hood, Texas | — | Nov 27 |
+| [Naval Education and Training Command](https://gofferx.com/companies/naval-education-and-training-command?ref=github) | [TRAINING TECHNICIAN](https://www.usajobs.gov/job/894395600) | Dam Neck Naval Facility, Virginia Beach, Virginia | — | Nov 27 |
+| [Naval Supply Systems Command](https://gofferx.com/companies/naval-supply-systems-command?ref=github) | [SUPPLY TECHNICIAN](https://www.usajobs.gov/job/893980900) | Lemoore, California | — | Nov 27 |
+| [U.S. Army Reserve Command](https://gofferx.com/companies/u-s-army-reserve-command?ref=github) | [Maintenance Administrative and Supply Technician](https://www.usajobs.gov/job/894300900) | Conneaut Lake, Pennsylvania | — | Nov 27 |
+| [U.S. Army Reserve Command](https://gofferx.com/companies/u-s-army-reserve-command?ref=github) | [Unit Administrative Technician](https://www.usajobs.gov/job/894202400) | Staten Island, New York | — | Nov 27 |
+| [United States Army Installation Management Command](https://gofferx.com/companies/united-states-army-installation-management-command?ref=github) | [Plumber (Motor Vehicle Operator)](https://www.usajobs.gov/job/894270600) | Fort Jackson, South Carolina | — | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Health Technician (Massage Therapy)](https://www.usajobs.gov/job/894379500) | Longview, Texas | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Plumber](https://www.usajobs.gov/job/894397200) | West Haven, Connecticut | 1 filings, DOL FY2026 Q3 | Nov 27 |
+| [Overhaul Carriers](https://gofferx.com/companies/overhaul-carriers?ref=github) | [New Grads Welcome CDL A Driver Home Weekly 1400weekly](https://www.adzuna.com/details/5980207133) | Meadowbrook, Shelby County | — | Nov 26 |
+| [Overhaul Carriers](https://gofferx.com/companies/overhaul-carriers?ref=github) | [Entry Level CDL Class A Driver Home Weekly 2000per week](https://www.adzuna.com/details/5980207091) | Barry Square, Hartford County | — | Nov 26 |
+| [Overhaul Carriers](https://gofferx.com/companies/overhaul-carriers?ref=github) | [New Graduates Okay CDL Class A Regional Driver 2000weekly](https://www.adzuna.com/details/5980207090) | Waterbury, New Haven County | — | Nov 26 |
+| [GEX Transport](https://gofferx.com/companies/gex-transport?ref=github) | [CDL A OTR Driver Recent Graduates Welcome 1500weekly](https://www.adzuna.com/details/5980207056) | Lockwood, Yellowstone County | — | Nov 26 |
+| [GEX Transport](https://gofferx.com/companies/gex-transport?ref=github) | [Entry Level CDL Class A OTR Truck Driver 1500weekly](https://www.adzuna.com/details/5980207044) | Missoula, Missoula County | — | Nov 26 |
+| [Naval Medical Command](https://gofferx.com/companies/naval-medical-command?ref=github) | [FINANCIAL TECHNICIAN](https://www.usajobs.gov/job/894397600) | Jacksonville Naval Hospital, Florida | — | Nov 26 |
 | [Penske](https://gofferx.com/companies/penske?ref=github) | [Truck Driver - Hiker/Vehicle Transporter/CDL - Part Time](https://www.adzuna.com/details/5979813671) | Austin, Travis County | — | Nov 26 |
 | [Google](https://gofferx.com/companies/google?ref=github) | [Data Center Facilities Technician, Controls](https://www.google.com/about/careers/applications/jobs/results/82281023127069382-data-center-facilities-technician-controls) | Lenoir, NC, USA | Posting mentions visas: “This role is not eligible for U.S. immigration sponsorship.” | Nov 26 |
 | [NFI Industries](https://gofferx.com/companies/nfi-industries?ref=github) | [Truck Driver CDL A - Dedicated Local](https://www.adzuna.com/details/5979412386) | Fairland, Lancaster County | — | Nov 26 |
@@ -1200,19 +1232,15 @@ More Aviation new grad roles, with filters: [Aviation on GofferX](https://goffer
 | [Paulding Putnam Electric Cooperative](https://gofferx.com/companies/paulding-putnam-electric-cooperative?ref=github) | [Journeyworker Lineworker](https://www.adzuna.com/details/5979411579) | Paulding, Paulding County | — | Nov 26 |
 | [Republic Services](https://gofferx.com/companies/republic-services?ref=github) | [Rear Load CDL Driver $5K Retention Bonus!](https://www.adzuna.com/details/5979108963) | Colorado Springs, El Paso County | 16 filings, DOL FY2026 Q3 | Nov 26 |
 | [Army National Guard Units](https://gofferx.com/companies/army-national-guard-units?ref=github) | [SURFACE MAINTENANCE REPAIRER (TITLE 32)](https://www.usajobs.gov/job/894126900) | Pensacola, Florida | — | Nov 26 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Health Technician (Ophthalmology)](https://www.usajobs.gov/job/894366700) | Norfolk, Nebraska | 1 filings, DOL FY2026 Q3 | Nov 26 |
 | [Divergent Technologies](https://gofferx.com/companies/divergent?ref=github) | [Metrology & Inspection Technician - Hiring Event Tuesday, December 15](https://job-boards.greenhouse.io/divergent/jobs/5494999008) | Long Beach, California, United States; Torrance, California, United States · Lon | — | Nov 25 |
 | [Lucid Motors](https://gofferx.com/companies/lucid-motors?ref=github) | [Mobile Service Technician, Highland Park](https://lucidmotors.com/careers/search/5309350007?gh_jid=5309350007) | Highland Park, IL · Highland Park, IL | — | Nov 25 |
 | [Lucid Motors](https://gofferx.com/companies/lucid-motors?ref=github) | [Service Technician, Highland Park](https://lucidmotors.com/careers/search/5309346007?gh_jid=5309346007) | Highland Park, IL · Highland Park, IL | — | Nov 25 |
 | [Safelite](https://gofferx.com/companies/safelite?ref=github) | [Entry-Level Auto Glass Technician Trainee](https://www.adzuna.com/land/ad/5978903808?se=zqckAC7p8RGXifY2Hl4_kA&v=02890140D92CDDA70D9C9CB65EBA1153B3CD6913) | Midland, Cabarrus County | — | Nov 25 |
 | [Waste Management](https://gofferx.com/companies/waste-management?ref=github) | [CDL Truck Driver - Rear Loader (Entry Level) - Day 1 Benefits](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356463) | Vero Beach, FL, United States | — | Nov 25 |
-| [Performance Foodservice](https://gofferx.com/companies/performance-foodservice?ref=github) | [CDL Delivery Truck Driver](https://www.adzuna.com/land/ad/5978872764?se=rO0ltCfp8RGW5vxyWmP2LQ&v=46CE2345B93AEB28B930781ADD31DE86DBAC5BD9) | Orchard Lane, Windsor County | — | Nov 25 |
 | [Performance Foodservice](https://gofferx.com/companies/performance-foodservice?ref=github) | [Local Truck Driver CDL A](https://www.adzuna.com/land/ad/5978872665?se=rO0ltCfp8RGW5vxyWmP2LQ&v=D3C7115D0851D2D797EBA2141D0E906ED6B16CEB) | Madison, Dane County | — | Nov 25 |
 | [Aerotek](https://gofferx.com/companies/aerotek?ref=github) | [Journeyman Plumber](https://www.adzuna.com/details/5978871467) | Baltimore, Baltimore County | — | Nov 25 |
 | [Defense Commissary Agency](https://gofferx.com/companies/defense-commissary-agency?ref=github) | [Computer Assisted Ordering Technician](https://www.usajobs.gov/job/894386000) | Portsmouth, Virginia | — | Nov 25 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Health Technician (Telehealth)](https://www.usajobs.gov/job/894385600) | Anywhere in the U.S. (remote job) | 1 filings, DOL FY2026 Q3 | Nov 25 |
 | [Lucid Motors](https://gofferx.com/companies/lucid-motors?ref=github) | [Service Technician, Millbrae](https://lucidmotors.com/careers/search/5306985007?gh_jid=5306985007) | Millbrae, CA · Millbrae, CA | — | Nov 25 |
-| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Health Technician (Orthopedics)](https://www.usajobs.gov/job/894369400) | Naval Medical Center, Portsmouth, Virginia | — | Nov 25 |
 | [Sysco](https://gofferx.com/companies/sysco?ref=github) | [CDL A Local Delivery Truck Driver - $10,000 Sign on Bonus](https://www.adzuna.com/details/5978743075) | Appleton, Outagamie County | 1 filings, DOL FY2026 Q3 | Nov 25 |
 | [Innovative Solutions Unlimited, LLC](https://gofferx.com/companies/innovative-solutions-unlimited?ref=github) | [Project Support Technician I](https://www.adzuna.com/land/ad/5978742991?se=WM6NHgDp8RGCzaY2c7Xc0w&v=15C4E6CF05A4277608509E6866EC31AE0BB952E9) | Piketon, Pike County | — | Nov 25 |
 | [Sysco](https://gofferx.com/companies/sysco?ref=github) | [CDL A Local Delivery Truck Driver- Ruckersville](https://www.adzuna.com/details/5978742953) | Ruckersville, Greene County | 1 filings, DOL FY2026 Q3 | Nov 25 |
@@ -1221,9 +1249,7 @@ More Aviation new grad roles, with filters: [Aviation on GofferX](https://goffer
 | [C.R. England](https://gofferx.com/companies/c-r-england?ref=github) | [Local CDL-A Truck Driver - Home Daily](https://www.adzuna.com/details/5978742798) | Glen Ellyn, DuPage County | — | Nov 25 |
 | [National Park Service](https://gofferx.com/companies/national-park-service?ref=github) | [Maintenance Work Leader](https://www.usajobs.gov/job/894356200) | Nancy, Kentucky | — | Nov 25 |
 | [Commander, Navy Installations Command](https://gofferx.com/companies/commander-navy-installations-command?ref=github) | [MWR Maintenance Mechanic](https://www.usajobs.gov/job/894350100) | Coronado, California | — | Nov 25 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Housekeeping Aid - Environmental Service Technician](https://www.usajobs.gov/job/894349800) | Fort Harrison, Montana | 1 filings, DOL FY2026 Q3 | Nov 25 |
 | [TransForce Inc.](https://gofferx.com/companies/transforce?ref=github) | [Local Tanker Truck Driver (CDL-A) – $29.80/Hr \| Home Daily](https://www.adzuna.com/details/5978704616) | Blue Springs, Jackson County | — | Nov 25 |
-| [Veterans Health Administration](https://gofferx.com/companies/veterans-health-administration?ref=github) | [Health Technician (Dietetic)](https://www.usajobs.gov/job/894321200) | Detroit, Michigan | 1 filings, DOL FY2026 Q3 | Nov 25 |
 | [Air Combat Command](https://gofferx.com/companies/air-combat-command?ref=github) | [Library Technician](https://www.usajobs.gov/job/894318900) | Langley AFB, Virginia | — | Nov 25 |
 | [Agricultural Research Service](https://gofferx.com/companies/agricultural-research-service?ref=github) | [Biological Science Technician](https://www.usajobs.gov/job/894309600) | Mandan, North Dakota | — | Nov 25 |
 | [Defense Logistics Agency](https://gofferx.com/companies/defense-logistics-agency?ref=github) | [Supply Technician](https://www.usajobs.gov/job/894299900) | Red River Army Depot, Texas | — | Nov 25 |
@@ -1243,7 +1269,6 @@ More Aviation new grad roles, with filters: [Aviation on GofferX](https://goffer
 | [Express Skilled Trades - Kansas City](https://gofferx.com/companies/express-skilled-trades-kansas-city?ref=github) | [CNC Machinist](https://www.adzuna.com/land/ad/5977900680?se=6nGfvZfo8RGjmsWRoBHT_Q&v=EB4C80E5738B91675CED18F9F3CE460992065CF4) | Riverside, Platte County | — | Nov 25 |
 | [Penske](https://gofferx.com/companies/penske?ref=github) | [Diesel Mechanic/Technician I - Experienced](https://www.adzuna.com/details/5977900635) | Houston, Harris County | — | Nov 25 |
 | [Wachter](https://gofferx.com/companies/wachter?ref=github) | [Low-Voltage Fiber & Data Technician - Retail Remodels](https://jobs.lever.co/wachter/eff3f247-30d9-4254-96d2-1da304dd619c) | Detroit, MI | 1 filings, DOL FY2026 Q3 | Nov 25 |
-| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Medical Instrument Technician (Polysomnography)](https://www.usajobs.gov/job/894190400) | Jacksonville Naval Hospital, Florida | — | Nov 25 |
 | [National Archives and Records Administration](https://gofferx.com/companies/national-archives-and-records-administration?ref=github) | [Archives Technician](https://www.usajobs.gov/job/894175400) | Spanish Lake, Missouri | — | Nov 25 |
 | [National Park Service](https://gofferx.com/companies/national-park-service?ref=github) | [Biological Science Technician (Plants) (Temporary)](https://www.usajobs.gov/job/894107100) | Twentynine Palms, California | — | Nov 25 |
 | [National Park Service](https://gofferx.com/companies/national-park-service?ref=github) | [Maintenance Worker](https://www.usajobs.gov/job/894223500) | Garfield, Arkansas | — | Nov 25 |
@@ -1261,8 +1286,6 @@ More Aviation new grad roles, with filters: [Aviation on GofferX](https://goffer
 | [LG Electronics](https://gofferx.com/companies/lg-electronics?ref=github) | [Field Service Technician (Appliance Repair) - Dallas, TX](https://job-boards.greenhouse.io/lgelectronics/jobs/5493612008) | Texas | — | Nov 24 |
 | [Toshiba Global Commerce Solutions](https://gofferx.com/companies/toshiba-global-commerce-solutions?ref=github) | [Associate Field Service Technician](https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5308095007) | Phoenix, AZ | Posting says no: “This job opening is not eligible for immigration/work visa sponsorship” | Nov 24 |
 | [U.S. Army Corps of Engineers](https://gofferx.com/companies/u-s-army-corps-of-engineers?ref=github) | [MAINTENANCE CONTROL SPECIALIST](https://www.usajobs.gov/job/894218100) | Plainview, Arkansas | — | Nov 24 |
-| [Safelite](https://gofferx.com/companies/safelite?ref=github) | [Auto Glass Installation Technician Trainee](https://www.adzuna.com/details/5977546833) | Orcutt, Santa Barbara County | — | Nov 24 |
-| [Military Treatment Facilities under DHA](https://gofferx.com/companies/military-treatment-facilities-under-dha?ref=github) | [Health Technician](https://www.usajobs.gov/job/894185200) | Tripler Army Medical Center, Hawaii | — | Nov 24 |
 | [Air Education and Training Command](https://gofferx.com/companies/air-education-and-training-command?ref=github) | [EDUCATIONAL TECHNICIAN (CHILD DEVELOPMENT)](https://www.usajobs.gov/job/894176900) | Sheppard AFB, Texas | — | Nov 24 |
 | [Defense Logistics Agency](https://gofferx.com/companies/defense-logistics-agency?ref=github) | [Electronic Duplicating System Technician](https://www.usajobs.gov/job/894166000) | Port Hueneme, California | — | Nov 24 |
 | [U.S. Marine Corps](https://gofferx.com/companies/u-s-marine-corps?ref=github) | [Maintenance Worker Supervisor S09](https://www.usajobs.gov/job/894153800) | Quantico, Virginia | — | Nov 24 |
@@ -1286,8 +1309,6 @@ More Aviation new grad roles, with filters: [Aviation on GofferX](https://goffer
 | [Bureau of Land Management](https://gofferx.com/companies/bureau-of-land-management?ref=github) | [Range Technician](https://www.usajobs.gov/job/893966200) | Multiple Locations | — | Nov 24 |
 | [Bureau of Land Management](https://gofferx.com/companies/bureau-of-land-management?ref=github) | [Range Technician](https://www.usajobs.gov/job/893997700) | Multiple Locations | — | Nov 24 |
 | [Bureau of Land Management](https://gofferx.com/companies/bureau-of-land-management?ref=github) | [Range Technician (Field Unit Hiring Authority)](https://www.usajobs.gov/job/893965200) | Multiple Locations | — | Nov 24 |
-| [Naval Education and Training Command](https://gofferx.com/companies/naval-education-and-training-command?ref=github) | [TRAINING TECHNICIAN](https://www.usajobs.gov/job/893696200) | Point Loma Complex, San Diego, California | — | Nov 24 |
-| [U.S. Army Reserve Command](https://gofferx.com/companies/u-s-army-reserve-command?ref=github) | [Maintenance Administrative and Supply Technician](https://www.usajobs.gov/job/893941800) | Coraopolis, Pennsylvania | — | Nov 24 |
 | [U.S. Army Sustainment Command](https://gofferx.com/companies/u-s-army-sustainment-command?ref=github) | [Machinist](https://www.usajobs.gov/job/893976800) | Tooele Army Depot, Utah | — | Nov 24 |
 | [Knight Electric, Inc.](https://gofferx.com/companies/knight-electric?ref=github) | [Electrician - Cleveland, TN](https://www.adzuna.com/details/5976721648) | College Dale, Hamilton County | — | Nov 23 |
 | [Aevex Aerospace](https://gofferx.com/companies/aevex-aerospace?ref=github) | [Maritime Technician (Jr-level / OCONUS)](https://job-boards.greenhouse.io/aevexaerospace/jobs/5483384008) | Baltimore, Maryland, United States · Baltimore, Maryland, United States | 2 filings, DOL FY2026 Q3 | Nov 23 |
@@ -1355,11 +1376,9 @@ More Aviation new grad roles, with filters: [Aviation on GofferX](https://goffer
 | [United States Space Force](https://gofferx.com/companies/united-states-space-force?ref=github) | [EDUCATIONAL TECHNICIAN (CHILD DEVELOPMENT)](https://www.usajobs.gov/job/893687300) | Peterson AFB, Colorado | — | Nov 19 |
 | [DH Pace](https://gofferx.com/companies/dh-pace?ref=github) | [Automatic Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5489555008) | Lake Charles LA · Ben Wheeler (East Texas), TX | — | Nov 19 |
 | [Air National Guard Units](https://gofferx.com/companies/air-national-guard-units?ref=github) | [ORDNANCE EQUIPMENT MECHANIC](https://www.usajobs.gov/job/893678400) | Fairchild AFB, Washington | — | Nov 19 |
-| [Air Force Materiel Command](https://gofferx.com/companies/air-force-materiel-command?ref=github) | [Supply Technician](https://www.usajobs.gov/job/893676900) | Eglin AFB, Florida | — | Nov 19 |
 | [Bureau of Prisons/Federal Prison System](https://gofferx.com/companies/bureau-of-prisons-federal-prison-system?ref=github) | [Educational Technician (Education Technician)](https://www.usajobs.gov/job/893635500) | Prince George, Virginia | — | Nov 19 |
 | [Defense Health Agency](https://gofferx.com/companies/defense-health-agency?ref=github) | [Psychology Technician](https://www.usajobs.gov/job/893401900) | Fort Drum, New York | — | Nov 19 |
 | [U.S. Army Joint Munitions Command](https://gofferx.com/companies/u-s-army-joint-munitions-command?ref=github) | [Firefighter (Basic Life Support/Hazardous Materials Technician)](https://www.usajobs.gov/job/893332100) | Tooele Army Depot, Utah | — | Nov 19 |
-| [U.S. Army Reserve Command](https://gofferx.com/companies/u-s-army-reserve-command?ref=github) | [Unit Administrative Technician](https://www.usajobs.gov/job/892967200) | Grand Prairie, Texas | — | Nov 19 |
 | [U.S. Army Sustainment Command](https://gofferx.com/companies/u-s-army-sustainment-command?ref=github) | [SUPPLY TECHNICIAN](https://www.usajobs.gov/job/893372300) | Fort Richardson, Alaska | — | Nov 19 |
 | [National Cemetery Administration](https://gofferx.com/companies/national-cemetery-administration?ref=github) | [Cemetery Caretaker Technician](https://www.usajobs.gov/job/893468300) | Jonesboro, Maine | — | Nov 18 |
 | [Air Mobility Command](https://gofferx.com/companies/air-mobility-command?ref=github) | [SUPPLY TECHNICIAN (OA)](https://www.usajobs.gov/job/893447600) | MacDill AFB, Florida | — | Nov 18 |
@@ -1372,10 +1391,8 @@ More Aviation new grad roles, with filters: [Aviation on GofferX](https://goffer
 | [United States Army Installation Management Command](https://gofferx.com/companies/united-states-army-installation-management-command?ref=github) | [Firefighter (Basic Life Support / Hazardous Materials Technician)](https://www.usajobs.gov/job/893056500) | Fort Greely, Alaska | — | Nov 18 |
 | [Vailexa](https://gofferx.com/companies/vailexa?ref=github) | [IT Communications Technician](https://job-boards.greenhouse.io/vailexa/jobs/4511404009) | Boise, ID · Plano, Texas, United States | — | Nov 17 |
 | [Dexmate](https://gofferx.com/companies/dexmate?ref=github) | [CNC Machinist](https://jobs.ashbyhq.com/dexmate/6a879793-59ee-4bff-b7c6-8bde13ac06bb) | Fremont Office | 16 filings, DOL FY2026 Q3 | Nov 17 |
-| [SGS](https://gofferx.com/companies/sgs?ref=github) | [Air Quality Sensor Technician](https://jobs.smartrecruiters.com/SGS/744000162132469-air-quality-sensor-technician) | East Syracuse, NY, United States | — | Nov 17 |
 | [U.S. Marine Corps](https://gofferx.com/companies/u-s-marine-corps?ref=github) | [SUPPLY TECHNICIAN](https://www.usajobs.gov/job/893281000) | Quantico, Virginia | — | Nov 17 |
 | [DH Pace](https://gofferx.com/companies/dh-pace?ref=github) | [Commercial Door Service Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5483355008) | Port St. Lucie FL | — | Nov 17 |
-| [Indian Health Service](https://gofferx.com/companies/indian-health-service?ref=github) | [Medical Supply Technician](https://www.usajobs.gov/job/893172100) | Phoenix, Arizona | — | Nov 17 |
 | [Air Mobility Command](https://gofferx.com/companies/air-mobility-command?ref=github) | [Maintenance Worker](https://www.usajobs.gov/job/893192700) | McConnell AFB, Kansas | — | Nov 17 |
 | [U.S. Pacific Fleet](https://gofferx.com/companies/u-s-pacific-fleet?ref=github) | [PHYSICAL SCIENCE TECHNICIAN](https://www.usajobs.gov/job/893148500) | San Diego, California | — | Nov 17 |
 | [Air Force Global Strike Command](https://gofferx.com/companies/air-force-global-strike-command?ref=github) | [Small Engine Mechanic](https://www.usajobs.gov/job/893284400) | Minot AFB, North Dakota | — | Nov 17 |
@@ -1389,21 +1406,14 @@ More Aviation new grad roles, with filters: [Aviation on GofferX](https://goffer
 | [LG Electronics](https://gofferx.com/companies/lg-electronics?ref=github) | [Field Service Technician (Appliance Repair) - Kansas City, KS](https://job-boards.greenhouse.io/lgelectronics/jobs/5483103008) | Kansas | — | Nov 16 |
 | [Air Combat Command](https://gofferx.com/companies/air-combat-command?ref=github) | [Library Technician (Events & Programs Coordinator)](https://www.usajobs.gov/job/893017400) | Beale AFB, California | Posting mentions visas: “Is the library liaison and meets on a regular basis with marketing and sponsorship staff to ensure marketing and publicity materials for li…” | Nov 16 |
 | [U.S. Army Corps of Engineers](https://gofferx.com/companies/u-s-army-corps-of-engineers?ref=github) | [Engineering Technician (Civil)](https://www.usajobs.gov/job/893017300) | Concord, Massachusetts | — | Nov 16 |
-| [U.S. Marine Corps](https://gofferx.com/companies/u-s-marine-corps?ref=github) | [Maintenance Worker A08](https://www.usajobs.gov/job/893009400) | Quantico, Virginia | — | Nov 16 |
 | [Bureau of Naval Personnel](https://gofferx.com/companies/bureau-of-naval-personnel?ref=github) | [FINANCIAL TECHNICIAN](https://www.usajobs.gov/job/854284100) | Multiple Locations | — | Nov 16 |
 | [National Park Service](https://gofferx.com/companies/national-park-service?ref=github) | [Biological Science Technician (Biochemistry) (Seasonal)](https://www.usajobs.gov/job/892927900) | Empire, Michigan | — | Nov 16 |
 | [AbbVie](https://gofferx.com/companies/abbvie?ref=github) | [Manufacturing Technician I, MD Fill - B2 Shift](https://jobs.smartrecruiters.com/AbbVie/3743990016864056-manufacturing-technician-i-md-fill-b2-shift) | Waco, TX, United States | — | Nov 14 |
 | [Zone 5 Technologies](https://gofferx.com/companies/zone-5?ref=github) | [UAV Technician I](https://job-boards.greenhouse.io/zone5technologies/jobs/5482364008) | Paso Robles, California, United States · Paso Robles, California, United States | — | Nov 14 |
 | [DH Pace](https://gofferx.com/companies/dh-pace?ref=github) | [Commercial Door Technician Trainee](https://job-boards.greenhouse.io/dhpace/jobs/5479553008) | Tampa FL · Tampa, FL | — | Nov 13 |
-| [Air Combat Command](https://gofferx.com/companies/air-combat-command?ref=github) | [Supply Technician (OA)](https://www.usajobs.gov/job/892891500) | Langley AFB, Virginia | — | Nov 13 |
-| [Indian Health Service](https://gofferx.com/companies/indian-health-service?ref=github) | [Health Technician (EMT)](https://www.usajobs.gov/job/889168100) | Harlem, Montana | — | Nov 13 |
-| [Air Mobility Command](https://gofferx.com/companies/air-mobility-command?ref=github) | [MAINTENANCE WORKER (LODGING) - LAKEHURST](https://www.usajobs.gov/job/892816500) | Lakehurst, New Jersey | — | Nov 13 |
 | [xAI](https://gofferx.com/companies/xai?ref=github) | [IT Services Technician](https://job-boards.greenhouse.io/xai/jobs/5277827007) | Palo Alto, CA · Palo Alto, CA | — | Nov 13 |
-| [International Boundary and Water Commission: United States and Mexico](https://gofferx.com/companies/international-boundary-and-water-commission-united-states-and-mexico?ref=github) | [Maintenance Worker](https://www.usajobs.gov/job/892705500) | Del Rio, Texas | — | Nov 13 |
 | [Mach Industries](https://gofferx.com/companies/mach-industries?ref=github) | [CNC Machinist, Energetics](https://job-boards.greenhouse.io/machindustries/jobs/4505632009) | Victorville, California, United States · Victorville, California, United States | Posting says no: “Please note that any offer for employment may be conditioned on authorization to receive software or technology controlled under these U.S.…” | Nov 12 |
 | [AbbVie](https://gofferx.com/companies/abbvie?ref=github) | [Veterinary Technician I](https://jobs.smartrecruiters.com/AbbVie/3743990016823236-veterinary-technician-i) | North Chicago, IL, United States | 166 filings, DOL FY2026 Q3 | Nov 12 |
-| [AbbVie](https://gofferx.com/companies/abbvie?ref=github) | [Production Technician I / Operator (Days - 3rd Shift)](https://jobs.smartrecruiters.com/AbbVie/3743990016817556-production-technician-i-operator-days-3rd-shift-) | Tempe, AZ, United States | 166 filings, DOL FY2026 Q3 | Nov 12 |
-| [Carlisle](https://gofferx.com/companies/carlisle?ref=github) | [Quality Control Technician I - ISO - CCM](https://jobs.smartrecruiters.com/Carlisle/3743990016814076-quality-control-technician-i-iso-ccm) | Terrell, Texas, , United States | 1 filings, DOL FY2026 Q3 | Nov 12 |
 
 More Skilled Trades new grad roles, with filters: [Skilled Trades on GofferX](https://gofferx.com/jobs/new-grad/skilled-trades?ref=github)
 
