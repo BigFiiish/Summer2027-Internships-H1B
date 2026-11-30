@@ -2,7 +2,7 @@
 
 Open US internships read from companies’ own career sites by GofferX (gofferx.com), an AI job search agent. Each row shows what the posting says about visa sponsorship or, when it says nothing, how many H-1B applications the employer filed with the U.S. Department of Labor.
 
-**Updated November 29, 2026 (UTC)** · 423 internships at 202 companies · this file is regenerated once a day
+**Updated November 30, 2026 (UTC)** · 405 internships at 192 companies · this file is regenerated once a day
 
 > Past H-1B filings are history, not a promise of sponsorship. Confirm with the recruiter before you apply.
 
@@ -13,22 +13,22 @@ Filter by field, state and city on GofferX: [all internship lists](https://goffe
 | Field | Open roles | With H-1B evidence |
 |---|---|---|
 | [Software Engineer](#software-engineer) | 58 | 17 |
-| [Data Science](#data-science) | 52 | 25 |
+| [Data Science](#data-science) | 50 | 24 |
 | [Product Manager](#product-manager) | 1 | 0 |
 | [Cybersecurity](#cybersecurity) | 9 | 4 |
 | [Finance](#finance) | 18 | 6 |
-| [Accounting](#accounting) | 15 | 4 |
+| [Accounting](#accounting) | 12 | 4 |
 | [Consulting](#consulting) | 2 | 0 |
-| [Marketing](#marketing) | 42 | 7 |
+| [Marketing](#marketing) | 36 | 6 |
 | [Sales](#sales) | 21 | 4 |
-| [Operations](#operations) | 49 | 18 |
+| [Operations](#operations) | 51 | 16 |
 | [Human Resources](#human-resources) | 14 | 1 |
 | [UX Design](#ux-design) | 5 | 3 |
-| [Hardware Engineering](#hardware-engineering) | 55 | 8 |
-| [Healthcare](#healthcare) | 19 | 7 |
-| [Research](#research) | 22 | 10 |
-| [Legal](#legal) | 15 | 2 |
-| [Aviation](#aviation) | 6 | 2 |
+| [Hardware Engineering](#hardware-engineering) | 51 | 7 |
+| [Healthcare](#healthcare) | 18 | 7 |
+| [Research](#research) | 20 | 9 |
+| [Legal](#legal) | 14 | 2 |
+| [Aviation](#aviation) | 5 | 2 |
 | [Skilled Trades](#skilled-trades) | 20 | 1 |
 
 New grad and entry-level roles: [NEW_GRAD.md](NEW_GRAD.md) · Employer-level H-1B data (CSV): [data/](data/)
@@ -110,10 +110,11 @@ More Software Engineer internships, with filters: [Software Engineer on GofferX]
 
 ## Data Science
 
-52 open · 25 with H-1B evidence
+50 open · 24 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
+| [JPMorgan Chase](https://gofferx.com/companies/jpmorgan-chase?ref=github) | [2027 Applied AI - HR CDAO - Summer Associate](https://gofferx.com/jobs/jpmorgan-chase/2027-applied-ai-hr-cdao-summer-associate-abeede00113f?ref=github) · [company site](https://jpmc.fa.oraclecloud.com/en/sites/CX_1001/job/210806549) | New York, NY, United States | — | — | Nov 27 |
 | [Lucid Motors](https://gofferx.com/companies/lucid-motors?ref=github) | [Business Analyst Intern](https://gofferx.com/jobs/lucid-motors/business-analyst-intern-3fe9536e5099?ref=github) · [company site](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) | Amsterdam, NH · Amsterdam, NH | — | — | Nov 26 |
 | [Lucid Motors](https://gofferx.com/companies/lucid-motors?ref=github) | [Network Analytics & Reporting Intern](https://gofferx.com/jobs/lucid-motors/network-analytics-and-reporting-intern-5e7160d83296?ref=github) · [company site](https://lucidmotors.com/careers/search/5306687007?gh_jid=5306687007) | Amsterdam, NH · Amsterdam, NH | — | — | Nov 26 |
 | [QuEra Computing](https://gofferx.com/companies/quera-computing?ref=github) | [Internship – Data Management](https://gofferx.com/jobs/quera-computing/internship-data-management-310532192ba2?ref=github) · [company site](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) | Boston, MA, USA · Boston, Massachusetts, United States | — | — | Nov 25 |
@@ -151,7 +152,6 @@ More Software Engineer internships, with filters: [Software Engineer on GofferX]
 | [Toyota Research Institute](https://gofferx.com/companies/toyota-research-institute?ref=github) | [Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)](https://gofferx.com/jobs/toyota-research-institute/automated-driving-advanced-development-intern-machine-learning-6f129416a664?ref=github) · [company site](https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476) | Cambridge, MA | — | 21 filings, DOL FY2026 Q3 | Nov 16 |
 | [ICONIQ Capital](https://gofferx.com/companies/iconiq-capital?ref=github) | [2027 Data & Analytics Intern](https://gofferx.com/jobs/iconiq-capital/2027-data-and-analytics-intern-316fc7009537?ref=github) · [company site](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973) | New York · San Francisco, California, United States | — | Posting says no: “We do not offer visa sponsorship at this time.” | Nov 16 |
 | [ICONIQ Capital](https://gofferx.com/companies/iconiq-capital?ref=github) | [2027 Data & Analytics (Science) Intern](https://gofferx.com/jobs/iconiq-capital/2027-data-and-analytics-science-intern-905cb69856ea?ref=github) · [company site](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972) | San Francisco · New York, New York, United States | — | Posting says no: “We do not offer visa sponsorship at this time.” | Nov 16 |
-| [Office of Inspector General](https://gofferx.com/companies/office-of-inspector-general?ref=github) | [Student Trainee (Data Scientist) Pathways Intern](https://gofferx.com/jobs/office-of-inspector-general/student-trainee-data-scientist-pathways-intern-2b0e98c0ebab?ref=github) · [company site](https://www.usajobs.gov/job/893042500) | Multiple Locations | — | — | Nov 16 |
 | [Fanatics](https://gofferx.com/companies/fanatics?ref=github) | [Summer 2027 Internship - Manufacturing Planning & Analytics Intern](https://gofferx.com/jobs/fanatics/summer-2027-internship-manufacturing-planning-and-analytics-intern-37561a4d5c58?ref=github) · [company site](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009) | Sunnyvale, TX, United States · Sunnyvale, Texas, United States | Summer 2027 | 29 filings, DOL FY2026 Q3 | Nov 15 |
 | [Addepar](https://gofferx.com/companies/addepar?ref=github) | [Product Analyst (Navigator) Intern - Summer 2027](https://gofferx.com/jobs/addepar/product-analyst-navigator-intern-summer-2027-ebfeb271b361?ref=github) · [company site](https://job-boards.greenhouse.io/addepar1/jobs/8910306002) | New York, NY · New York, New York, United States | Summer 2027 | Posting mentions visas: “Applicants must be legally authorized to work in the United States for any employer without requiring current or future visa sponsorship (f…” | Nov 13 |
 | [Nexus Cognitive Technologies](https://gofferx.com/companies/nexus-cognitive?ref=github) | [Data Engineering Intern](https://gofferx.com/jobs/nexus-cognitive/data-engineering-intern-a46809fc32df?ref=github) · [company site](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5) | Atlanta HQ | — | 5 filings, DOL FY2026 Q3 | Nov 13 |
@@ -164,8 +164,6 @@ More Software Engineer internships, with filters: [Software Engineer on GofferX]
 | [SharkNinja](https://gofferx.com/companies/sharkninja?ref=github) | [Summer 2027: Data Science Intern (May to August)](https://gofferx.com/jobs/sharkninja/summer-2027-data-science-intern-may-to-august-699e52ba6ce7?ref=github) · [company site](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006) | Needham, MA, United States · Needham, MA, United States | Summer 2027 | — | Nov 12 |
 | [WEP Clinical](https://gofferx.com/companies/wep-clinical?ref=github) | [IT Intern - AI & Transformation](https://gofferx.com/jobs/wep-clinical/it-intern-ai-and-transformation-418a0689b20e?ref=github) · [company site](https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b) | Morrisville, North Carolina, US | — | — | Nov 12 |
 | [Toyota Research Institute](https://gofferx.com/companies/toyota-research-institute?ref=github) | [Future Product Innovation Research Intern, Human-AI Computational Design](https://gofferx.com/jobs/toyota-research-institute/future-product-innovation-research-intern-human-ai-computational-92c44b4dcd84?ref=github) · [company site](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2) | Los Altos, CA | — | 21 filings, DOL FY2026 Q3 | Nov 12 |
-| [Toyota Research Institute](https://gofferx.com/companies/toyota-research-institute?ref=github) | [Automated Driving Advanced Development Intern, Machine Learning Research](https://gofferx.com/jobs/toyota-research-institute/automated-driving-advanced-development-intern-machine-learning-4db931457628?ref=github) · [company site](https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495) | Los Altos, CA | — | 21 filings, DOL FY2026 Q3 | Nov 11 |
-| [Riot Games](https://gofferx.com/companies/riot-games?ref=github) | [Insights Analyst Intern, League of Legends - Summer 2027](https://gofferx.com/jobs/riot-games/insights-analyst-intern-league-of-legends-summer-2027-fba3e21e5ae1?ref=github) · [company site](https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372) | Los Angeles, USA · Los Angeles, California, United States | Summer 2027 | Posting says no: “We do not sponsor visas for this position or internship conversions.” | Nov 11 |
 
 More Data Science internships, with filters: [Data Science on GofferX](https://gofferx.com/jobs/internships/data-science?ref=github)
 
@@ -226,7 +224,7 @@ More Finance internships, with filters: [Finance on GofferX](https://gofferx.com
 
 ## Accounting
 
-15 open · 4 with H-1B evidence
+12 open · 4 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
@@ -237,14 +235,11 @@ More Finance internships, with filters: [Finance on GofferX](https://gofferx.com
 | [MongoDB](https://gofferx.com/companies/mongodb?ref=github) | [2027 - Tax Intern, New York City](https://gofferx.com/jobs/mongodb/2027-tax-intern-new-york-city-c223b7287797?ref=github) · [company site](https://www.mongodb.com/careers/job/?gh_jid=8301842) | New York City · New York, NY, United States | — | 105 filings, DOL FY2026 Q3 | Nov 19 |
 | [Pilot Company](https://gofferx.com/companies/pilot?ref=github) | [Program Intern, Energy Accounting](https://gofferx.com/jobs/pilot/program-intern-energy-accounting-8b6152da7c85?ref=github) · [company site](https://jobs.smartrecruiters.com/PilotCompany/744000162528449-program-intern-energy-accounting) | Houston, TX, United States | — | — | Nov 19 |
 | [Legend Biotech](https://gofferx.com/companies/legend-biotech?ref=github) | [Accounting Intern](https://gofferx.com/jobs/legend-biotech/accounting-intern-3316b47d5a86?ref=github) · [company site](https://job-boards.greenhouse.io/legendcareers/jobs/4755557005) | Bridgewater, New Jersey, United States · Bridgewater, New Jersey, United States | — | 22 filings, DOL FY2026 Q3 | Nov 18 |
-| [Office of Inspector General](https://gofferx.com/companies/office-of-inspector-general?ref=github) | [Student Trainee (Financial Auditor) Pathways Intern](https://gofferx.com/jobs/office-of-inspector-general/student-trainee-financial-auditor-pathways-intern-e7ce6b1cffc4?ref=github) · [company site](https://www.usajobs.gov/job/893035000) | Multiple Locations | — | — | Nov 16 |
-| [Office of Inspector General](https://gofferx.com/companies/office-of-inspector-general?ref=github) | [Student Trainee (Performance Auditor) Pathways Intern](https://gofferx.com/jobs/office-of-inspector-general/student-trainee-performance-auditor-pathways-intern-c8396010f1c1?ref=github) · [company site](https://www.usajobs.gov/job/893034400) | Multiple Locations | — | — | Nov 16 |
 | [ICONIQ Capital](https://gofferx.com/companies/iconiq-capital?ref=github) | [2027 Tax Intern](https://gofferx.com/jobs/iconiq-capital/2027-tax-intern-141237e4fad3?ref=github) · [company site](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391969) | New York, New York · New York, New York, United States | — | Posting says no: “We do not offer visa sponsorship at this time.” | Nov 16 |
 | [Fanatics](https://gofferx.com/companies/fanatics?ref=github) | [Summer 2027 Internship - Accounting & Controllership Intern](https://gofferx.com/jobs/fanatics/summer-2027-internship-accounting-and-controllership-intern-2b7a263b5bc3?ref=github) · [company site](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009) | New York, NY, United States · New York, New York, United States | Summer 2027 | 29 filings, DOL FY2026 Q3 | Nov 15 |
 | [Schonfeld](https://gofferx.com/companies/schonfeld?ref=github) | [2027 Compensation Accounting Intern](https://gofferx.com/jobs/schonfeld/2027-compensation-accounting-intern-5eb40228cde2?ref=github) · [company site](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) | New York, New York, United States · New York, New York, United States | — | — | Nov 13 |
 | [ICONIQ Capital](https://gofferx.com/companies/iconiq-capital?ref=github) | [2027 Fund Accounting Intern](https://gofferx.com/jobs/iconiq-capital/2027-fund-accounting-intern-a803aca3eb53?ref=github) · [company site](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386627) | New York, New York · New York, New York, United States | — | Posting says no: “We do not offer visa sponsorship at this time.” | Nov 13 |
 | [Carlisle](https://gofferx.com/companies/carlisle?ref=github) | [Corporate Tax Intern - CSL](https://gofferx.com/jobs/carlisle/corporate-tax-intern-csl-c61b507bcc12?ref=github) · [company site](https://jobs.smartrecruiters.com/Carlisle/3743990016853096-corporate-tax-intern-csl) | Scottsdale, Arizona, , United States | — | 1 filings, DOL FY2026 Q3 | Nov 13 |
-| [GenScript](https://gofferx.com/companies/genscript?ref=github) | [Payroll Tax Intern](https://gofferx.com/jobs/genscript/payroll-tax-intern-2f1cca2135c7?ref=github) · [company site](https://job-boards.greenhouse.io/genscript/jobs/5292736007) | Piscataway, New Jersey, United States · Piscataway, New Jersey, United States | — | — | Nov 11 |
 
 More Accounting internships, with filters: [Accounting on GofferX](https://gofferx.com/jobs/internships/accounting?ref=github)
 
@@ -261,7 +256,7 @@ More Consulting internships, with filters: [Consulting on GofferX](https://goffe
 
 ## Marketing
 
-42 open · 7 with H-1B evidence
+36 open · 6 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
@@ -285,8 +280,6 @@ More Consulting internships, with filters: [Consulting on GofferX](https://goffe
 | [Red Bull](https://gofferx.com/companies/red-bull?ref=github) | [2027 Internship, Spring - Field Marketing & Community Impact](https://gofferx.com/jobs/red-bull/2027-internship-spring-field-marketing-and-community-impact-cb416be43437?ref=github) · [company site](https://jobs.smartrecruiters.com/RedBull/744000163140999-2027-internship-spring-field-marketing-community-impact) | Harrison, NJ, United States | — | — | Nov 23 |
 | [Red Bull](https://gofferx.com/companies/red-bull?ref=github) | [2027 Internship, Spring - Youth Programs Marketing](https://gofferx.com/jobs/red-bull/2027-internship-spring-youth-programs-marketing-fbc971b20489?ref=github) · [company site](https://jobs.smartrecruiters.com/RedBull/744000163140739-2027-internship-spring-youth-programs-marketing) | Harrison, NJ, United States | — | — | Nov 23 |
 | [Wynn Resorts](https://gofferx.com/companies/wynn-resorts?ref=github) | [Nightlife/Daylife Apprentice Bartender/Marketing Model - 2027 Season](https://gofferx.com/jobs/wynn-resorts/nightlife-daylife-apprentice-bartender-marketing-model-2027-season-d2a8b167e28c?ref=github) · [company site](https://jobs.smartrecruiters.com/WynnResorts/744000163104999-nightlife-daylife-apprentice-bartender-marketing-model-2027-season) | Las Vegas, NV, United States | — | — | Nov 22 |
-| [Eatn Park Hospitality Group](https://gofferx.com/companies/eatn-park-hospitality?ref=github) | [Field Marketing and Engagement Intern](https://gofferx.com/jobs/eatn-park-hospitality/field-marketing-and-engagement-intern-32bb585a14c3?ref=github) · [company site](https://www.adzuna.com/details/5974665679) | Hanover, Jefferson County | — | — | Nov 21 |
-| [Bosch Building Technologies North America](https://gofferx.com/companies/bosch-building-north-america?ref=github) | [Marketing Intern (BAS)](https://gofferx.com/jobs/bosch-building-north-america/marketing-intern-bas-4cb23586c1a1?ref=github) · [company site](https://www.adzuna.com/details/5974665040) | Bloomfield, Essex County | — | — | Nov 21 |
 | [Mom's Meals](https://gofferx.com/companies/mom-s-meals?ref=github) | [Marketing Intern](https://gofferx.com/jobs/mom-s-meals/marketing-intern-8dad18c450fd?ref=github) · [company site](https://jobs.lever.co/momsmeals/c5ce94ba-f7a4-4fad-bb91-c0c97355d534) | Ankeny, IA | — | — | Nov 21 |
 | [EP Wealth Advisors](https://gofferx.com/companies/ep-wealth-advisors?ref=github) | [Marketing Intern](https://gofferx.com/jobs/ep-wealth-advisors/marketing-intern-bcfb6a22d97e?ref=github) · [company site](https://jobs.lever.co/epwealth/31ba8fbf-48c2-4339-9cb3-cccb5e3b51d7) | Torrance CA | — | — | Nov 21 |
 | [Bedrock Robotics](https://gofferx.com/companies/bedrock-robotics?ref=github) | [2027 Internship Marketing Intern](https://gofferx.com/jobs/bedrock-robotics/2027-internship-marketing-intern-14506ba7f022?ref=github) · [company site](https://jobs.ashbyhq.com/bedrock-robotics/4a2a5456-92c4-4d25-bdff-662ff27da790) | San Francisco, CA | — | 3 filings, DOL FY2026 Q3 | Nov 20 |
@@ -294,7 +287,6 @@ More Consulting internships, with filters: [Consulting on GofferX](https://goffe
 | [DTCC](https://gofferx.com/companies/dtcc?ref=github) | [Marketing & Communications Intern \[2027 Internship Program\]](https://gofferx.com/jobs/dtcc/marketing-and-communications-intern-2027-internship-program-457b6c7dabe3?ref=github) · [company site](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215290) | Jersey City, NJ, United States | — | Posting mentions visas: “- Authorization to work permanently in the United States without current or future sponsorship.” | Nov 20 |
 | [Petite Amélie](https://gofferx.com/companies/petite-amelie?ref=github) | [Internship DACH - Social Media & Marketing at International Baby- and Kids Brand (Jan / Feb 27)](https://gofferx.com/jobs/petite-amelie/internship-dach-social-media-and-marketing-at-international-baby-and-e9b815d30301?ref=github) · [company site](https://www.arbeitnow.nl/jobs/companies/petite-amelie/internship-dach-social-media-marketing-at-young-international-brand-jan-feb-27-weesp-144447) | Weesp | — | — | Nov 19 |
 | [NBCUniversal](https://gofferx.com/companies/nbcuniversal?ref=github) | [NBC Telemundo Connecticut Sales Marketing Intern - Summer 2027](https://gofferx.com/jobs/nbcuniversal/nbc-telemundo-connecticut-sales-marketing-intern-summer-2027-8bcc95bcfdfa?ref=github) · [company site](https://jobs.smartrecruiters.com/NBCUniversal3/744000162315360-nbc-telemundo-connecticut-sales-marketing-intern-summer-2027) | Hartford, Connecticut, United States | Summer 2027 | Posting says no: “- Must be authorized to work in the United States without visa sponsorship by NBCUniversal” | Nov 18 |
-| [selqo](https://gofferx.com/companies/selqo?ref=github) | [Working Student Marketing & Content (m/w/d)](https://gofferx.com/jobs/selqo/working-student-marketing-and-content-m-w-d-feea111be766?ref=github) · [company site](https://www.arbeitnow.com/jobs/companies/selqo/working-student-marketing-content-paderborn-240034) | Paderborn | — | — | Nov 18 |
 | [Crusoe](https://gofferx.com/companies/crusoe?ref=github) | [Content and Social Media Marketing Intern](https://gofferx.com/jobs/crusoe/content-and-social-media-marketing-intern-c0c676664fb4?ref=github) · [company site](https://jobs.ashbyhq.com/Crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c) | San Francisco, CA - US | — | Posting says no: “Crusoe is not sponsoring visas for these positions at this time or in the future.” | Nov 17 |
 | [Crusoe](https://gofferx.com/companies/crusoe?ref=github) | [Marketing Operations Intern](https://gofferx.com/jobs/crusoe/marketing-operations-intern-ece25b136488?ref=github) · [company site](https://jobs.ashbyhq.com/Crusoe/5855c2d8-492e-44a0-88ba-6b67c08194ef) | Bellevue, WA - US | — | Posting says no: “Crusoe is not sponsoring visas for these positions at this time or in the future.” | Nov 17 |
 | [adidas Sport GmbH](https://gofferx.com/companies/adidas-sport?ref=github) | [Internship Global Sports Marketing Football FIFA & UEFA (m/w/d), adidas](https://gofferx.com/jobs/adidas-sport/internship-global-sports-marketing-football-fifa-and-uefa-m-w-d-adidas-6ea7f37bb8af?ref=github) · [company site](https://www.arbeitnow.ch/jobs/companies/adidas-sport-gmbh/internship-global-sports-marketing-football-fifa-uefa-adidas-root-60215) | Root | — | — | Nov 17 |
@@ -304,9 +296,6 @@ More Consulting internships, with filters: [Consulting on GofferX](https://goffe
 | [Empire State Realty Trust](https://gofferx.com/companies/empire-state-realty-trust?ref=github) | [Social Media Content Creator Intern](https://gofferx.com/jobs/empire-state-realty-trust/social-media-content-creator-intern-a29942154b76?ref=github) · [company site](https://jobs.lever.co/esrtreit/787bd17d-fd22-4391-a9e7-d3d5d445ec8a) | New York, New York, United States | — | — | Nov 14 |
 | [Anduril](https://gofferx.com/companies/anduril?ref=github) | [2027 Brand Marketing Intern](https://gofferx.com/jobs/anduril/2027-brand-marketing-intern-15153200d9b6?ref=github) · [company site](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) | Costa Mesa, California, United States · Costa Mesa, California, United States | — | — | Nov 13 |
 | [Berkshire Hathaway Energy](https://gofferx.com/companies/berkshire-hathaway-energy?ref=github) | [Intern (Commercial/Marketing)](https://gofferx.com/jobs/berkshire-hathaway-energy/intern-commercial-marketing-75fbbe15617f?ref=github) · [company site](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005979) | Columbia, SC, United States | — | — | Nov 12 |
-| [Parspec](https://gofferx.com/companies/parspec?ref=github) | [Product Marketing Manager Intern](https://gofferx.com/jobs/parspec/product-marketing-manager-intern-bb0893330d41?ref=github) · [company site](https://jobs.ashbyhq.com/parspec/abbea999-9113-4e40-9f07-f462f2cd0edc) | Hybrid - San Mateo, California | — | 4 filings, DOL FY2026 Q3 | Nov 12 |
-| [formlabsinternships](https://gofferx.com/companies/formlabsinternships?ref=github) | [Marketing Strategy MBA Intern (Summer 2027)](https://gofferx.com/jobs/formlabsinternships/marketing-strategy-mba-intern-summer-2027-b13ea27ac7fc?ref=github) · [company site](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381609) | Somerville, MA · Somerville, MA, United States | Summer 2027 | — | Nov 11 |
-| [Keenfinity](https://gofferx.com/companies/keenfinity?ref=github) | [Marketing Intern - CCS](https://gofferx.com/jobs/keenfinity/marketing-intern-ccs-91c5e894f5b0?ref=github) · [company site](https://jobs.smartrecruiters.com/Keenfinity/744000161168259-marketing-intern-ccs) | Burnsville, MN, United States | — | Posting mentions visas: “Future sponsorship for work authorization is not available.” | Nov 11 |
 
 More Marketing internships, with filters: [Marketing on GofferX](https://gofferx.com/jobs/internships/marketing?ref=github)
 
@@ -342,10 +331,14 @@ More Sales internships, with filters: [Sales on GofferX](https://gofferx.com/job
 
 ## Operations
 
-49 open · 18 with H-1B evidence
+51 open · 16 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
+| [Xinnomix (Schweiz) AG](https://gofferx.com/companies/xinnomix-schweiz-ag?ref=github) | [Trainee E-Commerce und Operations (80-100%)](https://gofferx.com/jobs/xinnomix-schweiz-ag/trainee-e-commerce-und-operations-80-100-5be0c0e117a1?ref=github) · [company site](https://www.arbeitnow.ch/jobs/companies/xinnomix-schweiz-ag/trainee-e-commerce-und-operations-80-100-horn-243772) | Horn | — | — | Nov 29 |
+| [Clera](https://gofferx.com/companies/clera?ref=github) | [Strategic Operations Intern](https://gofferx.com/jobs/clera/strategic-operations-intern-b6744f4c1fb2?ref=github) · [company site](https://jobs.ashbyhq.com/Clera/68407d70-da9e-40fb-8cef-aef1555a19fb) | New York | — | — | Nov 29 |
+| [Clera](https://gofferx.com/companies/clera?ref=github) | [Strategy & Operations Working Student](https://gofferx.com/jobs/clera/strategy-and-operations-working-student-f9a81992a62c?ref=github) · [company site](https://jobs.ashbyhq.com/Clera/0dea0e77-d842-412e-a523-c3e70746d279) | San Francisco | — | Posting says no: “Visa sponsorship is not available.” | Nov 29 |
+| [New York City Ballet](https://gofferx.com/companies/new-york-city-ballet?ref=github) | [Winter / Spring Intern - Venue Operations](https://gofferx.com/jobs/new-york-city-ballet/winter-spring-intern-venue-operations-ac42faffaeb3?ref=github) · [company site](https://www.adzuna.com/details/5982418993) | Upper West Side, Manhattan | — | — | Nov 29 |
 | [Clera](https://gofferx.com/companies/clera?ref=github) | [Operations Intern](https://gofferx.com/jobs/clera/operations-intern-6f62b75bdef0?ref=github) · [company site](https://jobs.ashbyhq.com/Clera/59c41b02-0ad1-4077-aa33-71bb33b38b84) | Salt Lake City | — | Posting says no: “Visa sponsorship is not available.” | Nov 28 |
 | [Best Egg](https://gofferx.com/companies/best-egg?ref=github) | [Recovery Operations & Project Coordination Summer Intern](https://gofferx.com/jobs/best-egg/recovery-operations-and-project-coordination-summer-intern-3d8ee076c7d7?ref=github) · [company site](https://jobs.lever.co/BestEgg/4fed5e43-6d54-474d-8786-f1030937c58e) | Wilmington, DE | — | — | Nov 26 |
 | [Lucid Motors](https://gofferx.com/companies/lucid-motors?ref=github) | [Financial Services Operations Intern](https://gofferx.com/jobs/lucid-motors/financial-services-operations-intern-bbfb802ec0e3?ref=github) · [company site](https://lucidmotors.com/careers/search/5306670007?gh_jid=5306670007) | Amsterdam, NH · Amsterdam, NH | — | — | Nov 26 |
@@ -364,7 +357,6 @@ More Sales internships, with filters: [Sales on GofferX](https://gofferx.com/job
 | [Red Bull](https://gofferx.com/companies/red-bull?ref=github) | [2027 Internship, Spring - RDS Operations](https://gofferx.com/jobs/red-bull/2027-internship-spring-rds-operations-486b1fa0c7eb?ref=github) · [company site](https://jobs.smartrecruiters.com/RedBull/744000163140519-2027-internship-spring-rds-operations) | Harrison, NJ, United States | — | — | Nov 23 |
 | [Red Bull](https://gofferx.com/companies/red-bull?ref=github) | [2027 Internship, Spring - Control Room Operations](https://gofferx.com/jobs/red-bull/2027-internship-spring-control-room-operations-986094d7edf5?ref=github) · [company site](https://jobs.smartrecruiters.com/RedBull/744000163140159-2027-internship-spring-control-room-operations) | Harrison, NJ, United States | — | — | Nov 23 |
 | [Red Bull](https://gofferx.com/companies/red-bull?ref=github) | [2027 Internship, Spring - Event Operations](https://gofferx.com/jobs/red-bull/2027-internship-spring-event-operations-f2209b45ea83?ref=github) · [company site](https://jobs.smartrecruiters.com/RedBull/744000163139949-2027-internship-spring-event-operations) | Harrison, NJ, United States | — | — | Nov 23 |
-| [Saab](https://gofferx.com/companies/saab?ref=github) | [Co-Op, Supply Chain (Summer 2027)](https://gofferx.com/jobs/saab/co-op-supply-chain-summer-2027-f1d8ae941026?ref=github) · [company site](https://www.adzuna.com/details/5974917853) | East Syracuse, Onondaga County | Summer 2027 | 1 filings, DOL FY2026 Q3 | Nov 22 |
 | [Focused](https://gofferx.com/companies/focused?ref=github) | [Working Student – Laser Lab & Cleanroom Operations (f/m/d)](https://gofferx.com/jobs/focused/working-student-laser-lab-and-cleanroom-operations-f-m-d-45e4bceaaf26?ref=github) · [company site](https://www.arbeitnow.com/jobs/companies/focused/working-student-laser-lab-cleanroom-operations-darmstadt-274887) | Darmstadt, DE | — | — | Nov 21 |
 | [Mom's Meals](https://gofferx.com/companies/mom-s-meals?ref=github) | [New Product Development/Strategic Sourcing Intern](https://gofferx.com/jobs/mom-s-meals/new-product-development-strategic-sourcing-intern-8a9f7f5b7a43?ref=github) · [company site](https://jobs.lever.co/momsmeals/5fb89117-7ce8-4dff-a46f-e9610a3af13d) | Ankeny, IA | — | — | Nov 21 |
 | [Pivotal Aero](https://gofferx.com/companies/pivotal-aero?ref=github) | [Internship, Supply Chain Analyst (Summer 2027)](https://gofferx.com/jobs/pivotal-aero/internship-supply-chain-analyst-summer-2027-768158a839c0?ref=github) · [company site](https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be) | Palo Alto, CA | Summer 2027 | 9 filings, DOL FY2026 Q3 | Nov 21 |
@@ -394,7 +386,6 @@ More Sales internships, with filters: [Sales on GofferX](https://gofferx.com/job
 | [TikTok](https://gofferx.com/companies/tiktok?ref=github) | [Platform User Operations Specialist Project Intern (TikTok-Platform Responsibility-User Feedback Operations) - 2027 Start](https://gofferx.com/jobs/tiktok/platform-user-operations-specialist-project-intern-tiktok-platform-e5da4e7a6fea?ref=github) · [company site](https://lifeattiktok.com/search/7706845403284801797) | San Jose | — | 389 filings, DOL FY2026 Q3 | Nov 13 |
 | [Toyota Research Institute](https://gofferx.com/companies/toyota-research-institute?ref=github) | [Robotics Intern, Prototyping and Research Operations](https://gofferx.com/jobs/toyota-research-institute/robotics-intern-prototyping-and-research-operations-2061d1fef1da?ref=github) · [company site](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628) | Cambridge, MA | — | 21 filings, DOL FY2026 Q3 | Nov 12 |
 | [Blue Cross Blue Shield of Michigan](https://gofferx.com/companies/blue-cross-blue-shield-of-michigan?ref=github) | [Summer 2027 Intern-Provider Portal Operations](https://gofferx.com/jobs/blue-cross-blue-shield-of-michigan/summer-2027-intern-provider-portal-operations-153b9b00afed?ref=github) · [company site](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15149) | Detroit, MI, United States | Summer 2027 | 33 filings, DOL FY2026 Q3 | Nov 12 |
-| [Lightmatter](https://gofferx.com/companies/lightmatter?ref=github) | [Supply Chain Internship - Summer 2027](https://gofferx.com/jobs/lightmatter/supply-chain-internship-summer-2027-9bf3a61a850e?ref=github) · [company site](https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008) | Mountain View, CA | Summer 2027 | 26 filings, DOL FY2026 Q3 | Nov 11 |
 
 More Operations internships, with filters: [Operations on GofferX](https://gofferx.com/jobs/internships/operations?ref=github)
 
@@ -437,7 +428,7 @@ More UX Design internships, with filters: [UX Design on GofferX](https://gofferx
 
 ## Hardware Engineering
 
-55 open · 8 with H-1B evidence
+51 open · 7 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
@@ -459,7 +450,6 @@ More UX Design internships, with filters: [UX Design on GofferX](https://gofferx
 | [Castelion](https://gofferx.com/companies/castelion?ref=github) | [Intern, Electrical Integration](https://gofferx.com/jobs/castelion/intern-electrical-integration-ddb4d37cb8d5?ref=github) · [company site](https://job-boards.greenhouse.io/castelioncorporation/jobs/4483188009) | Torrance, CA · 19951 Mariner Ave, Torance, CA 90503 | — | — | Nov 23 |
 | [Legrand](https://gofferx.com/companies/legrand?ref=github) | [Electrical Engineering Intern](https://gofferx.com/jobs/legrand/electrical-engineering-intern-c40d625b4bd9?ref=github) · [company site](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) | Canonsburg, PA, United States | — | — | Nov 23 |
 | [Fortive](https://gofferx.com/companies/fortive?ref=github) | [Mechanical Engineering Intern](https://gofferx.com/jobs/fortive/mechanical-engineering-intern-c8f54339977e?ref=github) · [company site](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10826) | Irvine, CA, United States | — | — | Nov 23 |
-| [Lightmatter](https://gofferx.com/companies/lightmatter?ref=github) | [Electrical Engineering Intern - Summer 2027](https://gofferx.com/jobs/lightmatter/electrical-engineering-intern-summer-2027-25963815a8a5?ref=github) · [company site](https://www.adzuna.com/details/5975105318) | Boston, Suffolk County | Summer 2027 | 26 filings, DOL FY2026 Q3 | Nov 22 |
 | [Skdse](https://gofferx.com/companies/skdse?ref=github) | [Working Student – Hardware Engineering (UAS Propulsion & Power) (All Genders)](https://gofferx.com/jobs/skdse/working-student-hardware-engineering-uas-propulsion-and-power-all-179e8414f49f?ref=github) · [company site](https://www.arbeitnow.com/jobs/companies/skdse/working-student-hardware-engineering-uas-propulsion-power-all-genders-438072) | — | — | — | Nov 22 |
 | [Neros Technologies](https://gofferx.com/companies/neros?ref=github) | [Mechanical Engineer Intern - Summer 2027](https://gofferx.com/jobs/neros/mechanical-engineer-intern-summer-2027-b2a123b39200?ref=github) · [company site](https://job-boards.greenhouse.io/nerostechnologies/jobs/4648209007) | Torrance, California, United States · Torrance, California, United States | Summer 2027 | — | Nov 21 |
 | [Neros Technologies](https://gofferx.com/companies/neros?ref=github) | [Electrical Engineering Intern - Summer 2027](https://gofferx.com/jobs/neros/electrical-engineering-intern-summer-2027-4113c7c96d09?ref=github) · [company site](https://job-boards.greenhouse.io/nerostechnologies/jobs/5273149007) | Torrance, California, United States · Torrance, California, United States | Summer 2027 | — | Nov 21 |
@@ -467,7 +457,7 @@ More UX Design internships, with filters: [UX Design on GofferX](https://gofferx
 | [Pacific Fusion](https://gofferx.com/companies/pacific-fusion?ref=github) | [Summer 2027 Mechanical Engineering - Precision Positioning and Alignment Internship](https://gofferx.com/jobs/pacific-fusion/summer-2027-mechanical-engineering-precision-positioning-and-ed0cf03cfe7e?ref=github) · [company site](https://job-boards.greenhouse.io/pacificfusion/jobs/4515017009) | San Leandro, CA · San Leandro, California, United States | Summer 2027 | — | Nov 20 |
 | [Pacific Fusion](https://gofferx.com/companies/pacific-fusion?ref=github) | [Summer 2027 Controls Electrical Engineer Internship](https://gofferx.com/jobs/pacific-fusion/summer-2027-controls-electrical-engineer-internship-af723ef080ae?ref=github) · [company site](https://job-boards.greenhouse.io/pacificfusion/jobs/4505719009) | San Leandro, CA · San Leandro, California, United States | Summer 2027 | — | Nov 20 |
 | [Renesas Electronics](https://gofferx.com/companies/renesas-electronics?ref=github) | [Firmware Engineering Intern](https://gofferx.com/jobs/renesas-electronics/firmware-engineering-intern-5e8d53f01e87?ref=github) · [company site](https://jobs.smartrecruiters.com/RenesasElectronics/744000162784555-firmware-engineering-intern) | Austin, TEXAS, United States | — | — | Nov 20 |
-| [Terranova](https://gofferx.com/companies/terranova?ref=github) | [Mechanical/Test Engineering Intern](https://gofferx.com/jobs/terranova/mechanical-test-engineering-intern-f944f1ae404c?ref=github) · [company site](https://jobs.ashbyhq.com/Terranova/7ba048ea-818d-46b5-8ff8-3ce58d39bcc6) | Berkeley | — | — | Nov 20 |
+| [Terranova](https://gofferx.com/companies/terranova?ref=github) | [Mechanical/Test Engineering Intern](https://gofferx.com/jobs/terranova/mechanical-test-engineering-intern-430292cb9927?ref=github) · [company site](https://jobs.ashbyhq.com/Terranova/7ba048ea-818d-46b5-8ff8-3ce58d39bcc6) | Berkeley | — | — | Nov 20 |
 | [northpointtechnology](https://gofferx.com/companies/northpointtechnology?ref=github) | [Manufacturing Engineer Co-Op](https://gofferx.com/jobs/northpointtechnology/manufacturing-engineer-co-op-0c2eb38de63b?ref=github) · [company site](https://job-boards.greenhouse.io/northpointtechnology/jobs/8955840002) | Fort Wayne, Indiana, United States | — | — | Nov 20 |
 | [Scout Space](https://gofferx.com/companies/scout-space?ref=github) | [Mechanical Engineering Intern (Summer 2027)](https://gofferx.com/jobs/scout-space/mechanical-engineering-intern-summer-2027-a28403228020?ref=github) · [company site](https://job-boards.greenhouse.io/scoutspace/jobs/5489237008) | Reston, VA · Reston, Virginia, United States | Summer 2027 | — | Nov 19 |
 | [Scout Space](https://gofferx.com/companies/scout-space?ref=github) | [Embedded Firmware Engineering Intern (Summer 2027)](https://gofferx.com/jobs/scout-space/embedded-firmware-engineering-intern-summer-2027-7c142efbab1b?ref=github) · [company site](https://job-boards.greenhouse.io/scoutspace/jobs/5489232008) | Reston, VA - Remote · Reston, Virginia, United States | Summer 2027 | — | Nov 19 |
@@ -491,23 +481,21 @@ More UX Design internships, with filters: [UX Design on GofferX](https://gofferx
 | [Reliable Robotics](https://gofferx.com/companies/reliable-robotics?ref=github) | [Electrical Systems Integration Intern (Summer 2027)](https://gofferx.com/jobs/reliable-robotics/electrical-systems-integration-intern-summer-2027-8df4cfad1664?ref=github) · [company site](https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69) | Mountain View, CA | Summer 2027 | — | Nov 13 |
 | [SharkNinja](https://gofferx.com/companies/sharkninja?ref=github) | [Summer 2027: Mechanical Engineering Intern, Ninja (May to August)](https://gofferx.com/jobs/sharkninja/summer-2027-mechanical-engineering-intern-ninja-may-to-august-f68d80c40547?ref=github) · [company site](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4719580006) | Needham, MA, United States · Needham, MA, United States | Summer 2027 | — | Nov 13 |
 | [Lightmatter](https://gofferx.com/companies/lightmatter?ref=github) | [Electrical Engineering Intern – Summer 2027](https://gofferx.com/jobs/lightmatter/electrical-engineering-intern-summer-2027-b00e92ff9ea6?ref=github) · [company site](https://boards.greenhouse.io/lightmatter/jobs/5479814008?gh_jid=5479814008) | Mountain View, CA | Summer 2027 | 26 filings, DOL FY2026 Q3 | Nov 12 |
+| [Lightmatter](https://gofferx.com/companies/lightmatter?ref=github) | [Electrical Engineering Intern - Summer 2027](https://gofferx.com/jobs/lightmatter/electrical-engineering-intern-summer-2027-18a367482da0?ref=github) · [company site](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) | Boston, MA | Summer 2027 | 26 filings, DOL FY2026 Q3 | Nov 12 |
 | [Vital Lyfe](https://gofferx.com/companies/vital-lyfe?ref=github) | [Electrical Engineering Internship - Summer 2027](https://gofferx.com/jobs/vital-lyfe/electrical-engineering-internship-summer-2027-636598388138?ref=github) · [company site](https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0) | Los Angeles - Greater Area | Summer 2027 | — | Nov 12 |
-| [Lightmatter](https://gofferx.com/companies/lightmatter?ref=github) | [Packaging Thermal and Mechanical Analysis Internship - Summer 2027](https://gofferx.com/jobs/lightmatter/packaging-thermal-and-mechanical-analysis-internship-summer-2027-1e3632d46178?ref=github) · [company site](https://boards.greenhouse.io/lightmatter/jobs/5473871008?gh_jid=5473871008) | Mountain View, CA | Summer 2027 | 26 filings, DOL FY2026 Q3 | Nov 11 |
-| [formlabsinternships](https://gofferx.com/companies/formlabsinternships?ref=github) | [Hardware Systems Integration Intern (Summer 2027)](https://gofferx.com/jobs/formlabsinternships/hardware-systems-integration-intern-summer-2027-978417955603?ref=github) · [company site](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381595) | Somerville, MA · Somerville, MA, United States | Summer 2027 | — | Nov 11 |
-| [formlabsinternships](https://gofferx.com/companies/formlabsinternships?ref=github) | [Hardware R&D Engineering Intern (Summer 2027)](https://gofferx.com/jobs/formlabsinternships/hardware-r-and-d-engineering-intern-summer-2027-e2dc4ac01e1f?ref=github) · [company site](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381593) | Somerville, MA · Somerville, MA, United States | Summer 2027 | — | Nov 11 |
-| [formlabsinternships](https://gofferx.com/companies/formlabsinternships?ref=github) | [Hardware Reliability Intern (Summer 2027)](https://gofferx.com/jobs/formlabsinternships/hardware-reliability-intern-summer-2027-c3f71aa44a71?ref=github) · [company site](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381587) | Somerville, MA · Somerville, MA, United States | Summer 2027 | — | Nov 11 |
 
 More Hardware Engineering internships, with filters: [Hardware Engineering on GofferX](https://gofferx.com/jobs/internships/hardware-engineering?ref=github)
 
 ## Healthcare
 
-19 open · 7 with H-1B evidence
+18 open · 7 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
+| [Walmart](https://gofferx.com/companies/walmart?ref=github) | [Pharmacy Grad Intern (Hrly) - $25,000 Sign On Bonus (2027 Grad Sign On Program)](https://gofferx.com/jobs/walmart/pharmacy-grad-intern-hrly-25-000-sign-on-bonus-2027-grad-sign-on-691b3b5fd695?ref=github) · [company site](https://www.adzuna.com/details/5982606942) | Skippers, Greensville County | — | — | Nov 29 |
+| [Walgreens](https://gofferx.com/companies/walgreens?ref=github) | [Pharmacy Technician / Pharm Tech Apprenticeship](https://gofferx.com/jobs/walgreens/pharmacy-technician-pharm-tech-apprenticeship-4d2b86c51bc3?ref=github) · [company site](https://www.adzuna.com/details/5982598447) | Seagoville, Dallas | — | — | Nov 29 |
 | [Providence Health and Services](https://gofferx.com/companies/providence-health-and-services?ref=github) | [Medical Assistant Apprentice - Cardiology - Part time](https://gofferx.com/jobs/providence-health-and-services/medical-assistant-apprentice-cardiology-part-time-a3e975c8500b?ref=github) · [company site](https://www.adzuna.com/land/ad/5981898611?se=Chx48UXr8RG7MbUn8pf08Q&v=DB01488AB1DBB7F8BEEF3680D668AAC63D7837F8) | Eureka, Humboldt County | — | 25 filings, DOL FY2026 Q3 | Nov 28 |
 | [Beth Israel Lahey Health](https://gofferx.com/companies/beth-israel-lahey-health?ref=github) | [Pharmacy Intern - Northeastern Co-op](https://gofferx.com/jobs/beth-israel-lahey-health/pharmacy-intern-northeastern-co-op-efdd0489ca8d?ref=github) · [company site](https://www.adzuna.com/details/5980830727) | US | — | 2 filings, DOL FY2026 Q3 | Nov 27 |
-| [Walgreens](https://gofferx.com/companies/walgreens?ref=github) | [Pharmacy Technician / Pharm Tech Apprenticeship](https://gofferx.com/jobs/walgreens/pharmacy-technician-pharm-tech-apprenticeship-00cb95e0c168?ref=github) · [company site](https://www.adzuna.com/land/ad/5980802473?se=GGbA1Gjq8RG9S4jfcVf4Cw&v=26B6AB69C725C3FBD25B1E5C9F2183E0E3F0C5DA) | Oakwood, Montgomery County | — | — | Nov 27 |
 | [Walgreens](https://gofferx.com/companies/walgreens?ref=github) | [Pharmacy Intern Grad - $75k Sign-On Bonus](https://gofferx.com/jobs/walgreens/pharmacy-intern-grad-75k-sign-on-bonus-29e3a9547c39?ref=github) · [company site](https://www.adzuna.com/land/ad/5980802446?se=GGbA1Gjq8RG9S4jfcVf4Cw&v=2DCDC8497ECCC9663267E35E2AB6FAFDE0C564F4) | Fremont, Sandusky County | — | — | Nov 27 |
 | [Select Medical](https://gofferx.com/companies/select-medical?ref=github) | [Student Nurse Tech - Per Diem](https://gofferx.com/jobs/select-medical/student-nurse-tech-per-diem-6c6e20ea154e?ref=github) · [company site](https://www.adzuna.com/land/ad/5980801599?se=jDtE1Wjq8RGjz-Es1Aa25A&v=639330D1FC7E3AF48673ED9DCD31A6EF58D309A2) | Brook Park, Cuyahoga County | — | 1 filings, DOL FY2026 Q3 | Nov 27 |
 | [evac](https://gofferx.com/companies/evac?ref=github) | [Clinical Student Intern - Surgical Technologist](https://gofferx.com/jobs/evac/clinical-student-intern-surgical-technologist-14f0660a8033?ref=github) · [company site](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/475147) | Portland, OR, United States | — | — | Nov 25 |
@@ -521,15 +509,13 @@ More Hardware Engineering internships, with filters: [Hardware Engineering on Go
 | [AbbVie](https://gofferx.com/companies/abbvie?ref=github) | [2027 Clinical Pharmacology Intern (PhD)](https://gofferx.com/jobs/abbvie/2027-clinical-pharmacology-intern-phd-a2b8bf148ddf?ref=github) · [company site](https://jobs.smartrecruiters.com/AbbVie/3743990016996766-2027-clinical-pharmacology-intern-phd-) | North Chicago, IL, United States | — | 166 filings, DOL FY2026 Q3 | Nov 20 |
 | [Intuitive](https://gofferx.com/companies/intuitive?ref=github) | [Clinical Development Engineering Intern](https://gofferx.com/jobs/intuitive/clinical-development-engineering-intern-b36c6c02e718?ref=github) · [company site](https://jobs.smartrecruiters.com/Intuitive/744000162128885-clinical-development-engineering-intern) | Sunnyvale, CA, United States | — | — | Nov 17 |
 | [Intuitive](https://gofferx.com/companies/intuitive?ref=github) | [Clinical Research Engineering Intern](https://gofferx.com/jobs/intuitive/clinical-research-engineering-intern-d8bc215be6d8?ref=github) · [company site](https://jobs.smartrecruiters.com/Intuitive/744000161896920-clinical-research-engineering-intern) | Sunnyvale, CA, United States | — | — | Nov 16 |
-| [evac](https://gofferx.com/companies/evac?ref=github) | [Pharmacist Intern](https://gofferx.com/jobs/evac/pharmacist-intern-6f79e2cfd518?ref=github) · [company site](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/463870) | Orange, CA, United States | — | — | Nov 16 |
 | [Intuitive](https://gofferx.com/companies/intuitive?ref=github) | [Clinical Research Intern](https://gofferx.com/jobs/intuitive/clinical-research-intern-1a4833a7b0b0?ref=github) · [company site](https://jobs.smartrecruiters.com/Intuitive/744000161532709-clinical-research-intern) | Sunnyvale, CA, United States | — | — | Nov 13 |
-| [UTHealth Houston](https://gofferx.com/companies/uthealth-houston?ref=github) | [Mental Health Therapist Intern (Fort Hood)](https://gofferx.com/jobs/uthealth-houston/mental-health-therapist-intern-fort-hood-af051b1c9f4c?ref=github) · [company site](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8221) | Fort Hood, TX, United States | — | — | Nov 11 |
 
 More Healthcare internships, with filters: [Healthcare on GofferX](https://gofferx.com/jobs/internships/healthcare?ref=github)
 
 ## Research
 
-22 open · 10 with H-1B evidence
+20 open · 9 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
@@ -553,14 +539,12 @@ More Healthcare internships, with filters: [Healthcare on GofferX](https://goffe
 | [Horizon3.ai](https://gofferx.com/companies/horizon3-ai?ref=github) | [Research Intern, Adversarial Intelligence](https://gofferx.com/jobs/horizon3-ai/research-intern-adversarial-intelligence-4a7897b46e93?ref=github) · [company site](https://jobs.ashbyhq.com/horizon3ai/818f854b-f212-4817-8227-3b9e654d39a2) | Chicago, Illinois | — | — | Nov 13 |
 | [TikTok](https://gofferx.com/companies/tiktok?ref=github) | [Research Scientist Intern (TikTok - Content Ecology - Local Services) - 2027 Start (PhD)](https://gofferx.com/jobs/tiktok/research-scientist-intern-tiktok-content-ecology-local-services-2027-6ca563b8222f?ref=github) · [company site](https://lifeattiktok.com/search/7707222170826623285) | San Jose | — | 389 filings, DOL FY2026 Q3 | Nov 13 |
 | [StackAV](https://gofferx.com/companies/stackav?ref=github) | [Research Intern (PhD), Autonomy](https://gofferx.com/jobs/stackav/research-intern-phd-autonomy-5f93e7fce6b2?ref=github) · [company site](https://job-boards.greenhouse.io/stackav/jobs/5287594007) | Pittsburgh, PA or Remote (US) | — | Posting mentions visas: “We offer competitive pay and support CPT.” | Nov 12 |
-| [Rhoda AI](https://gofferx.com/companies/rhoda-ai?ref=github) | [Research Intern](https://gofferx.com/jobs/rhoda-ai/research-intern-2d1128d261db?ref=github) · [company site](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599) | Sunnyvale, CA | — | 6 filings, DOL FY2026 Q3 | Nov 12 |
-| [Samsung](https://gofferx.com/companies/samsung?ref=github) | [Intern, AI System Architecture Research Scientist](https://gofferx.com/jobs/samsung/intern-ai-system-architecture-research-scientist-d492e2b072cb?ref=github) · [company site](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003) | San Jose, California, United States · San Jose, California, United States | — | — | Nov 11 |
 
 More Research internships, with filters: [Research on GofferX](https://gofferx.com/jobs/internships/research?ref=github)
 
 ## Legal
 
-15 open · 2 with H-1B evidence
+14 open · 2 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
@@ -578,13 +562,12 @@ More Research internships, with filters: [Research on GofferX](https://gofferx.c
 | [Molina Healthcare](https://gofferx.com/companies/molina-healthcare?ref=github) | [Legal & Compliance Internship (Remote) – Summer 2027 (Undergraduate)](https://gofferx.com/jobs/molina-healthcare/legal-and-compliance-internship-remote-summer-2027-undergraduate-1c0ddf97ed34?ref=github) · [company site](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040174) | United States | Summer 2027 | — | Nov 17 |
 | [Duetti](https://gofferx.com/companies/duetti?ref=github) | [2027 Summer Internship - Legal](https://gofferx.com/jobs/duetti/2027-summer-internship-legal-8f82b809b825?ref=github) · [company site](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26) | New York, NY | Summer 2027 | 2 filings, DOL FY2026 Q3 | Nov 17 |
 | [Fanatics](https://gofferx.com/companies/fanatics?ref=github) | [Summer 2027 Internship - Legal Intern](https://gofferx.com/jobs/fanatics/summer-2027-internship-legal-intern-d67a07f26e3e?ref=github) · [company site](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009) | New York, NY, United States · New York, New York, United States | Summer 2027 | 29 filings, DOL FY2026 Q3 | Nov 15 |
-| [formlabsinternships](https://gofferx.com/companies/formlabsinternships?ref=github) | [Legal Intern (Summer 2027)](https://gofferx.com/jobs/formlabsinternships/legal-intern-summer-2027-3633c7ba3395?ref=github) · [company site](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381600) | Somerville, MA · Somerville, MA, United States | Summer 2027 | — | Nov 11 |
 
 More Legal internships, with filters: [Legal on GofferX](https://gofferx.com/jobs/internships/legal?ref=github)
 
 ## Aviation
 
-6 open · 2 with H-1B evidence
+5 open · 2 with H-1B evidence
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
@@ -593,7 +576,6 @@ More Legal internships, with filters: [Legal on GofferX](https://gofferx.com/job
 | [Ardurra Group, Inc.](https://gofferx.com/companies/ardurra?ref=github) | [Aviation Planner Intern](https://gofferx.com/jobs/ardurra/aviation-planner-intern-cb1ced2ec8d4?ref=github) · [company site](https://www.adzuna.com/details/5977678427) | Market, Richland County | — | 30 filings, DOL FY2026 Q3 | Nov 24 |
 | [Standard Aero](https://gofferx.com/companies/standard-aero?ref=github) | [Aircraft Mechanic Internship, Spring 2027](https://gofferx.com/jobs/standard-aero/aircraft-mechanic-internship-spring-2027-038bea9bbc09?ref=github) · [company site](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10804) | Augusta, GA, United States | Spring 2027 | Posting says no: “- Must be authorized to work in the U.S., without sponsorship now or in the future” | Nov 19 |
 | [Reliable Robotics](https://gofferx.com/companies/reliable-robotics?ref=github) | [Avionics Intern (Summer 2027)](https://gofferx.com/jobs/reliable-robotics/avionics-intern-summer-2027-8a8b81ed53b4?ref=github) · [company site](https://jobs.ashbyhq.com/reliable-robotics/f4073938-ccdb-46fb-aa65-6715981d27ee) | Mountain View, CA | Summer 2027 | — | Nov 13 |
-| [Woolpert](https://gofferx.com/companies/woolpert?ref=github) | [Intern, Aviation Modeling & Simulation (Summer 2027)](https://gofferx.com/jobs/woolpert/intern-aviation-modeling-and-simulation-summer-2027-7c0c9214ebb9?ref=github) · [company site](https://job-boards.greenhouse.io/woolpert/jobs/4430700009) | San Rafael, CA · Fort Worth, Texas, United States | Summer 2027 | Posting says no: “We are unable to provide visa sponsorship for this position.” | Nov 11 |
 
 More Aviation internships, with filters: [Aviation on GofferX](https://gofferx.com/jobs/internships/aviation?ref=github)
 
@@ -603,6 +585,7 @@ More Aviation internships, with filters: [Aviation on GofferX](https://gofferx.c
 
 | Company | Role | Location | Season | H-1B evidence | Posted |
 |---|---|---|---|---|---|
+| [Closets By Design - Tampa](https://gofferx.com/companies/closets-by-design-tampa?ref=github) | [Installation Apprentice](https://gofferx.com/jobs/closets-by-design-tampa/installation-apprentice-cf6b37b0b249?ref=github) · [company site](https://www.adzuna.com/land/ad/5982768299?se=CuOLJB7s8RGyt9F-0IkFow&v=F5CB4D62F123C2F90EEA1B7C50FA3EFE7BB5923B) | Pinellas Park, Pinellas County | — | — | Nov 29 |
 | [Colonial Plumbing, Heating & Air](https://gofferx.com/companies/colonial-plumbing-heating-and-air?ref=github) | [Apprentice Plumber](https://gofferx.com/jobs/colonial-plumbing-heating-and-air/apprentice-plumber-bf3d4b1b506d?ref=github) · [company site](https://www.adzuna.com/details/5981196591) | Colonial Heights, Colonial Heights City | — | — | Nov 27 |
 | [Colonial Plumbing, Heating & Air](https://gofferx.com/companies/colonial-plumbing-heating-and-air?ref=github) | [HVAC Helper / Apprentice](https://gofferx.com/jobs/colonial-plumbing-heating-and-air/hvac-helper-apprentice-1d3cecc6741e?ref=github) · [company site](https://www.adzuna.com/details/5981196622) | Colonial Heights, Colonial Heights City | — | — | Nov 27 |
 | [Hendrick Automotive Group Corporate](https://gofferx.com/companies/hendrick-automotive-corporate?ref=github) | [body apprentice](https://gofferx.com/jobs/hendrick-automotive-corporate/body-apprentice-a863c3ec7ac5?ref=github) · [company site](https://www.adzuna.com/details/5980529391) | Lafayette, Cumberland County | — | — | Nov 27 |
@@ -618,7 +601,6 @@ More Aviation internships, with filters: [Aviation on GofferX](https://gofferx.c
 | [Berkshire Hathaway Energy](https://gofferx.com/companies/berkshire-hathaway-energy?ref=github) | [Intern - Pipeline Technician (Platteville, WI)](https://gofferx.com/jobs/berkshire-hathaway-energy/intern-pipeline-technician-platteville-wi-e168512a05fd?ref=github) · [company site](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006087) | Platteville, WI, United States | — | — | Nov 23 |
 | [Berkshire Hathaway Energy](https://gofferx.com/companies/berkshire-hathaway-energy?ref=github) | [Intern - Pipeline Technician (Omaha, NE)](https://gofferx.com/jobs/berkshire-hathaway-energy/intern-pipeline-technician-omaha-ne-c304deca2537?ref=github) · [company site](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006086) | Omaha, NE, United States | — | — | Nov 23 |
 | [Berkshire Hathaway Energy](https://gofferx.com/companies/berkshire-hathaway-energy?ref=github) | [Intern - Pipeline Technician (Waterloo, IA)](https://gofferx.com/jobs/berkshire-hathaway-energy/intern-pipeline-technician-waterloo-ia-8215bf2ce8e7?ref=github) · [company site](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006085) | Waterloo, IA, United States | — | — | Nov 23 |
-| [Loves Travel Stops & Country Store](https://gofferx.com/companies/loves-travel-stops-and-country-store?ref=github) | [Diesel Technician Apprentice](https://gofferx.com/jobs/loves-travel-stops-and-country-store/diesel-technician-apprentice-0dbfba705250?ref=github) · [company site](https://www.adzuna.com/details/5974638434) | Fillmore, Millard County | — | — | Nov 21 |
 | [Renesas Electronics](https://gofferx.com/companies/renesas-electronics?ref=github) | [Intern- Equipment Maintenance Technician](https://gofferx.com/jobs/renesas-electronics/intern-equipment-maintenance-technician-dee92ada43d6?ref=github) · [company site](https://jobs.smartrecruiters.com/RenesasElectronics/744000162316705-intern-equipment-maintenance-technician) | Palm Bay, Florida, United States | — | — | Nov 18 |
 | [City of New York](https://gofferx.com/companies/city-of-new-york?ref=github) | [HIQA - Apprentice H&S Inspector](https://gofferx.com/jobs/city-of-new-york/hiqa-apprentice-h-and-s-inspector-7270d256206f?ref=github) · [company site](https://jobs.smartrecruiters.com/CityOfNewYork/3743990016929736-hiqa-apprentice-h-s-inspector) | New York City, NY, United States | — | — | Nov 18 |
 | [Anduril](https://gofferx.com/companies/anduril?ref=github) | [2027 Industrial Equipment Maintenance Intern](https://gofferx.com/jobs/anduril/2027-industrial-equipment-maintenance-intern-370bb6cba114?ref=github) · [company site](https://boards.greenhouse.io/andurilindustries/jobs/5289632007?gh_jid=5289632007) | Ashville, Ohio, United States · Ashville, Ohio, United States | — | — | Nov 16 |
