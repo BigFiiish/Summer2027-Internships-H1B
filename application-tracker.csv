@@ -1,0 +1,3 @@
+Company,Role,Link,Date applied,Status,Next step,Next step date,Contact,Notes
+Example Company (delete this row),Software Engineer Intern,https://gofferx.com/jobs/internships?ref=github-tracker,2027-01-12,Applied,Follow up if no reply,2027-01-26,"Recruiter name, email",Status options: To apply / Applied / Online test / Interview / Offer / Rejected / No reply
+Example Company 2 (delete this row),"Financial Analyst, New Grad",https://gofferx.com/jobs/new-grad?ref=github-tracker,,To apply,Tailor resume to the posting,2027-01-15,,Paste the posting link in Link so you can find it again after it closes
