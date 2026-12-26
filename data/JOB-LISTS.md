@@ -1,11 +1,11 @@
 # Job list files
 
-Rebuilt once a day from the same rows as the tables in this repository. Last build: 2026-12-25.
+Rebuilt once a day from the same rows as the tables in this repository. Last build: 2026-12-26.
 
 | File | What is in it | Rows |
 |---|---|---|
-| [internships.csv](internships.csv) | Every internship on the list, newest first | 3,086 |
-| [new-grad-no-years.csv](new-grad-no-years.csv) | New grad and entry-level roles whose posting asks for 0 years of experience or gives no number, newest first | 931 |
+| [internships.csv](internships.csv) | Every internship on the list, newest first | 3,025 |
+| [new-grad-no-years.csv](new-grad-no-years.csv) | New grad and entry-level roles whose posting asks for 0 years of experience or gives no number, newest first | 916 |
 | [../application-tracker.csv](../application-tracker.csv) | Blank application tracker for Google Sheets or Excel | template |
 
 ## Columns
